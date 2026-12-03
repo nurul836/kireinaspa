@@ -1,0 +1,115 @@
+[facials]
+Refresher Facial|70|30|Pure Fiji plant-based hydration in an express facial.|listed|70|30
+Vitamin C Glow On The Go Facial|80|30|An express vitamin C peel focused on tone and texture, without a mask or massage.|listed|80|30
+Resurfacing Facial (Express)|90|30|A glycolic and mandelic acid facial for the appearance of uneven texture.
+Dilo Coconut Hydration Facial|120|60|A Pure Fiji facial with botanical extracts and peptides to replenish dry-feeling skin.|listed|120|60
+Purifying Papaya Enzyme Facial|130|60|Papaya enzymes gently resurface dull-looking skin.
+Vitamin C Brightening Facial|140|60|A longer Pure Fiji facial focused on hydration and uneven-looking tone.|listed|140|60
+Resurfacing Facial (Luxury)|150|60|A full-length resurfacing facial using glycolic and mandelic acids.|listed|140|60
+Hydrating Facial|80|30|An Aspect antioxidant facial for skin that feels dehydrated.|listed|80|30
+Probiotic Facial|80|30|An Aspect facial designed to soothe reactive-feeling skin.|listed|80|30
+Refine Facial|90|30|An Aspect deep cleansing facial for congested skin.|listed|80|30
+Luxe Facial|130|60|A layered mask ritual for skin that feels dry or depleted.|listed|130|60
+[advanced-skin]
+Lactobotanical Peel|100|30|A lactic-acid-based professional exfoliation option.
+Problem Skin Peel|120|30|A targeted peel for congestion and breakout-prone skin.
+Pigment Peel|120|30|A resurfacing peel for the appearance of uneven pigmentation.
+Triple Action Peel|130|30|An exfoliating peel focused on tone, texture and hydration.|listed|120|30
+Power Peel|140|30|A three-step professional peel with a take-home treatment.|listed|140|30
+Dermaplaning Infusion|150|60|Dermaplaning with a double cleanse, vitamin infusion, customised mask and LED.
+Hydrodermabrasion|150|60|Liquid exfoliation and suction followed by a soothing mask and LED.|listed|150|50
+[dermapen]
+Dermapen|295|45|Professional microneedling for concerns such as uneven texture and visible scarring.|listed|295|45
+[biorepeel]
+BioRePeel|215||Single session. Discuss your skin goals and recovery expectations at consultation.|listed|215|30
+[massage]
+Swedish Massage (Express)|70|30|A shorter massage using flowing strokes.|listed|70|30
+Deep Tissue Massage (Express)|80|30|Focused pressure for a specific area of tension.|listed|80|30
+Hot Stone Massage (Express)|85|30|A short massage incorporating warmed stones.|listed|85|30
+Pregnancy Massage (Express)|80|30|A shorter massage adapted to pregnancy.|listed|80|30
+Swedish Massage|105|60|A relaxing full-body Swedish massage.|listed
+Deep Tissue Massage|110|60|A full-length massage with focused pressure.|listed|115
+Hot Stone Massage|120|60|Warm stones complement a relaxing full-length massage.|listed|120|60
+Couples Massage|190|60|A shared massage experience for two.|listed|190|60
+Pregnancy Massage|115|60|A full-length massage adapted to pregnancy.|listed|115|60
+Swedish Massage (Ultimate)|160|90|An extended Swedish massage.|listed|160|90
+Hot Stone Massage (Ultimate)|175|90|An extended massage incorporating warmed stones.|listed|175|90
+Pregnancy Massage (Ultimate)|165|90|An extended massage adapted to pregnancy.|listed|165|90
+Fijian Scalp Massage|65|30|Warm seed oils are worked through the hair and scalp with a gentle neck massage.|listed|65|30
+[spa-packages]
+Pure Fiji Indulgence|249|150|60-minute Swedish massage, 60-minute vitamin C facial, coconut sugar back scrub and foot soak with scrub.|listed|239|155
+De-Stress Package|199||60-minute Swedish massage, 30-minute vitamin C facial with eye treatment and a jade comb scalp massage.|listed|199|105
+Relax & Rejuvenate|189|105|60-minute Dilo coconut facial, 30-minute Swedish massage and a foot soak with scrub.|listed|189|105
+Deluxe Escape|139|70|30-minute Swedish massage, Refresher Facial and a warming hand or foot treatment.|listed|139|70
+[skin-packages]
+Transform Skin|799||Three Dermapen face treatments, three neck or hand treatments and a hydrating mask at each session.
+Ultimate Skin Boost|419||Four advanced AHA or BHA peels, each with an Esthemax Jelly Mask.
+BioRePeel Package|799||Four peel sessions with a Hydrojelly mask and post-treatment scalp massage.
+Hydro-Boost|699||Six 45-minute hydrodermabrasion sessions with a soothing mask and LED.
+[eyes]
+Brow Tint|25
+Brow Shape|20|15|Shape and tidy your brows. Fresha lists NZ$25 for the temporary location.|listed|25
+Brow Tint & Shape|40
+Brow Lamination|70
+Eye Trio (Lash, Brow Tint & Shape)|60|||listed|60|45
+Henna Eye Trio|85
+Lash Lift|80|||listed|80|50
+Lash Tint|30|||listed|30|20
+Lash Lift & Tint|100|||listed|100|70
+[waxing]
+Brow Shape|25|||listed|25|15
+Chin or Lip|25|||listed|25|15
+Chin & Lip|40|||listed|40|20
+Underarm|30
+Arm|60
+Half Leg|45
+Full Leg|70
+Full Leg & Bikini|85
+Bikini Tidy|25
+Extended Bikini|35
+Brazilian|75
+Brazilian Repeat|55||Repeat Brazilian waxing. Fresha specifies a 4–5 week return interval.|listed|55|30
+Chest|50|||listed|50|30
+Back|45|||listed|45|30
+[spray-tanning]
+Half Body Spray Tan|30
+Full Body Spray Tan|45|||listed|55|25
+[makeup]
+Bridal Makeup|130
+Special Occasion or Event Makeup|70
+Ball Makeup|70
+Day Makeup|50
+Post-Treatment Makeup|25
+False Lashes|15
+[add-ons]
+Foot Soak|15
+Foot Soak & Scrub|25
+Warm Foot or Hand Treatment|25
+Callus Peel|30
+Back Scrub|25
+Scalp, Hand or Foot Massage|25|15
+Facial Massage with Gua Sha|30
+Dermaplaning|30|||listed|25|20
+Esthemax Custom Jelly Mask|35|||listed|30|20
+Esthemax Custom Jelly Mask (Neck)|25|||listed|20|30
+Illuminating Hand Treatment|30
+Neck & Décolleté Glow Treatment|35
+De-Stress Eye & Scalp Treatment|40
+Exfoliating Foot Treatment|35
+Dermapen Neck|45
+Dermapen Décolletage|45
+Dermapen Hands|45|||listed|30|5
+Dermapen Small Body Scar|30
+[infrared-sauna]
+Sauna for One (15 minutes)|25|15
+Sauna for One (30 minutes)|35|30
+Sauna for One (45 minutes)|40|45
+Sauna for One (60 minutes)|50|60
+Sauna for Two (15 minutes)|35|15
+Sauna for Two (30 minutes)|45|30
+Sauna for Two (45 minutes)|50|45
+Sauna for Two (60 minutes)|60|60
+Full Body Swedish Massage & Sauna||90|60-minute massage plus 30-minute sauna. The original page displays both NZ$110 and NZ$120.
+Express Swedish Massage & Sauna||45|30-minute massage plus 15-minute sauna. The original page displays both NZ$70 and NZ$80.
+Ten Sauna Sessions|280||Ten 30-minute sessions.
+Buy Two, Get One Free Sauna Promotion|75||Historical promotion from the original sauna menu. Ask about current offers.

@@ -22,7 +22,7 @@ npm run preview
 
 The workflow reads the published URL and base path from GitHub Pages, type-checks and builds the project, checks the built assets, and deploys `dist`. The same workflow supports repository sites, user or organisation sites, and configured custom domains. React Router uses hash URLs such as `/repository-name/#/treatments`, so refreshing a treatment page loads the same app entry point. The sitemap lists the site entry point.
 
-For a local deployment-style build, set `PAGES_BASE=/repository-name/` and `SITE_URL=https://account.github.io/repository-name` in the process environment. Standard local builds use relative assets. Keep publication subject to owner approval. The demo ships with noindex.
+For a local deployment-style build, set `PAGES_BASE=/repository-name/` and `SITE_URL=https://account.github.io/repository-name` in the process environment. Production builds default to the Kireina GitHub Pages URL and its /kireinaspa/ asset prefix. The Vite development server runs at /. Keep publication subject to owner approval. The demo ships with noindex.
 
 
 ## Content and integrations
