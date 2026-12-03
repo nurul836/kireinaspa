@@ -1,0 +1,119 @@
+[
+  {
+    "handle": "purastat-5-cleanser-100ml",
+    "name": "Purastat 5 Cleanser 100ml",
+    "description": "A gently exfoliating foaming cleanser for removing makeup, excess oil and daily build-up.",
+    "category": "Cleansers",
+    "price": 38,
+    "from": false,
+    "url": "https://store.kireinaspa.co.nz/products/purastat-5-cleanser-100ml"
+  },
+  {
+    "handle": "vitamin-c-foaming-oil-cleanser-190ml",
+    "name": "Vitamin C Foaming Oil Cleanser 190ml",
+    "description": "A foaming oil cleanser with Kakadu plum and papaya extracts.",
+    "category": "Cleansers",
+    "price": 55,
+    "from": false,
+    "url": "https://store.kireinaspa.co.nz/products/vitamin-c-foaming-oil-cleanser-190ml"
+  },
+  {
+    "handle": "torriden-dive-in-serum",
+    "name": "Torriden DIVE IN Serum",
+    "description": "A lightweight hyaluronic acid serum for skin that feels dry or dehydrated.",
+    "category": "Serums & Moisturisers",
+    "price": 32,
+    "from": false,
+    "url": "https://store.kireinaspa.co.nz/products/torriden-dive-in-serum"
+  },
+  {
+    "handle": "harmonize-microbiome-moisturiser-cosmedix-53g",
+    "name": "Harmonize Microbiome Moisturiser Cosmedix 53g",
+    "description": "A moisturiser formulated to support hydration and the skin barrier.",
+    "category": "Serums & Moisturisers",
+    "price": 130,
+    "from": false,
+    "url": "https://store.kireinaspa.co.nz/products/harmonize-microbiome-moisturiser-cosmedix-53g"
+  },
+  {
+    "handle": "aspect-phyto-defence-antioxidant-serum-30ml",
+    "name": "Aspect Phyto-Defence Antioxidant Serum 30ml",
+    "description": "An antioxidant serum with ingredients selected to support the skin barrier.",
+    "category": "Serums & Moisturisers",
+    "price": 173,
+    "from": false,
+    "url": "https://store.kireinaspa.co.nz/products/aspect-phyto-defence-antioxidant-serum-30ml"
+  },
+  {
+    "handle": "cosmedix-clarity-serum",
+    "name": "Cosmedix Clarity Serum",
+    "description": "A clarifying serum formulated with retinol for oily or congested skin.",
+    "category": "Serums & Moisturisers",
+    "price": 93,
+    "from": false,
+    "url": "https://store.kireinaspa.co.nz/products/cosmedix-clarity-serum"
+  },
+  {
+    "handle": "pdrn-pink-vita-coating-mask",
+    "name": "PDRN Pink Vita Coating Mask",
+    "description": "A single-use sheet mask for a hydrated, more luminous-looking complexion.",
+    "category": "Masks & Lip Care",
+    "price": 12,
+    "from": false,
+    "url": "https://store.kireinaspa.co.nz/products/pdrn-pink-vita-coating-mask"
+  },
+  {
+    "handle": "aspect-hydrating-lip-balm",
+    "name": "Aspect Hydrating Lip Balm 5g",
+    "description": "A lip balm with natural oils, shea butter and beeswax.",
+    "category": "Masks & Lip Care",
+    "price": 17,
+    "from": false,
+    "url": "https://store.kireinaspa.co.nz/products/aspect-hydrating-lip-balm"
+  },
+  {
+    "handle": "moringa-coconut-sugar-scrub",
+    "name": "Moringa Coconut Sugar Scrub 300ml",
+    "description": "A coconut sugar scrub with raw sugarcane crystals to polish and soften the body.",
+    "category": "Bath & Body",
+    "price": 55,
+    "from": false,
+    "url": "https://store.kireinaspa.co.nz/products/moringa-coconut-sugar-scrub"
+  },
+  {
+    "handle": "exotic-oil-coconut-236ml-1",
+    "name": "Exotic Oil Coconut 240ml",
+    "description": "A coconut-scented oil for the bath or for smoothing over skin.",
+    "category": "Bath & Body",
+    "price": 52,
+    "from": false,
+    "url": "https://store.kireinaspa.co.nz/products/exotic-oil-coconut-236ml-1"
+  },
+  {
+    "handle": "aspect-event-prep-kit",
+    "name": "Aspect Event Prep Kit",
+    "description": "A skincare set that includes a fruit enzyme mask and a lip perfecting mask.",
+    "category": "Sets & Gifts",
+    "price": 120,
+    "from": false,
+    "url": "https://store.kireinaspa.co.nz/products/aspect-event-prep-kit"
+  },
+  {
+    "handle": "aspect-mini-trio-kit",
+    "name": "Aspect Mini Trio Kit",
+    "description": "Three Aspect masks in 30 ml sizes, packaged for gifting or travel.",
+    "category": "Sets & Gifts",
+    "price": 99,
+    "from": false,
+    "url": "https://store.kireinaspa.co.nz/products/aspect-mini-trio-kit"
+  },
+  {
+    "handle": "pure-fiji-survivor-kit",
+    "name": "Pure Fiji Survivor Kit",
+    "description": "Four Pure Fiji body-care essentials in a compact kit for warm-weather travel.",
+    "category": "Sets & Gifts",
+    "price": 40,
+    "from": false,
+    "url": "https://store.kireinaspa.co.nz/products/pure-fiji-survivor-kit"
+  }
+]

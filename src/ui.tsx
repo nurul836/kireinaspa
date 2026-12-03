@@ -10,7 +10,7 @@ export function Button({to, children, secondary = false}: {to: string; children:
   return to.startsWith('/') ? <Link className={className} to={to}>{children}</Link> : <a className={className} href={to}>{children}</a>
 }
 export function Brand() {
-  return <Link to="/" className="brand" aria-label="Kireina Beauty and Spa home"><span>KIREINA</span><small>BEAUTY & SPA</small></Link>
+  return <Link to="/" className="brand" aria-label="Kireina Beauty and Spa home"><img src={import.meta.env.BASE_URL + 'images/kireina-logo.avif'} alt="" width={690} height={382}/></Link>
 }
 export function Header() {
   const [menu, setMenu] = useState(false)
@@ -21,6 +21,7 @@ export function Header() {
       <Brand/>
       <button className="menu-toggle" aria-controls="main-nav" aria-expanded={menu} aria-label={menu ? 'Close menu' : 'Open menu'} onClick={() => setMenu(!menu)}>{menu ? <X/> : <Menu/>}</button>
       <nav id="main-nav" className={menu ? 'nav open' : 'nav'} aria-label="Main navigation" onClick={event => {if ((event.target as Element).closest('a')) {setMenu(false);setTreat(false)}}}>
+        <div className="drawer-brand"><Brand/></div>
         <NavLink to="/" end>Home</NavLink><NavLink to="/about">About</NavLink>
         <button aria-expanded={treat} aria-controls="treatments-nav" onClick={() => setTreat(!treat)}>Treatments <ChevronDown size={14}/></button>
         <div id="treatments-nav" hidden={!treat} className="mega">
@@ -37,7 +38,7 @@ export function Footer() {
     <div><Brand/><p>Japanese-inspired beauty and wellness in Petone, Lower Hutt.</p><a href={site.instagram} aria-label="Kireina on Instagram"><Instagram size={20}/></a></div>
     <div><h2>Explore</h2><Link to="/about">Our story</Link><Link to="/team">Our team</Link><Link to="/reviews">Reviews</Link><Link to="/offers">Offers</Link><Link to="/faq">FAQs</Link></div>
     <div><h2>Treatments</h2><Link to="/treatments">All treatments</Link><Link to="/facials">Facials</Link><Link to="/massage">Massage</Link><Link to="/advanced-skin">Advanced skin</Link><Link to="/gift-vouchers">Gift vouchers</Link></div>
-    <div><h2>Visit us</h2><Link to="/contact">{site.venue}<br/>{site.address}</Link><a href={phoneLink(site.phone)}>{site.phone}</a><a href={'mailto:' + site.email}>{site.email}</a><Button to="/book">Book an Appointment</Button></div>
+    <div><h2>Visit us</h2><Link to="/contact">{site.venue}<br/>{site.address}</Link><a href={phoneLink(site.phone)}>{site.phone}</a><a href={'mailto:' + site.email}>{site.email}</a><Button to="/book">Book Now</Button></div>
     <div className="footline"><span>© Kireina Beauty & Spa</span><Link to="/cancellation-policy">Appointment policy</Link><Link to="/privacy">Privacy</Link><Link to="/terms">Terms</Link></div>
   </div></footer><Link to="/book" className="mobile-book"><CalendarDays size={18}/> Book Now</Link></>
 }
@@ -56,8 +57,8 @@ export function PageIntro({title, description, image}: {title: string; descripti
 export function TreatmentRows({items}: {items: Treatment[]}) {
   return <ul className="treatment-list">{items.map(item => <li key={item.id}>
     <div><Link className="treatment-name" to={treatmentPath(item)}>{item.name}</Link><p>{item.description}</p></div>
-    <div className="treatment-meta"><strong>{priceLabel(item.price)}</strong><span>{timeLabel(item.minutes ?? item.freshaMinutes)}</span>{item.availability === 'listed' && <span className="status">Listed on Fresha{item.freshaPrice !== null && item.freshaPrice !== item.price ? ' · ' + priceLabel(item.freshaPrice) : ''}{item.minutes !== null && item.freshaMinutes !== null && item.freshaMinutes !== item.minutes ? ' · ' + timeLabel(item.freshaMinutes) : ''}</span>}</div>
-    <Button to={item.booking} secondary>{item.availability === 'listed' ? 'Book on Fresha' : 'Check on Fresha'}</Button>
+    <div className="treatment-meta"><strong>{priceLabel(item.price)}</strong><span>{timeLabel(item.minutes ?? item.freshaMinutes)}</span>{item.availability === 'listed' && <span className="status">Listed on Fresha{item.freshaPrice !== null && item.freshaPrice !== item.price ? ' · ' + priceLabel(item.freshaPrice) : ''}{item.minutes !== null && item.freshaMinutes !== null && item.freshaMinutes !== item.minutes ? ' · ' + timeLabel(item.freshaMinutes) : ''}</span>}{item.availability === 'check' && <span>Check current availability</span>}</div>
+    <Button to={item.booking} secondary>Book Now</Button>
   </li>)}</ul>
 }
 export function Catalogue({category}: {category?: string}) {

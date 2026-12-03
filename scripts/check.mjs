@@ -16,6 +16,19 @@ for (const url of assets) {
 for (const name of ['hero','facial','massage','skincare','makeup','sauna']) {
   assert.ok((await stat('dist/images/' + name + '.webp')).size > 1000)
 }
+const catalogue = JSON.parse(await read('src/products.json'))
+const handles = new Set()
+for (const product of catalogue) {
+  assert.ok(!handles.has(product.handle), 'Duplicate product ' + product.handle)
+  handles.add(product.handle)
+  assert.equal(product.url, 'https://store.kireinaspa.co.nz/products/' + product.handle)
+  assert.ok(Number.isFinite(product.price) && product.price > 0)
+  assert.ok((await stat('dist/images/products/' + product.handle + '.webp')).size > 1000)
+}
+for (const image of ['hero-mobile.webp','facial-care.webp','skin-therapy.webp','spa-ritual.webp','gift-ritual.webp','brow-care.webp','kireina-logo.avif']) {
+  assert.ok((await stat('dist/images/' + image)).size > 1000, image)
+}
+assert.deepEqual(await readFile('dist/images/kireina-logo.avif'), await readFile('public/images/kireina-logo.avif'))
 assert.match(await read('dist/404.html'), /#\/404/)
 assert.match(await read('src/main.tsx'), /<HashRouter>/)
 console.log('Checked GitHub Pages asset URLs, local imagery, canonical metadata, HashRouter and 404 fallback.')

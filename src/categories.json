@@ -2,7 +2,7 @@
   [
     "facials",
     "Facial Treatments",
-    "facial",
+    "facial-care",
     "Choose a hydration ritual, a brightening facial or a targeted cleanse tailored to how your skin feels today."
   ],
   [
@@ -14,7 +14,7 @@
   [
     "advanced-skin",
     "Advanced Skin Treatments",
-    "skincare",
+    "skin-therapy",
     "Explore professional exfoliation, peels and skin treatments selected around your skin goals and suitability."
   ],
   [
@@ -26,7 +26,7 @@
   [
     "biorepeel",
     "BioRePeel",
-    "facial",
+    "skin-therapy",
     "A professional resurfacing peel for concerns such as uneven tone and texture. Your therapist can discuss suitability and expected recovery."
   ],
   [
@@ -38,7 +38,7 @@
   [
     "eyes",
     "Eye Enhancements",
-    "facial",
+    "brow-care",
     "Frame your features with brow shaping, tinting and lash treatments."
   ],
   [
@@ -62,19 +62,19 @@
   [
     "spa-packages",
     "Spa Packages",
-    "massage",
+    "spa-ritual",
     "Make room for a longer visit with combinations of massage, facial care and finishing rituals."
   ],
   [
     "skin-packages",
     "Skin Packages",
-    "facial",
+    "skin-therapy",
     "Explore courses of facials, professional peels and advanced treatments with a therapist."
   ],
   [
     "add-ons",
     "Treatment Add-ons",
-    "skincare",
+    "spa-ritual",
     "Personalise a treatment with a finishing touch for skin, scalp, hands or feet."
   ]
 ]

@@ -9,7 +9,7 @@ import { site } from './config'
 import pages from './pages.json'
 import './style.css'
 
-const overviewImages: Record<string, string> = {about:'hero',team:'hero',book:'massage',contact:'hero',shop:'skincare',reviews:'facial','gift-vouchers':'massage',offers:'massage',treatments:'facial'}
+const overviewImages: Record<string, string> = {about:'hero',team:'hero',book:'massage',contact:'spa-ritual',shop:'skincare',reviews:'facial','gift-vouchers':'gift-ritual',offers:'massage',treatments:'facial'}
 
 function App() {
   const location = useLocation()
@@ -40,7 +40,7 @@ function App() {
     {item ? <Section><div className="prose"><p className="eyebrow">Treatment menu</p><h2>{priceLabel(item.price)} · {timeLabel(item.minutes ?? item.freshaMinutes)}</h2>
       {item.availability === 'listed' && <p className="status">Listed on Fresha · {priceLabel(item.freshaPrice ?? item.price)} · {timeLabel(item.freshaMinutes ?? item.minutes)}</p>}
       <h3>What to expect</h3><p>{item.benefits}</p><h3>Preparation</h3><p>{item.preparation}</p><h3>Aftercare</h3><p>{item.aftercare}</p>
-      <div className="actions"><Button to={item.booking}>{item.availability === 'listed' ? 'Book on Fresha' : 'Check on Fresha'}</Button><Button to={'/' + item.category} secondary>Browse Category</Button></div><p><a href={item.source}>Original menu source</a></p>
+      <div className="actions"><Button to={item.booking}>Book Now</Button><Button to={'/' + item.category} secondary>Browse Category</Button></div><p><a href={item.source}>Original menu source</a></p>
     </div></Section> : category || page === 'treatments' ? <><Catalogue key={page} category={category?.id}/>{page === 'advanced-skin' && <Section><div className="actions"><Button to="/dermapen">Dermapen</Button><Button to="/biorepeel" secondary>BioRePeel</Button></div></Section>}{page === 'spa-packages' && <Section><Link to="/skin-packages">Explore skin packages</Link></Section>}</> : <Information page={page}/>}</>}
   </motion.div></Layout>
 }

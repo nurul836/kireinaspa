@@ -51,11 +51,13 @@ The enquiry form validates locally, checks a honeypot and prepares a mail draft.
 | Fundraiser status and Instagram link | https://givealittle.co.nz/cause/our-salon-needs-your-support |
 | Google 4.9 rating and 166 reviews | Supplied business listing figures |
 
-Editorial photographs are concept images under the [Unsplash licence](https://unsplash.com/license). Asset sources are [hero](https://images.unsplash.com/photo-1540555700478-4be289fbecef), [facial](https://images.unsplash.com/photo-1570172619644-dfd03ed5d881), [massage](https://images.unsplash.com/photo-1544161515-4ab6ce6db874) [skincare](https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b), [sauna](https://unsplash.com/photos/a-wooden-sauna-overlooks-a-forest-view-xY6H6qv6HmI) and [makeup](https://unsplash.com/photos/a-close-up-of-three-makeup-brushes-on-a-table-W69XtU15eRM).
+The original logo is the client-supplied AVIF. The professional treatment photographs are illustrative and are labelled on the site. Pexels sources include the [hero treatment](https://www.pexels.com/photo/a-woman-having-a-facial-treatment-6663574/), [facial care](https://www.pexels.com/photo/woman-getting-mask-on-massage-in-spa-5240805/), [skin therapy](https://www.pexels.com/photo/woman-getting-facial-nourishing-mask-by-beautician-at-spa-salon-5069465/), [massage](https://www.pexels.com/photo/woman-doing-body-massage-6186768/), [spa experience](https://www.pexels.com/photo/close-up-shot-of-a-person-doing-a-massage-9146370/), [gift vouchers](https://www.pexels.com/photo/woman-relaxation-treatment-candles-6560270/) and [brows](https://www.pexels.com/photo/crop-visagiste-painting-eyebrows-of-client-6953617/). Retained concept assets are credited to [Unsplash](https://unsplash.com/license).
+
+The shop shows a curated, locally stored product snapshot from the [official Kireina Shopify catalogue](https://store.kireinaspa.co.nz/products.json?limit=250), checked on 3 December 2026. Each card links to its original product page for the latest price, availability and checkout.
 
 ## Owner approval before launch
 
-- Approve the brand logo, Taryn’s original portrait and any team photographs. The demo uses a typographic wordmark and leaves the portrait unset.
+- Approve the brand logo, Taryn’s original portrait and any team photographs. The supplied, unmodified AVIF logo is in use. The founder portrait remains unset.
 - Confirm Reform Fitness access, hours and the current team. The source homepage also contains a Diamond Day Spa address. Its location and contact pages retain legacy Jackson Street details.
 - Confirm the remaining Fresha services against the live calendar. Indexed Fresha listings show a different Pure Fiji Indulgence price and time, a different Deep Tissue price, and a separate Brow Shape price. The selector lists De-Stress at 105 minutes and standalone hydrodermabrasion at 50 minutes. Confirm both conflicting sauna combination prices.
 - Confirm the Google review URL and current figures, seasonal offers and review reuse. The Shopify link redirected to the live custom storefront. The Givealittle campaign was marked closed.
