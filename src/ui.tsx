@@ -1,13 +1,13 @@
-import { useState, type ReactNode } from 'react'
+import { useRef, useState, type ReactNode } from 'react'
 import { Link, NavLink } from 'react-router-dom'
-import { ChevronDown, ChevronRight, Menu, X, MapPin, Instagram, CalendarDays, Search } from 'lucide-react'
+import { ChevronDown, ChevronRight, Menu, X, MapPin, Instagram, CalendarDays } from 'lucide-react'
 import { motion, MotionConfig } from 'framer-motion'
-import { categories, treatments, treatmentPath, priceLabel, timeLabel, type Treatment } from './catalog'
+import { categories } from './catalog'
 import { photo, site, phoneLink } from './config'
 
-export function Button({to, children, secondary = false}: {to: string; children: ReactNode; secondary?: boolean}) {
+export function Button({to, children, secondary = false, label}: {to: string; children: ReactNode; secondary?: boolean; label?: string}) {
   const className = 'button' + (secondary ? ' secondary' : '')
-  return to.startsWith('/') ? <Link className={className} to={to}>{children}</Link> : <a className={className} href={to}>{children}</a>
+  return to.startsWith('/') ? <Link className={className} aria-label={label} to={to}>{children}</Link> : <a className={className} aria-label={label} href={to}>{children}</a>
 }
 export function Brand() {
   return <Link to="/" className="brand" aria-label="Kireina Beauty and Spa home"><img src={import.meta.env.BASE_URL + 'images/kireina-logo.avif'} alt="" width={690} height={382}/></Link>
@@ -15,15 +15,26 @@ export function Brand() {
 export function Header() {
   const [menu, setMenu] = useState(false)
   const [treat, setTreat] = useState(false)
-  return <header className="header" onKeyDown={event => {if (event.key === 'Escape') {setMenu(false); setTreat(false)}}}>
+  const menuToggle = useRef<HTMLButtonElement>(null)
+  const treatmentToggle = useRef<HTMLButtonElement>(null)
+  return <header className="header" onKeyDown={event => {
+    if (event.key !== 'Escape') return
+    if (treat) {
+      setTreat(false)
+      treatmentToggle.current?.focus()
+    } else if (menu) {
+      setMenu(false)
+      menuToggle.current?.focus()
+    }
+  }}>
     {site.temporary && <Link to="/contact" className="notice"><MapPin size={14}/> Temporarily welcoming you at Reform Fitness Petone <ChevronRight size={14}/></Link>}
     <div className="nav-shell">
       <Brand/>
-      <button className="menu-toggle" aria-controls="main-nav" aria-expanded={menu} aria-label={menu ? 'Close menu' : 'Open menu'} onClick={() => setMenu(!menu)}>{menu ? <X/> : <Menu/>}</button>
+      <button ref={menuToggle} type="button" className="menu-toggle" aria-controls="main-nav" aria-expanded={menu} aria-label={menu ? 'Close menu' : 'Open menu'} onClick={() => {setMenu(!menu); if (menu) setTreat(false)}}>{menu ? <X/> : <Menu/>}</button>
       <nav id="main-nav" className={menu ? 'nav open' : 'nav'} aria-label="Main navigation" onClick={event => {if ((event.target as Element).closest('a')) {setMenu(false);setTreat(false)}}}>
         <div className="drawer-brand"><Brand/></div>
         <NavLink to="/" end>Home</NavLink><NavLink to="/about">About</NavLink>
-        <button aria-expanded={treat} aria-controls="treatments-nav" onClick={() => setTreat(!treat)}>Treatments <ChevronDown size={14}/></button>
+        <button ref={treatmentToggle} type="button" aria-expanded={treat} aria-controls="treatments-nav" onClick={() => setTreat(!treat)}>Treatments <ChevronDown size={14}/></button>
         <div id="treatments-nav" hidden={!treat} className="mega">
           <Link to="/treatments">All Treatments</Link>{categories.map(group => <Link key={group.id} to={'/' + group.id}>{group.title}</Link>)}
         </div>
@@ -53,34 +64,6 @@ export function Editorial({label, title, image, children, reverse = false}: {lab
 }
 export function PageIntro({title, description, image}: {title: string; description: string; image: string}) {
   return <section className="page-intro"><div className="wrap"><div><Link className="crumb" to="/">Home</Link><h1>{title}</h1><p>{description}</p></div><figure><img src={photo(image)} alt="" fetchPriority="high"/><figcaption>Concept photography</figcaption></figure></div></section>
-}
-export function TreatmentRows({items}: {items: Treatment[]}) {
-  return <ul className="treatment-list">{items.map(item => <li key={item.id}>
-    <div><Link className="treatment-name" to={treatmentPath(item)}>{item.name}</Link><p>{item.description}</p></div>
-    <div className="treatment-meta"><strong>{priceLabel(item.price)}</strong><span>{timeLabel(item.minutes ?? item.freshaMinutes)}</span>{item.availability === 'listed' && <span className="status">Listed on Fresha{item.freshaPrice !== null && item.freshaPrice !== item.price ? ' · ' + priceLabel(item.freshaPrice) : ''}{item.minutes !== null && item.freshaMinutes !== null && item.freshaMinutes !== item.minutes ? ' · ' + timeLabel(item.freshaMinutes) : ''}</span>}{item.availability === 'check' && <span>Check current availability</span>}</div>
-    <Button to={item.booking} secondary>Book Now</Button>
-  </li>)}</ul>
-}
-export function Catalogue({category}: {category?: string}) {
-  const [query, setQuery] = useState('')
-  const [filter, setFilter] = useState('')
-  const [listed, setListed] = useState(false)
-  const results = treatments.filter(item => {
-    const group = categories.find(entry => entry.id === item.category)
-    const categoryMatch = !category || item.category === category || (category === 'advanced-skin' && ['dermapen','biorepeel'].includes(item.category))
-    return categoryMatch && (!filter || item.category === filter) && (!listed || item.availability === 'listed') && (item.name + ' ' + item.description + ' ' + group?.title).toLowerCase().includes(query.trim().toLowerCase())
-  })
-  return <Section>
-    <h2>{category ? 'Treatment menu' : 'Find a treatment'}</h2>
-    <p>Prices and times are from the original menu unless a Fresha value is shown. Check Fresha for current appointment options at Reform Fitness.</p>
-    <div className="filters">
-      <label><span><Search size={16}/> Search treatments</span><input type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Try Swedish massage"/></label>
-      {!category && <label>Category<select value={filter} onChange={event => setFilter(event.target.value)}><option value="">All categories</option>{categories.map(group => <option key={group.id} value={group.id}>{group.title}</option>)}</select></label>}
-      <label className="check"><input type="checkbox" checked={listed} onChange={event => setListed(event.target.checked)}/> Verified Fresha listings</label>
-    </div>
-    <p className="result-count" role="status">{results.length} {results.length === 1 ? 'treatment' : 'treatments'}</p>
-    {results.length ? <TreatmentRows items={results}/> : <p>Try a different search or clear your filters.</p>}
-  </Section>
 }
 export function Layout({children}: {children: ReactNode}) {
   return <MotionConfig reducedMotion="user"><a href="#main" className="skip" onClick={event => {event.preventDefault();document.getElementById('main')?.focus()}}>Skip to content</a><Header/><main id="main" tabIndex={-1}>{children}</main><Footer/></MotionConfig>

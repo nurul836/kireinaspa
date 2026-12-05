@@ -1,11 +1,11 @@
 import { useState, type FormEvent } from 'react'
 import { Link } from 'react-router-dom'
 import { Star, MapPin, Sparkles, Leaf, ShieldCheck } from 'lucide-react'
-import { motion } from 'framer-motion'
 import { categories, treatments } from './catalog'
 import { directions, googleListing, photo, phoneLink, site } from './config'
 import { Shop } from './Shop'
-import { Button, Catalogue, Editorial, Section, TreatmentRows } from './ui'
+import { Button, Editorial, Section } from './ui'
+import { Catalogue, TreatmentGrid } from './TreatmentMenu'
 
 const founder = 'Taryn Melhuish holds a Diploma in Beauty Therapy and certifications in Makeup Artistry and Skincare. She began working in beauty in 2020. An early interest in makeup developed into a passion for skincare during training. After working at a Wellington day spa, she established Kireina to give clients a calm space for personalised care.'
 const intro = 'At Kireina, we believe that caring for yourself should be a meaningful experience. Our personalised treatments bring together professional skincare, restorative rituals and thoughtful attention to your individual needs.'
@@ -77,7 +77,7 @@ export function Home() {
   ]
   const featured = ['Dilo Coconut Hydration Facial','Purifying Papaya Enzyme Facial','Vitamin C Brightening Facial','Swedish Massage','Hot Stone Massage','BioRePeel','Dermapen']
   return <>
-    <section className="hero"><motion.img src={photo('hero')} srcSet={photo('hero-mobile') + ' 800w, ' + photo('hero') + ' 1800w'} sizes="100vw" alt="" fetchPriority="high" initial={{opacity:.75}} animate={{opacity:1}} transition={{duration:.8}}/>
+    <section className="hero"><img className="hero-image" src={photo('hero')} srcSet={photo('hero-mobile') + ' 800w, ' + photo('hero') + ' 1800w'} sizes="100vw" alt="" fetchPriority="high"/>
       <div className="wrap hero-content"><p className="eyebrow">Your sanctuary in Petone</p><h1>A Moment for Yourself.<br/><em>A Ritual for Your Wellbeing.</em></h1>
       <p>Discover personalised beauty treatments, restorative massages and advanced skincare in a space inspired by the quiet elegance of Japanese wellness.</p>
       <div className="actions"><Button to="/book">Book Now</Button><Button to="/treatments" secondary>Explore Treatments</Button></div></div><span className="hero-caption">Illustrative treatment photography</span>
@@ -86,11 +86,11 @@ export function Home() {
     {site.temporary && <section className="relocation"><div className="wrap"><div><p className="eyebrow"><MapPin size={15}/> Temporary Petone location</p><h2>A New Chapter for Kireina</h2><p>While our spa is being restored, we continue to welcome you at our temporary Petone location for selected beauty and wellness treatments.</p></div><div className="actions"><Button to="/contact" secondary>View Our Temporary Location</Button><Button to="/book">Book Now</Button></div></div></section>}
     <Editorial label="Our philosophy" title="Beauty, Balance & a Little Time for You." image="facial-care"><p>{intro}</p><Button to="/about" secondary>Discover Our Story</Button></Editorial>
     <Section className="collection"><div className="section-heading"><div><p className="eyebrow">The treatment menu</p><h2>Find your ritual.</h2></div><Button to="/treatments" secondary>View All Treatments</Button></div>
-    <div className="image-grid">{homeGroups.map(([id,title]) => <article key={id}><Link to={'/' + id}><img loading="lazy" decoding="async" src={photo(categories.find(group => group.id === id)!.image)} alt=""/><h3>{title}</h3></Link>{id === 'makeup' && <Link className="sub-link" to="/spray-tanning">Explore spray tanning</Link>}</article>)}</div><p className="photo-note">Concept photography</p></Section>
-    <Section className="featured-treatments"><p className="eyebrow">Treatment prices</p><h2>Featured Treatments</h2><p>Explore the original spa menu and check Fresha for what’s available at our temporary location.</p><TreatmentRows items={featured.flatMap(name => treatments.filter(item => item.name === name))}/></Section>
+    <div className="service-categories">{homeGroups.map(([id,title]) => <article key={id}><Link to={'/' + id}><img loading="lazy" decoding="async" src={photo(categories.find(group => group.id === id)!.image)} alt=""/><h3>{title}</h3></Link>{id === 'makeup' && <Link className="sub-link" to="/spray-tanning">Explore spray tanning</Link>}</article>)}</div><p className="photo-note">Concept photography</p></Section>
+    <Section className="featured-treatments"><p className="eyebrow">Treatment prices</p><h2>Featured Treatments</h2><p>Explore the original spa menu and check Fresha for what’s available at our temporary location.</p><TreatmentGrid items={featured.flatMap(name => treatments.filter(item => item.name === name))}/></Section>
     <Editorial label="The Kireina experience" title="More Than a Treatment. A Moment of Renewal." image="spa-ritual" reverse><p>Your visit begins with a conversation about what you need. Our therapists bring professional skincare, thoughtful touch and a Japanese-inspired sense of calm to each appointment.</p><Button to="/book" secondary>Book Now</Button></Editorial>
     <Founder/>
-    <Section className="soft"><h2>Spa Packages</h2><p>Set aside time for a sequence of treatments from the original spa menu.</p><TreatmentRows items={treatments.filter(item => item.category === 'spa-packages')}/><Button to="/spa-packages" secondary>Explore Spa Packages</Button></Section>
+    <Section className="soft"><h2>Spa Packages</h2><p>Set aside time for a sequence of treatments from the original spa menu.</p><TreatmentGrid items={treatments.filter(item => item.category === 'spa-packages')}/><Button to="/spa-packages" secondary>Explore Spa Packages</Button></Section>
     <Editorial label="Skin, considered" title="Advanced Skin Treatments" image="skincare"><p>Explore Dermapen microneedling, BioRePeel, hydrodermabrasion, dermaplaning and professional facial peels. Your therapist can explain which treatments suit your goals, what recovery may involve and how to care for your skin afterwards.</p><Button to="/advanced-skin" secondary>Explore Advanced Skincare</Button></Editorial>
     <Editorial label="Kireina gift vouchers" title="Give the Gift of Time." image="gift-ritual" reverse><p>Celebrate someone special with a thoughtful beauty and wellness experience at Kireina Spa.</p><Button to={site.vouchers}>Purchase a Gift Voucher</Button></Editorial>
     <Section><div className="centred"><h2>Skincare at Kireina</h2><div className="brand-strip">{brands.map(([name]) => <span key={name}>{name}</span>)}</div><Button to="/shop" secondary>Explore Skincare</Button></div></Section>

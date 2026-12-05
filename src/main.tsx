@@ -2,9 +2,10 @@ import { useEffect } from 'react'
 import { createRoot } from 'react-dom/client'
 import { HashRouter, Link, useLocation } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { Button, Catalogue, Layout, PageIntro, Section } from './ui'
+import { Button, Layout, PageIntro, Section } from './ui'
+import { Catalogue, TreatmentDetails } from './TreatmentMenu'
 import { Home, Information } from './content'
-import { categories, treatments, priceLabel, timeLabel } from './catalog'
+import { categories, treatments } from './catalog'
 import { site } from './config'
 import pages from './pages.json'
 import './style.css'
@@ -35,13 +36,9 @@ function App() {
     if (location.key !== 'default') document.getElementById('main')?.focus({preventScroll:true})
   }, [description, item, page, title, location.key])
 
-  return <Layout><motion.div key={location.pathname} initial={{opacity:.85}} animate={{opacity:1}} transition={{duration:.24}}>
+  return <Layout><motion.div key={location.pathname} initial={page ? {opacity:.85} : false} animate={{opacity:1}} transition={{duration:.24}}>
     {!page ? <Home/> : <><PageIntro title={title} description={description} image={item?.image ?? category?.image ?? overviewImages[page] ?? 'hero'}/>
-    {item ? <Section><div className="prose"><p className="eyebrow">Treatment menu</p><h2>{priceLabel(item.price)} · {timeLabel(item.minutes ?? item.freshaMinutes)}</h2>
-      {item.availability === 'listed' && <p className="status">Listed on Fresha · {priceLabel(item.freshaPrice ?? item.price)} · {timeLabel(item.freshaMinutes ?? item.minutes)}</p>}
-      <h3>What to expect</h3><p>{item.benefits}</p><h3>Preparation</h3><p>{item.preparation}</p><h3>Aftercare</h3><p>{item.aftercare}</p>
-      <div className="actions"><Button to={item.booking}>Book Now</Button><Button to={'/' + item.category} secondary>Browse Category</Button></div><p><a href={item.source}>Original menu source</a></p>
-    </div></Section> : category || page === 'treatments' ? <><Catalogue key={page} category={category?.id}/>{page === 'advanced-skin' && <Section><div className="actions"><Button to="/dermapen">Dermapen</Button><Button to="/biorepeel" secondary>BioRePeel</Button></div></Section>}{page === 'spa-packages' && <Section><Link to="/skin-packages">Explore skin packages</Link></Section>}</> : <Information page={page}/>}</>}
+    {item ? <TreatmentDetails item={item}/> : category || page === 'treatments' ? <><Catalogue key={page} category={category?.id}/>{page === 'advanced-skin' && <Section><div className="actions"><Button to="/dermapen">Dermapen</Button><Button to="/biorepeel" secondary>BioRePeel</Button></div></Section>}{page === 'spa-packages' && <Section><Link to="/skin-packages">Explore skin packages</Link></Section>}</> : <Information page={page}/>}</>}
   </motion.div></Layout>
 }
 createRoot(document.getElementById('root')!).render(<HashRouter><App/></HashRouter>)
