@@ -10,7 +10,7 @@ export function Button({to, children, secondary = false, label}: {to: string; ch
   return to.startsWith('/') ? <Link className={className} aria-label={label} to={to}>{children}</Link> : <a className={className} aria-label={label} href={to}>{children}</a>
 }
 export function Brand({ light = false }: { light?: boolean } = {}) {
-  return <Link to="/" className="brand" aria-label="Kireina Beauty and Spa home"><img src={import.meta.env.BASE_URL + (light ? 'images/kireina-logo-white.webp' : 'images/kireina-logo-transparent.webp')} alt="" width={690} height={382}/></Link>
+  return <Link to="/" className="brand" aria-label="Kireina Beauty and Spa home"><img src={import.meta.env.BASE_URL + (light ? 'images/kireina-logo-white.webp' : 'images/kireina-logo-transparent.webp')} alt="" width={685} height={371}/></Link>
 }
 export function Header() {
   const home = useLocation().pathname === '/'

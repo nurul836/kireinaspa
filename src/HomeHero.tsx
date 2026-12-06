@@ -1,14 +1,14 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react'
 import { useReducedMotion } from 'framer-motion'
 import { photo, site } from './config'
 import { Button } from './ui'
 
 const slides = [
-  { title: 'Beauty & Wellness', image: 'spa-ritual', position: '55% 48%', copy: 'Take a moment for yourself with restorative massage and personalised beauty treatments in Petone.', links: [{ label: 'Book Now', to: site.booking }] },
-  { title: 'Advanced Skin Treatments', image: 'hero', mobileImage: 'hero-mobile', position: '64% 48%', copy: 'Explore professional facials and advanced skincare selected around your skin goals.', links: [{ label: 'Explore Treatments', to: '/advanced-skin' }, { label: 'Book Now', to: site.booking }] },
-  { title: 'Professional Skincare', image: 'skincare', position: '58% 50%', copy: 'Discover professional skincare and everyday essentials from the Kireina online store.', links: [{ label: 'Shop Now', to: site.shop }] },
-  { title: 'Gift Vouchers', image: 'gift-ritual', position: '55% 50%', copy: 'Give someone time to unwind with a Kireina Beauty & Spa gift voucher.', links: [{ label: 'Purchase Gift Voucher', to: site.vouchers }] },
+  { title: 'Beauty & Wellness', image: 'hero-wellness', mobileImage: 'hero-wellness-mobile', width: 1920, position: '57% 43%', mobilePosition: '58% 47%', copy: 'Take a moment for yourself with restorative massage and personalised beauty treatments in Petone.', links: [{ label: 'Book Now', to: site.booking }] },
+  { title: 'Advanced Skin Treatments', image: 'hero', mobileImage: 'hero-mobile', width: 1800, position: '58% 39%', mobilePosition: '49% 42%', copy: 'Explore professional facials and advanced skincare selected around your skin goals.', links: [{ label: 'Explore Treatments', to: '/advanced-skin' }, { label: 'Book Now', to: site.booking }] },
+  { title: 'Professional Skincare', image: 'hero-skincare', mobileImage: 'hero-skincare-mobile', width: 1600, position: '56% 51%', mobilePosition: '63% 49%', copy: 'Discover professional skincare and everyday essentials from the Kireina online store.', links: [{ label: 'Shop Now', to: site.shop }] },
+  { title: 'Gift Vouchers', image: 'hero-gift', mobileImage: 'hero-gift-mobile', width: 1500, position: '70% 46%', mobilePosition: '60% 48%', copy: 'Give someone time to unwind with a Kireina Beauty & Spa gift voucher.', links: [{ label: 'Purchase Gift Voucher', to: site.vouchers }] },
 ]
 
 export function HomeHero() {
@@ -64,9 +64,9 @@ export function HomeHero() {
       {slides.map((slide, slideIndex) => <img key={slide.title}
         className={index === slideIndex ? 'slider-image active' : 'slider-image'}
         src={photo(slide.image)}
-        srcSet={slide.mobileImage ? photo(slide.mobileImage) + ' 800w, ' + photo(slide.image) + ' 1800w' : undefined}
-        sizes={slide.mobileImage ? '100vw' : undefined}
-        style={{ objectPosition: slide.position }}
+        srcSet={photo(slide.mobileImage) + ' 800w, ' + photo(slide.image) + ' ' + slide.width + 'w'}
+        sizes="100vw"
+        style={{ '--slide-position': slide.position, '--slide-mobile-position': slide.mobilePosition } as CSSProperties}
         alt="" fetchPriority={slideIndex === 0 ? 'high' : 'low'} decoding="async"/>)}
     </div>
     <h1 className="sr-only">Kireina Beauty &amp; Spa</h1>
@@ -85,6 +85,6 @@ export function HomeHero() {
         {paused ? <Play size={16}/> : <Pause size={16}/>}
       </button>}
     </div>
-    {index !== 2 && <span className="hero-caption">Illustrative treatment photography</span>}
+    <span className="hero-caption">Illustrative photography</span>
   </section>
 }
