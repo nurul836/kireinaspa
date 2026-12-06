@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { ChevronDown, ChevronRight, Menu, X, MapPin, Instagram, CalendarDays, ShoppingBag } from 'lucide-react'
+import { ChevronDown, ChevronRight, Menu, X, MapPin, Instagram, CalendarDays, Gift, ShoppingBag } from 'lucide-react'
 import { motion, MotionConfig } from 'framer-motion'
 import { categories } from './catalog'
 import { photo, site, phoneLink } from './config'
@@ -52,8 +52,9 @@ export function Header() {
         <NavLink to="/spa-packages">Packages</NavLink><NavLink to="/gift-vouchers">Gift Vouchers</NavLink><NavLink to="/shop">Shop</NavLink><NavLink to="/contact">Contact</NavLink>
       </nav>
       <div className="header-actions">
-        <Link to="/shop" aria-label="Shop"><ShoppingBag size={21}/></Link>
-        {home ? <a href={site.booking} aria-label="Book Now on Fresha"><CalendarDays size={21}/></a> : <a href={site.booking} aria-label="Book Now"><CalendarDays size={21}/></a>}
+        <a href={site.shop} aria-label="Shop on Shopify" title="Shop on Shopify"><ShoppingBag size={21} aria-hidden="true"/></a>
+        <a href={site.vouchers} aria-label="Purchase a gift voucher" title="Purchase a gift voucher"><Gift size={21} aria-hidden="true"/></a>
+        <a href={site.booking} aria-label="Book Now on Fresha" title="Book Now on Fresha"><CalendarDays size={21} aria-hidden="true"/></a>
       </div>
     </div>
   </header>

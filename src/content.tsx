@@ -109,11 +109,21 @@ export function Home() {
     <Section className="collection"><div className="section-heading"><div><p className="eyebrow">The treatment menu</p><h2>Find your ritual.</h2></div><Button to="/treatments" secondary>View All Treatments</Button></div>
     <div className="service-categories">{homeGroups.map(([id,title]) => <article key={id}><Link to={'/' + id}><img loading="lazy" decoding="async" src={photo(categories.find(group => group.id === id)!.image)} alt=""/><h3>{title}</h3></Link>{id === 'makeup' && <Link className="sub-link" to="/spray-tanning">Explore spray tanning</Link>}</article>)}</div><p className="photo-note">Concept photography</p></Section>
     <Section className="featured-treatments"><p className="eyebrow">Treatment prices</p><h2>Featured Treatments</h2><p>Explore the original spa menu and check Fresha for what’s available at our temporary location.</p><TreatmentGrid items={featured.flatMap(name => treatments.filter(item => item.name === name))}/></Section>
+    <Section className="gift-highlight">
+      <div className="gift-feature">
+        <div className="gift-feature-copy">
+          <h2>Give the Gift of Beauty &amp; Relaxation</h2>
+          <p>Treat someone special to a luxurious beauty and wellness experience at Kireina Beauty &amp; Spa.</p>
+          <Button to={site.vouchers}>PURCHASE GIFT VOUCHER</Button>
+        </div>
+        <img src={photo('hero-editorial-gift')} srcSet={photo('hero-editorial-gift-mobile') + ' 800w, ' + photo('hero-editorial-gift') + ' 1920w'}
+          sizes="(max-width: 760px) 100vw, 55vw" alt="Ivory and gold gift boxes with satin ribbons" width={1920} height={1280} loading="lazy" decoding="async"/>
+      </div>
+    </Section>
     <Editorial label="The Kireina experience" title="More Than a Treatment. A Moment of Renewal." image="spa-ritual" reverse><p>Your visit begins with a conversation about what you need. Our therapists bring professional skincare, thoughtful touch and a Japanese-inspired sense of calm to each appointment.</p><Button to={site.booking} secondary>Book Now</Button></Editorial>
     <Founder/>
     <Section className="soft"><h2>Spa Packages</h2><p>Set aside time for a sequence of treatments from the original spa menu.</p><TreatmentGrid items={treatments.filter(item => item.category === 'spa-packages')}/><Button to="/spa-packages" secondary>Explore Spa Packages</Button></Section>
     <Editorial label="Skin, considered" title="Advanced Skin Treatments" image="skincare"><p>Explore Dermapen microneedling, BioRePeel, hydrodermabrasion, dermaplaning and professional facial peels. Your therapist can explain which treatments suit your goals, what recovery may involve and how to care for your skin afterwards.</p><Button to="/advanced-skin" secondary>Explore Advanced Skincare</Button></Editorial>
-    <Editorial label="Kireina gift vouchers" title="Give the Gift of Time." image="gift-ritual" reverse><p>Celebrate someone special with a thoughtful beauty and wellness experience at Kireina Spa.</p><Button to={site.vouchers}>Purchase a Gift Voucher</Button></Editorial>
     <Section><div className="centred"><h2>Skincare at Kireina</h2><div className="brand-strip">{brands.map(([name]) => <span key={name}>{name}</span>)}</div><Button to="/shop" secondary>Explore Skincare</Button></div></Section>
     <Reviews/>
     <Section className="soft"><div className="centred"><h2>Rebuilding Kireina</h2><p>Following the fire at our spa, we’re welcoming guests at Reform Fitness while we work towards a new home. Thank you to the Petone community for every message, booking and act of support.</p>{site.fundraiser && <Button to={site.fundraiser}>Support Kireina</Button>}</div></Section>

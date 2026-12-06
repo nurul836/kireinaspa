@@ -9,7 +9,7 @@ export const site = {
   mobile: '+64 21 468 234',
   fresha: 'https://www.fresha.com/a/kireina-beauty-spa-lower-hutt-37a-victoria-street-h2e2cmrx',
   booking: 'https://www.fresha.com/book-now/kireina-spa-u8r1idff/all-offer?pId=2849841&share=true',
-  vouchers: 'https://www.fresha.com/book-now/kireina-spa-u8r1idff/gift-cards?share=true&pId=2849841',
+  vouchers: 'https://www.fresha.com/en-GB/a/kireina-beauty-spa-lower-hutt-37a-victoria-street-h2e2cmrx/gift-cards?share=true&pId=2849841&menu=true',
   shop: 'https://store.kireinaspa.co.nz/',
   instagram: 'https://www.instagram.com/kireina.spa/',
   googleRating: '4.9',

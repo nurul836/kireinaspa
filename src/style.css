@@ -340,3 +340,24 @@ h1,h2,h3,.footer-grid a{overflow-wrap:anywhere}
   .header-actions{gap:0}
   .header-actions a{width:40px}
 }
+
+/* Voucher feature and compact header actions. */
+.gift-highlight{background:#f2e7dc}
+.gift-feature{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2rem,7vw,7rem);align-items:center}
+.gift-feature-copy h2{color:var(--brown);max-width:13ch}
+.gift-feature-copy p{max-width:36ch;color:var(--muted);margin:1.15rem 0 1.6rem}
+.gift-feature-copy .button{letter-spacing:.08em}
+.gift-feature>img{aspect-ratio:5/4;height:auto;object-fit:cover;object-position:75% 50%}
+@media(max-width:760px){
+  .gift-feature{grid-template-columns:minmax(0,1fr);gap:1.75rem}
+  .gift-feature>img{aspect-ratio:4/3}
+}
+@media(max-width:480px){
+  .header-actions{gap:0}
+  .header-actions a{width:34px}
+}
+@media(max-width:385px){.header-actions a{width:30px}}
+@media(max-width:365px){
+  .header .nav-shell{padding-inline:.5rem;column-gap:0}
+  .header-actions a{width:28px}
+}
