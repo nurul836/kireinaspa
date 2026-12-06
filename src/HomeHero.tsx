@@ -1,14 +1,14 @@
 import { useEffect, useRef, useState, type CSSProperties } from 'react'
-import { ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react'
+import { Pause, Play } from 'lucide-react'
 import { useReducedMotion } from 'framer-motion'
 import { photo, site } from './config'
 import { Button } from './ui'
 
 const slides = [
-  { title: 'Beauty & Wellness', image: 'hero-wellness', mobileImage: 'hero-wellness-mobile', width: 1920, position: '57% 43%', mobilePosition: '58% 47%', copy: 'Take a moment for yourself with restorative massage and personalised beauty treatments in Petone.', links: [{ label: 'Book Now', to: site.booking }] },
-  { title: 'Advanced Skin Treatments', image: 'hero', mobileImage: 'hero-mobile', width: 1800, position: '58% 39%', mobilePosition: '49% 42%', copy: 'Explore professional facials and advanced skincare selected around your skin goals.', links: [{ label: 'Explore Treatments', to: '/advanced-skin' }, { label: 'Book Now', to: site.booking }] },
-  { title: 'Professional Skincare', image: 'hero-skincare', mobileImage: 'hero-skincare-mobile', width: 1600, position: '56% 51%', mobilePosition: '63% 49%', copy: 'Discover professional skincare and everyday essentials from the Kireina online store.', links: [{ label: 'Shop Now', to: site.shop }] },
-  { title: 'Gift Vouchers', image: 'hero-gift', mobileImage: 'hero-gift-mobile', width: 1500, position: '70% 46%', mobilePosition: '60% 48%', copy: 'Give someone time to unwind with a Kireina Beauty & Spa gift voucher.', links: [{ label: 'Purchase Gift Voucher', to: site.vouchers }] },
+  { title: 'BEAUTY & WELLNESS', image: 'hero-wellness', mobileImage: 'hero-wellness-mobile', width: 1920, position: '57% 43%', mobilePosition: '58% 47%', copy: 'Your moment of relaxation and rejuvenation.', links: [{ label: 'BOOK NOW', to: site.booking }] },
+  { title: 'ADVANCED SKINCARE', image: 'hero', mobileImage: 'hero-mobile', width: 1800, position: '58% 39%', mobilePosition: '49% 42%', copy: 'Personalised treatments for beautiful, healthy-looking skin.', links: [{ label: 'EXPLORE TREATMENTS', to: '/advanced-skin' }, { label: 'BOOK NOW', to: site.booking }] },
+  { title: 'PROFESSIONAL SKINCARE', image: 'hero-skincare', mobileImage: 'hero-skincare-mobile', width: 1600, position: '56% 51%', mobilePosition: '63% 49%', copy: 'Discover our carefully selected skincare collection.', links: [{ label: 'SHOP NOW', to: site.shop }] },
+  { title: 'GIFT VOUCHERS', image: 'hero-editorial-gift', mobileImage: 'hero-editorial-gift-mobile', width: 1920, position: '65% 50%', mobilePosition: '78% 44%', copy: 'Give the gift of beauty and relaxation.', links: [{ label: 'PURCHASE VOUCHER', to: site.vouchers }] },
 ]
 
 export function HomeHero() {
@@ -20,7 +20,6 @@ export function HomeHero() {
   const [visible, setVisible] = useState(() => !document.hidden)
   const reducedMotion = useReducedMotion()
   const touchStart = useRef<{ x: number; y: number } | null>(null)
-  const current = slides[index]
 
   function step(direction: number) {
     setIndex(value => (value + direction + slides.length) % slides.length)
@@ -38,7 +37,7 @@ export function HomeHero() {
     return () => window.clearTimeout(timer)
   }, [index, paused, hovered, focused, touching, reducedMotion, visible])
 
-  return <section className="hero home-slider" aria-label="Kireina highlights" aria-roledescription="carousel"
+  return <section className="home-slider" aria-label="Kireina highlights" aria-roledescription="carousel"
     onPointerEnter={event => { if (event.pointerType === 'mouse') setHovered(true) }}
     onPointerLeave={event => { if (event.pointerType === 'mouse') setHovered(false) }}
     onFocusCapture={() => setFocused(true)}
@@ -70,21 +69,33 @@ export function HomeHero() {
         alt="" fetchPriority={slideIndex === 0 ? 'high' : 'low'} decoding="async"/>)}
     </div>
     <h1 className="sr-only">Kireina Beauty &amp; Spa</h1>
-    <div className="wrap hero-content slider-copy" key={current.title} role="group" aria-roledescription="slide" aria-label={(index + 1) + ' of ' + slides.length}>
-      <p className="eyebrow">Kireina Beauty &amp; Spa · Petone</p>
-      <h2>{current.title}</h2>
-      <p>{current.copy}</p>
-      <div className="actions">{current.links.map((link, i) => <Button key={link.label} to={link.to} secondary={i > 0}>{link.label}</Button>)}</div>
+    <div className="slider-stage">
+      {slides.map((slide, slideIndex) => {
+        const active = index === slideIndex
+        return <div className={active ? 'slider-copy active' : 'slider-copy'} key={slide.title}
+          role="group" aria-roledescription="slide" aria-label={(slideIndex + 1) + ' of ' + slides.length}
+          aria-hidden={!active} inert={!active}>
+          <h2>{slide.title}</h2>
+          <p>{slide.copy}</p>
+          <div className="actions">{slide.links.map(link => <Button key={link.label} to={link.to}>{link.label}</Button>)}</div>
+        </div>
+      })}
     </div>
-    <div className="slider-controls" role="group" aria-label="Choose a slide">
-      <button type="button" aria-label="Previous slide" onClick={() => step(-1)}><ChevronLeft size={19}/></button>
+    <div className="slider-controls" role="group" aria-label="Choose a slide" onKeyDown={event => {
+      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return
+      event.preventDefault()
+      const offset = event.key === 'ArrowRight' ? 1 : -1
+      const dots = Array.from(event.currentTarget.querySelectorAll('button'))
+      const currentDot = dots.indexOf(document.activeElement as HTMLButtonElement)
+      const next = (currentDot + offset + dots.length) % dots.length
+      dots[next]?.focus()
+      setIndex(next)
+    }}>
       {slides.map((slide, slideIndex) => <button key={slide.title} type="button" className="slider-dot"
         aria-label={slide.title} aria-current={index === slideIndex ? 'true' : undefined} onClick={() => setIndex(slideIndex)}><span/></button>)}
-      <button type="button" aria-label="Next slide" onClick={() => step(1)}><ChevronRight size={19}/></button>
-      {!reducedMotion && <button type="button" aria-label={paused ? 'Resume autoplay' : 'Pause autoplay'} onClick={() => setPaused(!paused)}>
-        {paused ? <Play size={16}/> : <Pause size={16}/>}
-      </button>}
     </div>
-    <span className="hero-caption">Illustrative photography</span>
+    {!reducedMotion && <button className="slider-pause" type="button" aria-label={paused ? 'Resume autoplay' : 'Pause autoplay'} onClick={() => setPaused(!paused)}>
+      {paused ? <Play size={15}/> : <Pause size={15}/>}
+    </button>}
   </section>
 }
