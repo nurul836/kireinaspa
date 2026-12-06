@@ -4,6 +4,7 @@ import { Star, MapPin, Sparkles, Leaf, ShieldCheck } from 'lucide-react'
 import { categories, treatments } from './catalog'
 import { directions, googleListing, photo, phoneLink, site } from './config'
 import { Shop } from './Shop'
+import { HomeHero } from './HomeHero'
 import { Button, Editorial, Section } from './ui'
 import { Catalogue, TreatmentGrid } from './TreatmentMenu'
 
@@ -77,11 +78,7 @@ export function Home() {
   ]
   const featured = ['Dilo Coconut Hydration Facial','Purifying Papaya Enzyme Facial','Vitamin C Brightening Facial','Swedish Massage','Hot Stone Massage','BioRePeel','Dermapen']
   return <>
-    <section className="hero"><img className="hero-image" src={photo('hero')} srcSet={photo('hero-mobile') + ' 800w, ' + photo('hero') + ' 1800w'} sizes="100vw" alt="" fetchPriority="high"/>
-      <div className="wrap hero-content"><p className="eyebrow">Your sanctuary in Petone</p><h1>A Moment for Yourself.<br/><em>A Ritual for Your Wellbeing.</em></h1>
-      <p>Discover personalised beauty treatments, restorative massages and advanced skincare in a space inspired by the quiet elegance of Japanese wellness.</p>
-      <div className="actions"><Button to="/book">Book Now</Button><Button to="/treatments" secondary>Explore Treatments</Button></div></div><span className="hero-caption">Illustrative treatment photography</span>
-    </section>
+    <HomeHero/>
     <div className="trust"><div className="wrap"><Link className="trust-rating" to="/reviews"><Star size={17} fill="currentColor"/> <strong>{site.googleRating}/5</strong> on Google <span>· {site.googleReviewCount} reviews</span></Link><span><ShieldCheck size={18}/> Qualified beauty therapist</span><span><Sparkles size={18}/> Personalised treatments</span><span><Leaf size={18}/> Premium skincare brands</span></div></div>
     {site.temporary && <section className="relocation"><div className="wrap"><div><p className="eyebrow"><MapPin size={15}/> Temporary Petone location</p><h2>A New Chapter for Kireina</h2><p>While our spa is being restored, we continue to welcome you at our temporary Petone location for selected beauty and wellness treatments.</p></div><div className="actions"><Button to="/contact" secondary>View Our Temporary Location</Button><Button to="/book">Book Now</Button></div></div></section>}
     <Editorial label="Our philosophy" title="Beauty, Balance & a Little Time for You." image="facial-care"><p>{intro}</p><Button to="/about" secondary>Discover Our Story</Button></Editorial>

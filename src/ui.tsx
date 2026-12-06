@@ -1,6 +1,6 @@
-import { useRef, useState, type ReactNode } from 'react'
-import { Link, NavLink } from 'react-router-dom'
-import { ChevronDown, ChevronRight, Menu, X, MapPin, Instagram, CalendarDays } from 'lucide-react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { Link, NavLink, useLocation } from 'react-router-dom'
+import { ChevronDown, ChevronRight, Menu, X, MapPin, Instagram, CalendarDays, ShoppingBag } from 'lucide-react'
 import { motion, MotionConfig } from 'framer-motion'
 import { categories } from './catalog'
 import { photo, site, phoneLink } from './config'
@@ -13,11 +13,21 @@ export function Brand() {
   return <Link to="/" className="brand" aria-label="Kireina Beauty and Spa home"><img src={import.meta.env.BASE_URL + 'images/kireina-logo.avif'} alt="" width={690} height={382}/></Link>
 }
 export function Header() {
+  const home = useLocation().pathname === '/'
+  const [scrolled, setScrolled] = useState(() => window.scrollY > 24)
   const [menu, setMenu] = useState(false)
   const [treat, setTreat] = useState(false)
   const menuToggle = useRef<HTMLButtonElement>(null)
   const treatmentToggle = useRef<HTMLButtonElement>(null)
-  return <header className="header" onKeyDown={event => {
+  useEffect(() => {
+    if (!home) return
+    const update = () => setScrolled(window.scrollY > 24)
+    update()
+    window.addEventListener('scroll', update, { passive: true })
+    return () => window.removeEventListener('scroll', update)
+  }, [home])
+  const className = 'header' + (home ? ' home-header' : '') + (home && !scrolled && !menu && !treat ? ' over-hero' : '')
+  return <header className={className} onKeyDown={event => {
     if (event.key !== 'Escape') return
     if (treat) {
       setTreat(false)
@@ -40,7 +50,10 @@ export function Header() {
         </div>
         <NavLink to="/spa-packages">Packages</NavLink><NavLink to="/gift-vouchers">Gift Vouchers</NavLink><NavLink to="/shop">Shop</NavLink><NavLink to="/contact">Contact</NavLink>
       </nav>
-      <div className="desktop-book"><Button to="/book">Book Now</Button></div>
+      {home ? <div className="hero-header-actions">
+        <Link to="/shop" aria-label="Shop"><ShoppingBag size={21}/></Link>
+        <a href={site.booking} aria-label="Book Now on Fresha"><CalendarDays size={21}/></a>
+      </div> : <div className="desktop-book"><Button to="/book">Book Now</Button></div>}
     </div>
   </header>
 }
