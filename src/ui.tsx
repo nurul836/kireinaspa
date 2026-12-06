@@ -9,8 +9,8 @@ export function Button({to, children, secondary = false, label}: {to: string; ch
   const className = 'button' + (secondary ? ' secondary' : '')
   return to.startsWith('/') ? <Link className={className} aria-label={label} to={to}>{children}</Link> : <a className={className} aria-label={label} href={to}>{children}</a>
 }
-export function Brand() {
-  return <Link to="/" className="brand" aria-label="Kireina Beauty and Spa home"><img src={import.meta.env.BASE_URL + 'images/kireina-logo.avif'} alt="" width={690} height={382}/></Link>
+export function Brand({ light = false }: { light?: boolean } = {}) {
+  return <Link to="/" className="brand" aria-label="Kireina Beauty and Spa home"><img src={import.meta.env.BASE_URL + (light ? 'images/kireina-logo-white.webp' : 'images/kireina-logo-transparent.webp')} alt="" width={690} height={382}/></Link>
 }
 export function Header() {
   const home = useLocation().pathname === '/'
@@ -26,7 +26,8 @@ export function Header() {
     window.addEventListener('scroll', update, { passive: true })
     return () => window.removeEventListener('scroll', update)
   }, [home])
-  const className = 'header' + (home ? ' home-header' : '') + (home && !scrolled && !menu && !treat ? ' over-hero' : '')
+  const overHero = home && !scrolled && !menu && !treat
+  const className = 'header' + (home ? ' home-header' : '') + (overHero ? ' over-hero' : '')
   return <header className={className} onKeyDown={event => {
     if (event.key !== 'Escape') return
     if (treat) {
@@ -37,9 +38,9 @@ export function Header() {
       menuToggle.current?.focus()
     }
   }}>
-    {site.temporary && <Link to="/contact" className="notice"><MapPin size={14}/> Temporarily welcoming you at Reform Fitness Petone <ChevronRight size={14}/></Link>}
+    {site.temporary && <Link to="/contact" className="notice"><MapPin size={13} aria-hidden="true"/><span className="notice-full">Temporarily welcoming you at Reform Fitness Petone</span><span className="notice-short">Temporary location · Reform Fitness Petone</span><ChevronRight size={13} aria-hidden="true"/></Link>}
     <div className="nav-shell">
-      <Brand/>
+      <Brand light={overHero}/>
       <button ref={menuToggle} type="button" className="menu-toggle" aria-controls="main-nav" aria-expanded={menu} aria-label={menu ? 'Close menu' : 'Open menu'} onClick={() => {setMenu(!menu); if (menu) setTreat(false)}}>{menu ? <X/> : <Menu/>}</button>
       <nav id="main-nav" className={menu ? 'nav open' : 'nav'} aria-label="Main navigation" onClick={event => {if ((event.target as Element).closest('a')) {setMenu(false);setTreat(false)}}}>
         <div className="drawer-brand"><Brand/></div>
@@ -50,10 +51,10 @@ export function Header() {
         </div>
         <NavLink to="/spa-packages">Packages</NavLink><NavLink to="/gift-vouchers">Gift Vouchers</NavLink><NavLink to="/shop">Shop</NavLink><NavLink to="/contact">Contact</NavLink>
       </nav>
-      {home ? <div className="hero-header-actions">
+      <div className="header-actions">
         <Link to="/shop" aria-label="Shop"><ShoppingBag size={21}/></Link>
-        <a href={site.booking} aria-label="Book Now on Fresha"><CalendarDays size={21}/></a>
-      </div> : <div className="desktop-book"><Button to="/book">Book Now</Button></div>}
+        {home ? <a href={site.booking} aria-label="Book Now on Fresha"><CalendarDays size={21}/></a> : <Link to="/book" aria-label="Book Now"><CalendarDays size={21}/></Link>}
+      </div>
     </div>
   </header>
 }
