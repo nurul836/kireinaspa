@@ -1,119 +1,3003 @@
 [
   {
-    "handle": "purastat-5-cleanser-100ml",
-    "name": "Purastat 5 Cleanser 100ml",
-    "description": "A gently exfoliating foaming cleanser for removing makeup, excess oil and daily build-up.",
-    "category": "Cleansers",
-    "price": 38,
-    "from": false,
-    "url": "https://store.kireinaspa.co.nz/products/purastat-5-cleanser-100ml"
+    "handle": "untitled-sep28_13-29-44",
+    "name": "Moringa Shower Gel 280ml",
+    "description": "Immerse yourself in the tropical luxury of our Coconut Milk Shower Gel. Natural coconut and sugar cane cleansers delicately remove impurities, leaving your skin rejuvenated. Packed with moisturizing ingredients, this shower gel…",
+    "collectionHandles": [
+      "body-wash-scrubs-bath",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/untitled-sep28_13-29-44"
   },
   {
-    "handle": "vitamin-c-foaming-oil-cleanser-190ml",
-    "name": "Vitamin C Foaming Oil Cleanser 190ml",
-    "description": "A foaming oil cleanser with Kakadu plum and papaya extracts.",
-    "category": "Cleansers",
-    "price": 55,
-    "from": false,
-    "url": "https://store.kireinaspa.co.nz/products/vitamin-c-foaming-oil-cleanser-190ml"
-  },
-  {
-    "handle": "torriden-dive-in-serum",
-    "name": "Torriden DIVE IN Serum",
-    "description": "A lightweight hyaluronic acid serum for skin that feels dry or dehydrated.",
-    "category": "Serums & Moisturisers",
-    "price": 32,
-    "from": false,
-    "url": "https://store.kireinaspa.co.nz/products/torriden-dive-in-serum"
-  },
-  {
-    "handle": "harmonize-microbiome-moisturiser-cosmedix-53g",
-    "name": "Harmonize Microbiome Moisturiser Cosmedix 53g",
-    "description": "A moisturiser formulated to support hydration and the skin barrier.",
-    "category": "Serums & Moisturisers",
-    "price": 130,
-    "from": false,
-    "url": "https://store.kireinaspa.co.nz/products/harmonize-microbiome-moisturiser-cosmedix-53g"
-  },
-  {
-    "handle": "aspect-phyto-defence-antioxidant-serum-30ml",
-    "name": "Aspect Phyto-Defence Antioxidant Serum 30ml",
-    "description": "An antioxidant serum with ingredients selected to support the skin barrier.",
-    "category": "Serums & Moisturisers",
-    "price": 173,
-    "from": false,
-    "url": "https://store.kireinaspa.co.nz/products/aspect-phyto-defence-antioxidant-serum-30ml"
-  },
-  {
-    "handle": "cosmedix-clarity-serum",
-    "name": "Cosmedix Clarity Serum",
-    "description": "A clarifying serum formulated with retinol for oily or congested skin.",
-    "category": "Serums & Moisturisers",
-    "price": 93,
-    "from": false,
-    "url": "https://store.kireinaspa.co.nz/products/cosmedix-clarity-serum"
-  },
-  {
-    "handle": "pdrn-pink-vita-coating-mask",
-    "name": "PDRN Pink Vita Coating Mask",
-    "description": "A single-use sheet mask for a hydrated, more luminous-looking complexion.",
-    "category": "Masks & Lip Care",
-    "price": 12,
-    "from": false,
-    "url": "https://store.kireinaspa.co.nz/products/pdrn-pink-vita-coating-mask"
+    "handle": "glow-ritual",
+    "name": "Glow Ritual",
+    "description": "Give the gift of island radiance with Pure Fiji’s Glow Ritual, a luminous pairing designed to nourish, soften and add a beautiful touch of shimmer. Smooth the Shimmer Oil over the skin to leave it feeling silky and glowing with a…",
+    "collectionHandles": [],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/glow-ritual"
   },
   {
     "handle": "aspect-hydrating-lip-balm",
     "name": "Aspect Hydrating Lip Balm 5g",
-    "description": "A lip balm with natural oils, shea butter and beeswax.",
-    "category": "Masks & Lip Care",
-    "price": 17,
-    "from": false,
+    "description": "A restorative lip balm with natural oils, skin nurturing shea butter, and beeswax provides a soothing touch as it deeply nourishes, hydrates, and protects your lips. Perfect for anyone seeking to keep their lips moisturised, soft,…",
+    "collectionHandles": [],
+    "image": true,
     "url": "https://store.kireinaspa.co.nz/products/aspect-hydrating-lip-balm"
-  },
-  {
-    "handle": "moringa-coconut-sugar-scrub",
-    "name": "Moringa Coconut Sugar Scrub 300ml",
-    "description": "A coconut sugar scrub with raw sugarcane crystals to polish and soften the body.",
-    "category": "Bath & Body",
-    "price": 55,
-    "from": false,
-    "url": "https://store.kireinaspa.co.nz/products/moringa-coconut-sugar-scrub"
-  },
-  {
-    "handle": "exotic-oil-coconut-236ml-1",
-    "name": "Exotic Oil Coconut 240ml",
-    "description": "A coconut-scented oil for the bath or for smoothing over skin.",
-    "category": "Bath & Body",
-    "price": 52,
-    "from": false,
-    "url": "https://store.kireinaspa.co.nz/products/exotic-oil-coconut-236ml-1"
   },
   {
     "handle": "aspect-event-prep-kit",
     "name": "Aspect Event Prep Kit",
-    "description": "A skincare set that includes a fruit enzyme mask and a lip perfecting mask.",
-    "category": "Sets & Gifts",
-    "price": 120,
-    "from": false,
+    "description": "Fruit Enzyme Mask: Invigorate skin with this exfoliating gel-mask. Harnessing the power of fruit enzymes to help remove lifeless skin cells, revealing a smoother, more radiant-looking appearance. Lip Perfecting Mask: Visibly plump…",
+    "collectionHandles": [],
+    "image": true,
     "url": "https://store.kireinaspa.co.nz/products/aspect-event-prep-kit"
+  },
+  {
+    "handle": "harmonize-microbiome-moisturiser-cosmedix-53g",
+    "name": "Harmonize Microbiome Moisturiser Cosmedix 53g",
+    "description": "Harmonize is a Microbiome Boosting Moisturizer that helps restore a healthy microbiome and increase hydration for a more balanced, smoother-looking complexion. All skin types, Combination, Normal, Post-Treatment, Aging,…",
+    "collectionHandles": [
+      "cosmedix"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/harmonize-microbiome-moisturiser-cosmedix-53g"
+  },
+  {
+    "handle": "skin-thirst-cosmedix",
+    "name": "Skin Thirst Cosmedix",
+    "description": "Skin Thirst is a lightweight Moisturizing Hyaluronic Acid Cream with Witch Hazel and Lecithin that helps plump the look of skin with hydration and blurs the appearance of fine lines and large pores for a more vibrant-looking…",
+    "collectionHandles": [
+      "cosmedix"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/skin-thirst-cosmedix"
+  },
+  {
+    "handle": "aspect-abc-edit",
+    "name": "Aspect ABC Edit",
+    "description": "Retinol Brulee: A refining night serum containing retinol, that helps smooth the appearance of fine lines and wrinkles, revealing more youthful-looking skin. Extreme B 17: A powerhouse serum formulated with B vitamins to support…",
+    "collectionHandles": [
+      "aspect-skincare-nz",
+      "gifts",
+      "skincare-gift-sets"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/aspect-abc-edit"
+  },
+  {
+    "handle": "white-gingerlily-shower-gel-280ml",
+    "name": "White Gingerlily Shower Gel 280ml",
+    "description": "Immerse yourself in the tropical luxury of our Coconut Milk Shower Gel. Natural coconut and sugar cane cleansers delicately remove impurities, leaving your skin rejuvenated. Packed with moisturizing ingredients, this shower gel…",
+    "collectionHandles": [
+      "pure-fiji-cleanser",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/white-gingerlily-shower-gel-280ml"
+  },
+  {
+    "handle": "hand-creme-coconut-lime-blossom-120ml",
+    "name": "Hand Creme Coconut Lime Blossom 120ml",
+    "description": "A powerful formula for supreme softness, Pure Fiji hand cremes are quickly absorbed into the skin. Enriched with fresh coconut milk, nourishing organic seed",
+    "collectionHandles": [
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hand-creme-coconut-lime-blossom-120ml"
+  },
+  {
+    "handle": "hand-creme-dragonfruit-120ml",
+    "name": "Hand Creme Dragonfruit 120ml",
+    "description": "A powerful formula for supreme softness, Pure Fiji hand cremes are quickly absorbed into the skin. Enriched with fresh coconut milk, nourishing organic seed",
+    "collectionHandles": [
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hand-creme-dragonfruit-120ml"
+  },
+  {
+    "handle": "hand-creme-coconut-120ml",
+    "name": "Hand Creme Coconut 120ml",
+    "description": "A powerful formula for supreme softness, Pure Fiji hand cremes are quickly absorbed into the skin. Enriched with fresh coconut milk, nourishing organic seed",
+    "collectionHandles": [
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hand-creme-coconut-120ml"
+  },
+  {
+    "handle": "hand-creme-guava-120ml",
+    "name": "Hand Creme Guava 120ml",
+    "description": "A powerful formula for supreme softness, Pure Fiji hand cremes are quickly absorbed into the skin. Enriched with fresh coconut milk, nourishing organic seed",
+    "collectionHandles": [
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hand-creme-guava-120ml"
+  },
+  {
+    "handle": "coconut-crush-scrub-coconut",
+    "name": "Coconut Crush Scrub Coconut 117ml",
+    "description": "A decadent coconut crème scrub infused with crushed coconut shells from the South Pacific for a smoother exfoliation.",
+    "collectionHandles": [
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-crush-scrub-coconut"
+  },
+  {
+    "handle": "hand-creme-nono-120ml",
+    "name": "Hand Creme Noni 120ml",
+    "description": "A powerful formula for supreme softness, Pure Fiji hand cremes are quickly absorbed into the skin. Enriched with fresh coconut milk, nourishing organic seed",
+    "collectionHandles": [
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hand-creme-nono-120ml"
+  },
+  {
+    "handle": "bath-soak-moringa",
+    "name": "Bath Soak Moringa 415ml",
+    "description": "Luxurious and creamy, this hydrating Coconut Milk Bath Soak combines fresh Coconut milk, cold-pressed Virgin Coconut, Dilo, Sikeci, and Macadamia seed oils. Immerse yourself in the art of relaxation, letting your body and soul…",
+    "collectionHandles": [
+      "body-wash-scrubs-bath",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/bath-soak-moringa"
+  },
+  {
+    "handle": "bath-soak-white-gingerlily",
+    "name": "Bath Soak White Gingerlily 415ml",
+    "description": "Luxurious and creamy, this hydrating Coconut Milk Bath Soak combines fresh Coconut milk, cold-pressed Virgin Coconut, Dilo, Sikeci, and Macadamia seed oils. Immerse yourself in the art of relaxation, letting your body and soul…",
+    "collectionHandles": [
+      "body-wash-scrubs-bath",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/bath-soak-white-gingerlily"
+  },
+  {
+    "handle": "pure-fiji-coconut-sugar-lip-polish",
+    "name": "Pure Fiji Coconut Sugar Lip Polish",
+    "description": "Smooth and refine lips with this 2 in 1 treatment. Coconut sugar rub and cold pressed organic coconut and dilo oils will buff away dry, flaky skin and infuse moisture, leaving lips soft and supple. 99% Natural Origin",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-exfoliating-scrub",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/pure-fiji-coconut-sugar-lip-polish"
+  },
+  {
+    "handle": "cosmedix-benefit-clean-150ml",
+    "name": "Cosmedix Benefit Clean 150ml",
+    "description": "Meet Benefit Clean—the Gentle Cleanser that’s more than just a face wash. Rich in antioxidants, this lightweight gel facial cleanser refreshes and awakens the skin by delicately removing impurities. Formulated with refreshing…",
+    "collectionHandles": [
+      "cosmedix"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/cosmedix-benefit-clean-150ml"
+  },
+  {
+    "handle": "cosmedix-clarity-serum",
+    "name": "Cosmedix Clarity Serum",
+    "description": "Designed as a skin-clarifying super serum, Clarity is formulated with two powerhouse ingredients: Retinol, a form of Vitamin A which helps exfoliate and helps reduce the appearance of oil to help skin appear firmer and…",
+    "collectionHandles": [],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/cosmedix-clarity-serum"
   },
   {
     "handle": "aspect-mini-trio-kit",
     "name": "Aspect Mini Trio Kit",
-    "description": "Three Aspect masks in 30 ml sizes, packaged for gifting or travel.",
-    "category": "Sets & Gifts",
-    "price": 99,
-    "from": false,
+    "description": "Discover three of our most-loved masks in 30ml sizes, beautifully packaged and perfect for gifting. Whether you're exploring new skincare favourites or searching for a thoughtful gift, the Mini Mask Trio adds a touch of luxury.…",
+    "collectionHandles": [
+      "aspect-skincare-nz",
+      "gifts",
+      "skincare-gift-sets"
+    ],
+    "image": true,
     "url": "https://store.kireinaspa.co.nz/products/aspect-mini-trio-kit"
+  },
+  {
+    "handle": "marine-youth-renewal-oil-30ml",
+    "name": "Marine Youth Renewal Oil 30ml",
+    "description": "A restorative face oil enriched with a triple algae marine complex that keeps the skin balanced and hydrated as it fortifies the skin's barrier to help prevent moisture loss, boosting hydration for plumper, visibly firmer, smoother…",
+    "collectionHandles": [
+      "aspect-serum",
+      "oil"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/marine-youth-renewal-oil-30ml"
+  },
+  {
+    "handle": "aspect-sheer-matte-50g",
+    "name": "Aspect Sheer Matte 50g",
+    "description": "Sheer Matte is the ultimate skin-perfecting moisturiser for oily, blemish-prone skin and uneven complexions. This lightweight moisturiser helps maintain optimal hydration while delivering a refined, mattified finish. Lightweight…",
+    "collectionHandles": [
+      "aspect-moisturisers-nz",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/aspect-sheer-matte-50g"
+  },
+  {
+    "handle": "aspect-phyto-defence-antioxidant-serum-30ml",
+    "name": "Aspect Phyto-Defence Antioxidant Serum 30ml",
+    "description": "Antioxidant support is the foundation of any great skincare routine. Formulated with advanced antioxidants and barrier-supporting ingredients. Aspect Phyto-Defence Super Antioxidant Serum is the cornerstone of the ultimate age…",
+    "collectionHandles": [],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/aspect-phyto-defence-antioxidant-serum-30ml"
+  },
+  {
+    "handle": "aspect-sculpt-glow-kit",
+    "name": "Aspect Sculpt & Glow Kit",
+    "description": "Elevate your skincare ritual with the Sculpt and Glow Kit, designed to enhance radiance and refine facial contours. Featuring two full-size favourites alongside our award-winning Marine Youth Renewal Oil, expertly curated to…",
+    "collectionHandles": [],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/aspect-sculpt-glow-kit"
+  },
+  {
+    "handle": "3-pack-body-butter-2oz-60ml",
+    "name": "3 PACK BODY BUTTER 2OZ/60ML",
+    "description": "Three different infusions of Pure Fiji body butter: Coconut, Guava, and Coconut Lime Blossom MOISTURISING NOURISHING FIRMING SOOTHING",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/3-pack-body-butter-2oz-60ml"
+  },
+  {
+    "handle": "mini-body-butter-sugar-scrub",
+    "name": "MINI BODY BUTTER & SUGAR SCRUB",
+    "description": "Our Best selling Sugar Rub and Body Butter sets are an excellent combination of skin loving oils and butters. This set will e xfoliate and moisturize leaving skin Glowing! 2oz Sugar Scrub 2oz Body Butter",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/mini-body-butter-sugar-scrub"
+  },
+  {
+    "handle": "pure-fiji-signature-lotion-collection-x5-15ml",
+    "name": "Pure Fiji SIGNATURE LOTION COLLECTION (X5/15ML)",
+    "description": "Take a journey to a palm-fringed, tropical island with our collection of Pure Fiji Hydrating lotions in some of our most popular infusions captures the island scents of bright sunshine on a lush beach. Rich in antioxidants and…",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/pure-fiji-signature-lotion-collection-x5-15ml"
+  },
+  {
+    "handle": "pure-fiji-xmas-hydrate-recharge-facial-kit",
+    "name": "Pure Fiji Xmas Hydrate & Recharge Facial Kit",
+    "description": "Contains: 35ml Cleanser 30ml Exfoliating Scrub 30ml Coconut Water Toning Mist 10ml Luxury Facial Oil 20ml Dilo & Coconut Masque 10ml Hydrating Day Creme",
+    "collectionHandles": [
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/pure-fiji-xmas-hydrate-recharge-facial-kit"
   },
   {
     "handle": "pure-fiji-survivor-kit",
     "name": "Pure Fiji Survivor Kit",
-    "description": "Four Pure Fiji body-care essentials in a compact kit for warm-weather travel.",
-    "category": "Sets & Gifts",
-    "price": 40,
-    "from": false,
+    "description": "DETAILS Escape into the sunshine with a collection created for blissful days beneath tropical skies. The Island Survivor Kit brings together four warm-weather essentials to protect, soothe and nourish your skin wherever adventure…",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products",
+      "skincare-gift-sets"
+    ],
+    "image": true,
     "url": "https://store.kireinaspa.co.nz/products/pure-fiji-survivor-kit"
+  },
+  {
+    "handle": "pure-fiji-spa-essentials",
+    "name": "Pure Fiji Spa Essentials",
+    "description": "Your tropical escape, beautifully packaged. Indulge in the luxury of island-inspired skincare with the Pure Fiji Spa Essentials Kit. Featuring four travel-sized body care favourites, this beautifully curated collection is designed…",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/pure-fiji-spa-essentials"
+  },
+  {
+    "handle": "pure-fiji-man-essentials",
+    "name": "Pure Fiji Man Essentials",
+    "description": "Everything he needs, nothing he doesn't. The Pure Fiji MAN Essentials pouch packs three grooming must-haves into one compact kit, featuring our signature Mana'ia and Citrus Lime & Mint infusions. Cleanse with the Face & Body Wash,…",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/pure-fiji-man-essentials"
+  },
+  {
+    "handle": "pure-fiji-deluxe-luxury-gift-set",
+    "name": "Pure Fiji Deluxe Luxury Gift Set",
+    "description": "A spa-worthy self-care ritual in one elegant set. Featuring our award-winning body care favourites to nourish, hydrate, and restore. Includes: Hydrating Body Lotion 300ml Nourishing Hand Crème 35ml Exotic Coconut Oil 90ml Luxury…",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/pure-fiji-deluxe-luxury-gift-set"
+  },
+  {
+    "handle": "pure-fiji-sleep-sanctuary-ornament",
+    "name": "Pure Fiji Sleep Sanctuary Ornament",
+    "description": "Transform bedtime into a blissful island escape with Pure Fiji’s Sleep Sanctuary, a soothing three-step ritual designed to help you unwind and prepare for a restful night. Mist the Sleep Pillow Mist over your pillow and linens to…",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/pure-fiji-sleep-sanctuary-ornament"
+  },
+  {
+    "handle": "pure-fiji-christmas-advent-calendar",
+    "name": "Pure Fiji Christmas Advent Calendar",
+    "description": "Count down to Christmas with 12 days of island-inspired indulgence. inside every box of Pure Fiji’s Self-Care Advent Calendar awaits a luxurious surprise for the body, face or senses, transforming each day into a beautiful moment…",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/pure-fiji-christmas-advent-calendar"
+  },
+  {
+    "handle": "pure-fiji-christmas-paradise-duo",
+    "name": "Pure Fiji Christmas Paradise Duo",
+    "description": "Escape to the islands with the Pure Fiji Paradise Duo, a beautifully paired body-care ritual designed to cleanse, hydrate and delicately scent the skin. Begin with the Shower Gel to gently wash away impurities and leave skin…",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/pure-fiji-christmas-paradise-duo"
+  },
+  {
+    "handle": "dilo-body-butter",
+    "name": "Dilo Body Butter",
+    "description": "Packed with a high concentration of soothing and repairing Dilo oil, this must-have butter helps restore dry skin, feet, stretch marks, irritations, and sun damage. Cold-pressed from Dilo oil grown on a remote island, it enhances…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/dilo-body-butter"
+  },
+  {
+    "handle": "moringa-coconut-sugar-scrub",
+    "name": "Moringa Coconut Sugar Scrub 300ml",
+    "description": "Unveil luminous skin with our award-winning Coconut Sugar Scrub from the paradise of Fiji. Raw sugarcane crystals, abundant in alpha-hydroxyl acids, gently buff away aging cells, revealing a polished radiance. Infused with a…",
+    "collectionHandles": [
+      "pure-fiji-exfoliating-scrub",
+      "pure-fiji-products",
+      "scrub"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/moringa-coconut-sugar-scrub"
+  },
+  {
+    "handle": "eqqualberry-swimming-pool-toner-155ml",
+    "name": "EQQUALBERRY Swimming Pool Toner 155ml",
+    "description": "Gentle Exfoliation and Hydration for Sensitive Skin Irritation-Free Exfoliation This toner uses natural protease enzymes to gently exfoliate dead skin cells, making it suitable for sensitive skin. Unlike harsh AHA or BHA…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/eqqualberry-swimming-pool-toner-155ml"
+  },
+  {
+    "handle": "pdrn-pink-vita-coating-mask",
+    "name": "PDRN Pink Vita Coating Mask",
+    "description": "Plumping, Glow-Boosting Sheet Mask for Firmer, Brighter, More Radiant Skin Revitalises Skin with 99% Purity Salmon PDRN Formulated with high-purity Salmon DNA PDRN, this mask helps improve the appearance of dark spots and uneven…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/pdrn-pink-vita-coating-mask"
+  },
+  {
+    "handle": "purito-seoul-wonder-releaf-centella-daily-sun-lotion-spf50",
+    "name": "Purito SEOUL Wonder Releaf Centella Daily Sun Lotion SPF50+",
+    "description": "Light as air. Moisturiser-like custard texture. Moisturizer-like texture Urban environment defense, Anti-pollution certified Non-sticky, dewy finish No white cast Made for sensitive skin Hypoallergenic Wonder Feel…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/purito-seoul-wonder-releaf-centella-daily-sun-lotion-spf50"
+  },
+  {
+    "handle": "purito-seoul-from-green-cleansing-oil-200ml",
+    "name": "Purito SEOUL - From Green Cleansing Oil - 200ml",
+    "description": "Gentle cleansing oil thoroughly removes all traces of sun cream and heavy makeup without causing irritation. Infused with olive oil, sunflower seed oil, jojoba seed oil, sweet almond oil and grape seed oil to moisturize skin. 100%…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/purito-seoul-from-green-cleansing-oil-200ml"
+  },
+  {
+    "handle": "mary-may-tranexamic-acid-glutathione-eye-cream",
+    "name": "Mary & May Tranexamic Acid + Glutathione Eye Cream",
+    "description": "Tranexamic Acid+ Glutathione Eye Cream 30ml + 12ml + 12ml Special Set Introducing Mary&May Tranexamic Acid + Glutathione Eye Cream: Your Ultimate Solution for Dark Circles Key Features Boasts a potent formulation with 1,000ppm…",
+    "collectionHandles": [
+      "eye-creme"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/mary-may-tranexamic-acid-glutathione-eye-cream"
+  },
+  {
+    "handle": "celimax-the-vita-a-retinal-shot-tightening-booster-regular-price",
+    "name": "Celimax The Vita A Retinal Shot Tightening Booster Regular price",
+    "description": "Targeted Retinal Care for Firmer, Smoother Skin High-Strength Retinal & Matrixyl for Visible Results Formulated with 0.1% liposomized retinal and 3% Matrixyl, this potent booster helps reduce the appearance of wrinkles, refine skin…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/celimax-the-vita-a-retinal-shot-tightening-booster-regular-price"
+  },
+  {
+    "handle": "cica-x-hyalon-reedle-shot-100",
+    "name": "Cica X Hyalon Reedle Shot 100",
+    "description": "Transform Your Skin with Reedle Shot 100 Glass Skin for All Skin Types: Support your skin’s natural renewal process with Reedle Shot 100, promoting the gentle release of accumulated impurities for a clear, radiant complexion. Made…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/cica-x-hyalon-reedle-shot-100"
+  },
+  {
+    "handle": "torriden-dive-in-serum",
+    "name": "Torriden DIVE IN Serum",
+    "description": "Drenches skin with Hyaluronic Acid infused formula for lasting hydration. 5 SECOND SERUM Low Molecular Hyaluronic Acid Serum focuses on hydrating and soothing the skin from the inside. Its lightweight texture absorbs rapidly and…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/torriden-dive-in-serum"
+  },
+  {
+    "handle": "medicube-zero-pore-pad-70-pads",
+    "name": "Medicube Zero Pore Pad (70 Pads)",
+    "description": "Pore-Tightening and Refining Medicube Zero Pore Pad is designed to target and minimise the appearance of enlarged pores. Its pore-tightening formula helps refine the skin’s texture, leaving it smoother and clearer with regular use.…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/medicube-zero-pore-pad-70-pads"
+  },
+  {
+    "handle": "white-gingerlily-body-butter-200ml-2",
+    "name": "White Gingerlily Body Butter 200ml",
+    "description": "Restore dry skin with a nourishing blend of fresh coconut milk, cacao butter, and cold- pressed Dilo, Macadamia, and Sikeci seed oils. Boosted with hyaluronic acid to ensure rapid hydration and sublime rejuvenation, unveiling a…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/white-gingerlily-body-butter-200ml-2"
+  },
+  {
+    "handle": "dragon-fruit-coconut-sugar-scrub-200ml",
+    "name": "Coconut Sugar Scrub Dragonfruit 300ml",
+    "description": "Unveil luminous skin with our award-winning Coconut Sugar Scrub from the paradise of Fiji. Raw sugarcane crystals, abundant in alpha-hydroxyl acids, gently buff away aging cells, revealing a polished radiance. Infused with a…",
+    "collectionHandles": [
+      "pure-fiji-exfoliating-scrub",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/dragon-fruit-coconut-sugar-scrub-200ml"
+  },
+  {
+    "handle": "pure-fiji-lip-kit-coconut",
+    "name": "Pure Fiji Lip Kit (Coconut)",
+    "description": "Coconut Lip Polish 20ml Lip Masque 15ml Lip Balm 5ml",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-exfoliating-scrub",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/pure-fiji-lip-kit-coconut"
+  },
+  {
+    "handle": "dilo-restorative-mini-spa-box",
+    "name": "Dilo Restorative Mini Spa Box",
+    "description": "Details Contains: 50g Dilo soap 0.5oz Dilo Body Butter 15ml Dilo Body Gel 15ml Dilo Body Mist",
+    "collectionHandles": [
+      "gifts",
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/dilo-restorative-mini-spa-box"
+  },
+  {
+    "handle": "coconut-body-butter-200ml",
+    "name": "Coconut Body Butter 200ml",
+    "description": "Restore dry skin with a nourishing blend of fresh coconut milk, cacao butter, and cold- pressed Dilo, Macadamia, and Sikeci seed oils. Boosted with hyaluronic acid to ensure rapid hydration and sublime rejuvenation, unveiling a…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-body-butter-200ml"
+  },
+  {
+    "handle": "purito-seoul-hypochlorous-acid-rescue-spray",
+    "name": "PURITO SEOUL\nHYPOCHLOROUS ACID RESCUE SPRAY",
+    "description": "INSTANT SOOTHING AND SKIN DEFENCE CARE Calms Irritated and Sensitive Skin Formulated with hypochlorous acid, this spray helps soothe irritation and reduce redness caused by external stress. It is ideal for sensitive or troubled…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/purito-seoul-hypochlorous-acid-rescue-spray"
+  },
+  {
+    "handle": "deep-vita-a-retinol-serum-medicube",
+    "name": "Deep Vita A Retinol Serum | Medicube",
+    "description": "Low-Irritant Retinol for Radiance and Renewal Advanced 4th Gen Retinol & Bakuchiol Combo Combining encapsulated retinol, retinal, and bakuchiol, this gentle yet potent serum smooths fine lines, refines texture, and evens skin tone…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/deep-vita-a-retinol-serum-medicube"
+  },
+  {
+    "handle": "medicube-one-day-exosome-shot-2000",
+    "name": "Medicube | One Day Exosome Shot 2000",
+    "description": "Next-Generation Skin Renewal with Exosome Technology Deep Skin Transformation with Exosome Shots Designed for precise treatment, this booster features micro-sized, needle-shaped Exosome shots to deliver active ingredients directly…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/medicube-one-day-exosome-shot-2000"
+  },
+  {
+    "handle": "pdrn-hydrating-gel-cleanser-medicube",
+    "name": "PDRN Hydrating Gel Cleanser | Medicube",
+    "description": "Gentle Gel-to-Foam Cleanser with Skin-Repairing PDRN Deep Cleansing with Skin Renewal Benefits This gel-to-foam cleanser is infused with 99% pure PDRN, a premium skin-regenerating ingredient derived from salmon DNA. It deeply…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/pdrn-hydrating-gel-cleanser-medicube"
+  },
+  {
+    "handle": "man-nourishing-body-oil-mana-ia-90ml",
+    "name": "MAN NOURISHING BODY OIL MANA’IA 90ML",
+    "description": "A light, fast-absorbing body oil formulated for men. Infused with cold-pressed Virgin Coconut, Dilo, Macadamia, and Sikeci Seed Oils, it strengthens your skin by boosting collagen and elastin production, making it more resilient…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-man",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/man-nourishing-body-oil-mana-ia-90ml"
+  },
+  {
+    "handle": "white-gingerlily-body-butter-200ml",
+    "name": "White Gingerlily Body Butter 200ml",
+    "description": "DETAILS Restore dry skin with a nourishing blend of fresh coconut milk, cacao butter, and cold- pressed Dilo, Macadamia, and Sikeci seed oils. Boosted with hyaluronic acid to ensure rapid hydration and sublime rejuvenation,…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/white-gingerlily-body-butter-200ml"
+  },
+  {
+    "handle": "moringa-body-butter-200ml",
+    "name": "Moringa Body Butter 200ml",
+    "description": "DETAILS Restore dry skin with a nourishing blend of fresh coconut milk, cacao butter, and cold- pressed Dilo, Macadamia, and Sikeci seed oils. Boosted with hyaluronic acid to ensure rapid hydration and sublime rejuvenation,…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/moringa-body-butter-200ml"
+  },
+  {
+    "handle": "pure-fiji-man-manaia-body-wash",
+    "name": "Man Mana'ia Hair | Face | Body Wash",
+    "description": "Feel refreshed with this all-in-one body, face, and hair wash, crafted for men. Powered by natural cleansers from sugar cane and packed with cold-pressed Virgin Coconut, Dilo, Macadamia, and Sikeci Seed Oils, it delivers deep…",
+    "collectionHandles": [
+      "pure-fiji-man",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/pure-fiji-man-manaia-body-wash"
+  },
+  {
+    "handle": "bonbodi-oat-sugar-cookie-bodi-frappe",
+    "name": "Bonbodi Oat Sugar Cookie Bodi- Frappe",
+    "description": "Soft-girl skin, but make it sugar cookie season. This rich, buffing oat-sugar scrub polishes you smooth like a frosted cookie fresh out of the Bonbodi Café. Ultra-soft, ultra-cute, totally limited. Why you need it: • Sugar polish +…",
+    "collectionHandles": [
+      "scrub"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/bonbodi-oat-sugar-cookie-bodi-frappe"
+  },
+  {
+    "handle": "beauty-of-joseon-revive-eye-serum-ginseng-retinal",
+    "name": "Beauty Of Joseon Revive Eye Serum: Ginseng + Retinal",
+    "description": "Wrinkle Care for Bright, Youthful Eyes Ginseng Root Extract 10% Rich in saponins, Ginseng deeply hydrates and revitalises the delicate skin around the eyes. Traditionally treasured in Korean herbal medicine, it supplies lasting…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/beauty-of-joseon-revive-eye-serum-ginseng-retinal"
+  },
+  {
+    "handle": "medicube-kojic-acid-tumeric-night-wrapping-mask",
+    "name": "Medicube Kojic Acid Tumeric Night Wrapping Mask",
+    "description": "8-Hour Intensive Care While You Sleep Designed to deliver long-lasting hydration and radiance, this night mask forms a lightweight wrapping film that protects the skin overnight. Wake up to smoother texture and a visibly more…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/medicube-kojic-acid-tumeric-night-wrapping-mask"
+  },
+  {
+    "handle": "medicube-txa-niacinamide-capsule-cream-55g",
+    "name": "Medicube TXA Niacinamide Capsule Cream 55g",
+    "description": "The Medicube TXA Niacinamide Capsule Cream is carefully designed to target some of the most stubborn skin concerns: dark spots, acne scars, and uneven skin complexion. Standout ingredients include high concentration Tranexamic Acid…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/medicube-txa-niacinamide-capsule-cream-55g"
+  },
+  {
+    "handle": "moringa-body-lotion-90ml",
+    "name": "Moringa Body Lotion 90ml",
+    "description": "DETAILS Our travel size hydrating body lotion will keep you feeling fresh and looking good while traveling. Suitable for all skin types, it provides your skin with complete nourishment and protection. Organic nut oils and essential…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/moringa-body-lotion-90ml"
+  },
+  {
+    "handle": "orange-blossom-hydrating-body-lotion",
+    "name": "Orange Blossom Infusion",
+    "description": "Infusion Orange Blossom Orange blossom opens with the happy sparkle of tropical orange trees in full bloom, a zesty floral bursting with sunshine on a warm breeze.",
+    "collectionHandles": [
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/orange-blossom-hydrating-body-lotion"
+  },
+  {
+    "handle": "mango-bath-soak-472ml",
+    "name": "Mango Bath Soak 415ml",
+    "description": "Loosen tension after a hectic day with a luxurious and indulgent bath soak. Fresh coconut milk with a blend of exotic oils provide a bounty of nutrients to rejuvenate skin leaving it smooth, supple and revitalised. BENEFITS…",
+    "collectionHandles": [
+      "body-wash-scrubs-bath",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/mango-bath-soak-472ml"
+  },
+  {
+    "handle": "moringa-body-lotion-300ml",
+    "name": "Moringa Body Lotion 300ml",
+    "description": "Indulge in the beautiful hydration and nourishment of our award-winning Hydrating Body Lotion. The perfect harmony of fresh Coconut milk and cold-pressed Virgin Coconut, Dilo, Sikeci, and Macadamia oils is further enhanced by the…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/moringa-body-lotion-300ml"
+  },
+  {
+    "handle": "purito-seoul-hydro-wave-deep-sea-cream-50ml",
+    "name": "Purito SEOUL Hydro Wave Deep Sea Cream 50ml",
+    "description": "Deep Sea Hydration for Balanced Skin Hydration Sealing Creates a barrier to protect and maintain long-lasting hydration without greasiness. Nutrient-Infused Boost Delivers essential nutrients to keep skin healthy and hydrated.…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/purito-seoul-hydro-wave-deep-sea-cream-50ml"
+  },
+  {
+    "handle": "biodance-bio-collagen-real-deep-mask-set-4-masks",
+    "name": "BIODANCE Bio-Collagen Real Deep Mask",
+    "description": "Revitalise and Hydrate Your Skin Deep Hydration for a Radiant Complexion: The oligo-hyaluronic acid in the Bio-Collagen Real Deep Mask offers superior moisturising effects, quickly hydrating both the surface and deeper layers of…",
+    "collectionHandles": [
+      "face-masks",
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/biodance-bio-collagen-real-deep-mask-set-4-masks"
+  },
+  {
+    "handle": "haruharu-wonder-black-rice-moisture-airyfit-daily-sunscreen-spf50-pa",
+    "name": "HARUHARU WONDER Black Rice Moisture Airyfit Daily Sunscreen SPF50+/PA++++",
+    "description": "A velvet finished airyfit sunscreen with very high protection for daily life. Non-greasy sunscreen with a velvety finish, enriched with black rice extract abundant in hyaluronic acid, forms a protective barrier to retain moisture…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/haruharu-wonder-black-rice-moisture-airyfit-daily-sunscreen-spf50-pa"
+  },
+  {
+    "handle": "anua-heartleaf-pore-control-cleansing-oil",
+    "name": "Anua Heartleaf Pore Control Cleansing Oil",
+    "description": "Gentle Cleansing with Heartleaf Care Mild Yet Effective Formula Infused with Heartleaf Extract, this cleansing oil melts away heavy makeup, excess sebum, and blackheads while keeping the skin calm and refreshed. Non-Comedogenic &…",
+    "collectionHandles": [
+      "aspect-cleanser",
+      "korean-skincare",
+      "pure-fiji-cleanser"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/anua-heartleaf-pore-control-cleansing-oil"
+  },
+  {
+    "handle": "madagascar-centella-hyalu-cica-silky-fit-sun-stick-spf50-broad-spectrum-skin1004",
+    "name": "Madagascar Centella Hyalu-Cica Silky-Fit Sun Stick SPF50+ Broad Spectrum Skin1004",
+    "description": "Nourishing Sun Protection in a Silky Stick Powerful UV Defence This sun stick provides reliable protection against harmful UV rays, shielding skin from sun damage while maintaining a lightweight, non-greasy finish. Hydrating…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/madagascar-centella-hyalu-cica-silky-fit-sun-stick-spf50-broad-spectrum-skin1004"
+  },
+  {
+    "handle": "medicube-hyaluronic-multi-peptide-serum",
+    "name": "Medicube Hyaluronic Multi Peptide Serum",
+    "description": "Deep Hydration and Firmness in One Lightweight Serum Plumping Hydration with Dual-Layer Formula This double-layer serum combines a hydrating serum base with a moisture-locking oil layer to deliver long-lasting hydration. It helps…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/medicube-hyaluronic-multi-peptide-serum"
+  },
+  {
+    "handle": "collagen-night-wrapping-mask",
+    "name": "Collagen Night Wrapping Mask",
+    "description": "Collagen-Boosting Formula Medicube Collagen Night Wrapping Mask is enriched with a powerful collagen-boosting blend designed to firm and plump the skin overnight. It helps reduce the appearance of fine lines and wrinkles, promoting…",
+    "collectionHandles": [
+      "face-masks",
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/collagen-night-wrapping-mask"
+  },
+  {
+    "handle": "pure-fiji-hyaluronic-8-hydration-booster-30ml",
+    "name": "Pure Fiji Hyaluronic 8 Hydration Booster 30ml",
+    "description": "Drench your skin in moisture with this next generation supercharged Hyaluronic Booster 8. This lightweight formula is enriched with 8 targeted forms of skin- loving hyaluronic acid, plus hydrating Ngi Grass and Plant Collagen,…",
+    "collectionHandles": [
+      "pure-fiji-serum",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/pure-fiji-hyaluronic-8-hydration-booster-30ml"
+  },
+  {
+    "handle": "black-rice-triple-aha-gentle-cleansing-gel",
+    "name": "Black Rice Triple AHA Gentle Cleansing Gel",
+    "description": "Gentle Exfoliating Cleanser for Balanced Skin Triple AHA Formula Infused with tartaric, mandelic, and citric acids, this cleanser gently exfoliates, promoting smoother skin texture and a clearer complexion while maintaining a…",
+    "collectionHandles": [],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/black-rice-triple-aha-gentle-cleansing-gel"
+  },
+  {
+    "handle": "aspect-restorative-8-night-cream",
+    "name": "Aspect Restorative 8 Night Cream",
+    "description": "Wake up to smoother, more radiant skin with this rejuvenating night cream that works while you sleep to restore hydration, firmness and glow. Rich and nourishing, it’s your overnight ticket to refreshed, healthy-looking skin. Why…",
+    "collectionHandles": [
+      "aspect-moisturisers-nz",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/aspect-restorative-8-night-cream"
+  },
+  {
+    "handle": "travel-trio-3-x-90ml",
+    "name": "Travel Trio (3 x 90ml)",
+    "description": "Details A great Pure Fiji starter gift or travel companion. Includes 3oz (90ml) body lotion, 3oz (90ml) body oil and 3oz (90ml) Body Mist 3oz (90ml) Body Lotion: Hydrates and softens your skin with a lush blend of tropical…",
+    "collectionHandles": [
+      "gifts",
+      "lotion",
+      "mist",
+      "oil",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/travel-trio-3-x-90ml"
+  },
+  {
+    "handle": "sweet-vanillary-kiss-body-mist-🍦125-ml",
+    "name": "Sweet Vanillary Kiss Body Mist 🍦(125 ml)",
+    "description": "Sweet Vanillary Kiss Body Mist 🍦✨ Wrap Yourself in Sweetness Looking to surround yourself with irresistible warmth? Meet Sweet Vanillary Kiss Body Mist by Bonbodi—the scent that’s all about cozy comfort and velvety sweetness.…",
+    "collectionHandles": [
+      "gifts",
+      "mist"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/sweet-vanillary-kiss-body-mist-🍦125-ml"
+  },
+  {
+    "handle": "white-gingerlily-hydrating-body-mist-5oz-150ml",
+    "name": "Hydrating Body Mist (5oz/150ml)",
+    "description": "Details Revitalize your skin with our Hydrating Body Mist, a refreshing blend featuring Cucumber hydrosol and passionflower extract, combined with moisture-boosting Hyaluronic Acid and Ngi grass. This mist provides deep hydration,…",
+    "collectionHandles": [
+      "mist",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/white-gingerlily-hydrating-body-mist-5oz-150ml"
+  },
+  {
+    "handle": "beauty-sleep-star-ornament",
+    "name": "Beauty Sleep Star Ornament",
+    "description": "Dreamland awaits with an overnight Lip Masque, Moonflower Sleep Pillow Mist, and hair Scrunchie 5ml Lip Masque 15ml Pillow Mist Hair Scrunchie",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-lip-balm"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/beauty-sleep-star-ornament"
+  },
+  {
+    "handle": "ice-roller",
+    "name": "Ice Roller",
+    "description": "DETAILS Roll you way to a youthful glow with an ice roller. BENEFITS Naturally tones and tightens Reduces wrinkles and puffiness Increases radiance Calms inflammation Soothes acne Assists lymphatic drainage Store your ice roller in…",
+    "collectionHandles": [
+      "gifts"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/ice-roller"
+  },
+  {
+    "handle": "man-coconut-cr-me-soap",
+    "name": "MAN Coconut Crème Soap",
+    "description": "",
+    "collectionHandles": [
+      "body-wash-scrubs-bath",
+      "gifts",
+      "pure-fiji-man",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/man-coconut-cr-me-soap"
+  },
+  {
+    "handle": "medicube-deep-vita-c-capsule-cream",
+    "name": "Medicube \nDEEP VITA C CAPSULE CREAM",
+    "description": "DEEPLY NOURISHING BRIGHTENING CREAM Dual-Texture Formula for Customised Care The Deep Vita C Capsule Cream features an innovative dual-texture design that combines Vitamin Capsule cream with a hydrating transparent gel. This unique…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/medicube-deep-vita-c-capsule-cream"
+  },
+  {
+    "handle": "medicube-pdrn-pink-collagen-capsule-cream",
+    "name": "Medicube PDRN PINK COLLAGEN CAPSULE CREAM",
+    "description": "GLASS GLOW HYDRATION WITH PDRN CAPSULE TECHNOLOGY Encapsulated Salmon PDRN for Firmness & Radiance Features premium Salmon DNA PDRN in encapsulated form to preserve potency and maximise results. These pink capsules burst on…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/medicube-pdrn-pink-collagen-capsule-cream"
+  },
+  {
+    "handle": "nourishing-cleansing-oil",
+    "name": "Nourishing Cleansing Oil 150ml",
+    "description": "Elevate your cleansing game with Aspect Nourishing Cleansing Oil - the ultimate multi-tasking cleanser that transforms from oil to milk, delivering a deep, purifying cleanse with the power of natural extracts. Providing hydration…",
+    "collectionHandles": [
+      "aspect-cleanser",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/nourishing-cleansing-oil"
+  },
+  {
+    "handle": "shimmer-body-oil-coconut-lime",
+    "name": "Shimmer Body Oil Coconut Lime",
+    "description": "DETAILS Illuminate your skin with our Coconut Shimmer Body Oil. Infused with natural light-reflecting mica minerals, it delivers a radiant glow to your skin, giving you that golden hour look all day long. A nourishing blend of…",
+    "collectionHandles": [
+      "oil",
+      "pure-fiji-face-oils",
+      "pure-fiji-products",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/shimmer-body-oil-coconut-lime"
+  },
+  {
+    "handle": "sleep-pillow-mist-moonflower",
+    "name": "Sleep Pillow Mist Moonflower 120ml",
+    "description": "DETAILS Let Pure Fiji’s Moonflower Sleep Pillow Mist aromatically encourage sleep and rest your head gently every evening A gentle infusion inspired by Fiji’s Moonflowers that bloom at night, enhanced with sleep technology, to…",
+    "collectionHandles": [
+      "gifts",
+      "mist"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/sleep-pillow-mist-moonflower"
+  },
+  {
+    "handle": "coconut-crush-scrub-dragonfruit-177ml",
+    "name": "Coconut Crush Scrub Dragonfruit 177ml",
+    "description": "Exfoliate, polish, and nourish your skin with this South Pacific beauty secret—a decadent Coconut Crème Scrub infused with pineapple enzymes and crushed coconut shells. Buff away dry skin cells and unclog pores, revealing…",
+    "collectionHandles": [
+      "pure-fiji-products",
+      "scrub"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-crush-scrub-dragonfruit-177ml"
+  },
+  {
+    "handle": "bath-soak-dragonfruit-415ml",
+    "name": "Bath Soak Dragonfruit 415ml",
+    "description": "Luxurious and creamy, this hydrating Coconut Milk Bath Soak combines fresh coconut milk, cold-pressed Virgin Coconut, Dilo, Sikeci, and Macadamia seed oils. Immerse yourself in the art of relaxation, letting your body and soul…",
+    "collectionHandles": [
+      "body-wash-scrubs-bath",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/bath-soak-dragonfruit-415ml"
+  },
+  {
+    "handle": "elleebana-elleeplex-lashlift-aftercare-10ml",
+    "name": "ELLEEBANA ELLEEPLEX LASHLIFT AFTERCARE 10ml",
+    "description": "Elleeplex advanced gel formula is the perfect daily treatment to maintain optimum lash lift results and lash health. Helping to eliminate frizzy hair whilst providing softness and shine to lashes and brows here are some of the…",
+    "collectionHandles": [
+      "eyelash-serum"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/elleebana-elleeplex-lashlift-aftercare-10ml"
+  },
+  {
+    "handle": "blooming-bath-oil-coconut-236ml",
+    "name": "Blooming Bath Oil Coconut 230mL",
+    "description": "Indulge in the luxurious spa experience of our award-winning Blooming Bath Oil concentrate. This signature blend of cold-pressed Coconut, Dilo, Macadamia, and Sikeci seed oils envelops your skin, leaving it luxuriously moisturized…",
+    "collectionHandles": [
+      "body-wash-scrubs-bath",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/blooming-bath-oil-coconut-236ml"
+  },
+  {
+    "handle": "exotic-oil-coconut-236ml-1",
+    "name": "Exotic Oil Coconut 240ml",
+    "description": "If you've ever dreamed of drenching your body in coconut oil our bath and body oil will be your new best friend. An award-winning spa product this multi-tasking all-natural organic oil gives you deeply hydrated, glowy, and subtly…",
+    "collectionHandles": [
+      "oil",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/exotic-oil-coconut-236ml-1"
+  },
+  {
+    "handle": "coconut-body-mist-90ml",
+    "name": "Coconut Body Mist 90ml",
+    "description": "Your in-flight beauty routine is taken up a notch with Pure Fiji’s hydrating body mists that'll give your skin a hydrating glow-up in seconds. Ditch the dryness and spritz your skin with a moisturizing mist that'll do two things:…",
+    "collectionHandles": [
+      "mist",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-body-mist-90ml"
+  },
+  {
+    "handle": "gentle-clean-220ml",
+    "name": "Gentle Clean 220ml",
+    "description": "PRODUCT DESCRIPTION Gentle Clean is ideal for use on sensitive skin as well as post procedure, when the epidermis cannot tolerate exfoliation. Canadian Willowherb™ extract soothes the most sensitive skin types while cleansing and…",
+    "collectionHandles": [
+      "aspect-cleanser"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/gentle-clean-220ml"
+  },
+  {
+    "handle": "haruharu-wonder-black-rice-soft-cleansing-gel",
+    "name": "Haruharu Wonder- Black Rice Soft Cleansing Gel",
+    "description": "GENTLE AND MOISTURISING CLEANSE Naturally Derived Surfactant for Gentle Cleansing Formulated with a coconut-derived surfactant, this slightly acidic (pH 5.5) cleansing gel offers a gentle yet thorough cleanse, effectively removing…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/haruharu-wonder-black-rice-soft-cleansing-gel"
+  },
+  {
+    "handle": "skin1004-madagascar-centella-tone-brightening-capsule-ampoule-jumbo",
+    "name": "Skin1004 Madagascar Centella Tone Brightening Capsule Ampoule Jumbo",
+    "description": "BRIGHTENING AND CALMING CARE Soft, Absorbing Formula This ampoule has an essence-like texture with Madecassoside micro-beads that melt on the skin for quick absorption and a soft, non-sticky finish. Brightening Ingredients With…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/skin1004-madagascar-centella-tone-brightening-capsule-ampoule-jumbo"
+  },
+  {
+    "handle": "purito-mighty-bamboo-panthenol-cream-100ml",
+    "name": "Purito Mighty Bamboo Panthenol Cream 100ml",
+    "description": "RICH MOISTURE FOR HEALTHY SKIN Intensive Hydration with Panthenol Formulated with 10% Panthenol, this cream delivers instant hydration while reinforcing the skin barrier. As both an emollient and humectant, Panthenol attracts and…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/purito-mighty-bamboo-panthenol-cream-100ml"
+  },
+  {
+    "handle": "shower-gel-coconut-milk-honey-280ml",
+    "name": "Shower Gel Coconut Milk & Honey 280ml",
+    "description": "DETAILS Immerse yourself in the tropical luxury of our Coconut Milk Shower Gel. Natural coconut and sugar cane cleansers delicately remove impurities, leaving your skin rejuvenated. Packed with moisturizing ingredients, this shower…",
+    "collectionHandles": [
+      "body-wash-scrubs-bath"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/shower-gel-coconut-milk-honey-280ml"
+  },
+  {
+    "handle": "body-mist-noni-207ml",
+    "name": "Body Mist Noni 150ml",
+    "description": "Pure Fiji Hydrating Body Mist – 207 ml Elevate your daily or in-flight beauty routine with Pure Fiji’s luxuriously hydrating body mist. In just one spritz, your skin is enveloped in moisture, leaving it dewy, plump, and radiant.…",
+    "collectionHandles": [
+      "mist"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/body-mist-noni-207ml"
+  },
+  {
+    "handle": "mango-body-mist-207ml",
+    "name": "Mango Body Mist 150ml",
+    "description": "Revitalize your skin with our Hydrating Body Mist, a refreshing blend featuring cucumber hydrosol and passionflower extract, combined with moisture-boosting hyaluronic acid and Ngi grass. This mist provides deep hydration, reduces…",
+    "collectionHandles": [
+      "mist"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/mango-body-mist-207ml"
+  },
+  {
+    "handle": "white-gingerlily-sugar-scrub-300ml-1",
+    "name": "White Gingerlily Sugar Scrub 300ml",
+    "description": "DETAILS Unveil luminous skin with our award-winning Coconut Sugar Scrub from the paradise of Fiji. Raw sugarcane crystals, abundant in alpha-hydroxyl acids, gently buff away aging cells, revealing a polished radiance. Infused with…",
+    "collectionHandles": [
+      "body-wash-scrubs-bath",
+      "pure-fiji-products",
+      "scrub"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/white-gingerlily-sugar-scrub-300ml-1"
+  },
+  {
+    "handle": "coconut-sugar-scrub-coconut",
+    "name": "Coconut Sugar Scrub Coconut 300ml",
+    "description": "DETAILS Unveil luminous skin with our award-winning Coconut Sugar Scrub from the paradise of Fiji. Raw sugarcane crystals, abundant in alpha-hydroxyl acids, gently buff away aging cells, revealing a polished radiance. Infused with…",
+    "collectionHandles": [
+      "body-wash-scrubs-bath",
+      "pure-fiji-products",
+      "scrub"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-sugar-scrub-coconut"
+  },
+  {
+    "handle": "tizo-tinted-moisturising-serum",
+    "name": "Tizo Tinted Moisturising Serum | Medium",
+    "description": "TiZO® Tinted Moisturizing Serum nourishes and restores your skin with hyaluronic acid, glycerin, and ceramides for long-lasting hydration, while protecting against UV damage with gentle, all-mineral SPF and antioxidant vitamins…",
+    "collectionHandles": [
+      "aspect-minerals-makeup"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/tizo-tinted-moisturising-serum"
+  },
+  {
+    "handle": "tizo-tinted-moisturising-serum-light",
+    "name": "Tizo Tinted Moisturising Serum | Light",
+    "description": "TiZO® Tinted Moisturizing Serum nourishes and restores your skin with hyaluronic acid, glycerin, and ceramides for long-lasting hydration, while protecting against UV damage with gentle, all-mineral SPF and antioxidant vitamins…",
+    "collectionHandles": [
+      "aspect-minerals-makeup"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/tizo-tinted-moisturising-serum-light"
+  },
+  {
+    "handle": "tizo-tinted-moisturising-serum-light-medium",
+    "name": "Tizo Tinted Moisturising Serum | Light-Medium",
+    "description": "TiZO® Tinted Moisturizing Serum nourishes and restores your skin with hyaluronic acid, glycerin, and ceramides for long-lasting hydration, while protecting against UV damage with gentle, all-mineral SPF and antioxidant vitamins…",
+    "collectionHandles": [
+      "aspect-minerals-makeup"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/tizo-tinted-moisturising-serum-light-medium"
+  },
+  {
+    "handle": "tizo-tinted-moisturising-serum-medium-deep",
+    "name": "Tizo Tinted Moisturising Serum | Medium- Deep",
+    "description": "TiZO® Tinted Moisturizing Serum nourishes and restores your skin with hyaluronic acid, glycerin, and ceramides for long-lasting hydration, while protecting against UV damage with gentle, all-mineral SPF and antioxidant vitamins…",
+    "collectionHandles": [
+      "aspect-minerals-makeup"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/tizo-tinted-moisturising-serum-medium-deep"
+  },
+  {
+    "handle": "haruharu-wonder-black-rice-soft-cleansing-oil-150ml",
+    "name": "Haruharu Wonder- Black Rice Soft Cleansing Oil 150ml",
+    "description": "EXPERIENCE GENTLE DEEP MOISTURE CLEANSING OIL Embrace Skin Health and Comfort Unscented Formula Discover the gentle touch of an unscented deep moisture cleansing oil, meticulously designed to dissolve all makeup effortlessly…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/haruharu-wonder-black-rice-soft-cleansing-oil-150ml"
+  },
+  {
+    "handle": "anua-azelaic-acid-10-hyaluron-30ml",
+    "name": "Anua Azelaic Acid 10+ Hyaluron 30ml",
+    "description": "ULTIMATE GREEN SOLUTION Soothing Care for Sensitive Skin Formulated with 10% Azelaic Acid, this lightweight serum helps to calm redness and balance troubled skin. Enriched with wheat and barley extracts, it delivers deep hydration…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/anua-azelaic-acid-10-hyaluron-30ml"
+  },
+  {
+    "handle": "eqqualberry-swimming-pool-toner-300ml",
+    "name": "EQQUALBERRY Swimming Pool Toner 300ml",
+    "description": "GENTLE EXFOLIATION AND HYDRATION FOR SENSITIVE SKIN Irritation-Free Exfoliation This toner uses natural protease enzymes to gently exfoliate dead skin cells, making it suitable for sensitive skin. Unlike harsh AHA or BHA…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/eqqualberry-swimming-pool-toner-300ml"
+  },
+  {
+    "handle": "noni-body-lotion-90ml",
+    "name": "Noni Body Lotion 90ml",
+    "description": "DETAILS Our travel size hydrating body lotion will keep you feeling fresh and looking good while traveling. Suitable for all skin types, it provides your skin with complete nourishment and protection. Organic nut oils and essential…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/noni-body-lotion-90ml"
+  },
+  {
+    "handle": "mango-body-lotion-90ml",
+    "name": "Mango Body Lotion 90ml",
+    "description": "DETAILS Our travel size hydrating body lotion will keep you feeling fresh and looking good while traveling. Suitable for all skin types, it provides your skin with complete nourishment and protection. Organic nut oils and essential…",
+    "collectionHandles": [
+      "lotion"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/mango-body-lotion-90ml"
+  },
+  {
+    "handle": "guava-body-lotion-90ml",
+    "name": "Guava Body Lotion 90ml",
+    "description": "DETAILS Our travel size hydrating body lotion will keep you feeling fresh and looking good while traveling. Suitable for all skin types, it provides your skin with complete nourishment and protection. Organic nut oils and essential…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/guava-body-lotion-90ml"
+  },
+  {
+    "handle": "coconut-body-lotion-90ml",
+    "name": "Coconut Body Lotion 90ml",
+    "description": "DETAILS Our travel size hydrating body lotion will keep you feeling fresh and looking good while traveling. Suitable for all skin types, it provides your skin with complete nourishment and protection. Organic nut oils and essential…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-body-lotion-90ml"
+  },
+  {
+    "handle": "white-gingerlily-body-lotion-300ml",
+    "name": "White Gingerlily Body Lotion 300ml",
+    "description": "DETAILS Indulge in the beautiful hydration and nourishment of our award-winning Hydrating Body Lotion. The perfect harmony of fresh Coconut milk and cold-pressed Virgin Coconut, Dilo, Sikeci, and Macadamia oils is further enhanced…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/white-gingerlily-body-lotion-300ml"
+  },
+  {
+    "handle": "coconut-lime-body-lotion-90ml",
+    "name": "Coconut Lime Body Lotion 90ml",
+    "description": "DETAILS Our travel size hydrating body lotion will keep you feeling fresh and looking good while traveling. Suitable for all skin types, it provides your skin with complete nourishment and protection. Organic nut oils and essential…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-lime-body-lotion-90ml"
+  },
+  {
+    "handle": "dragonfruit-body-lotion-90ml",
+    "name": "Dragonfruit Body Lotion 90ml",
+    "description": "DETAILS Our travel size hydrating body lotion will keep you feeling fresh and looking good while traveling. Suitable for all skin types, it provides your skin with complete nourishment and protection. Organic nut oils and essential…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/dragonfruit-body-lotion-90ml"
+  },
+  {
+    "handle": "moringa-body-mist-90ml",
+    "name": "Moringa Body Mist 90ml",
+    "description": "DETAILS Your in-flight beauty routine is taken up a notch with Pure Fiji’s hydrating body mists that'll give your skin a hydrating glow-up in seconds. Ditch the dryness and spritz your skin with a moisturizing mist that'll do two…",
+    "collectionHandles": [
+      "mist",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/moringa-body-mist-90ml"
+  },
+  {
+    "handle": "white-ginger-lily-body-mist-90ml",
+    "name": "White Ginger-lily Body Mist 90ml",
+    "description": "DETAILS Your in-flight beauty routine is taken up a notch with Pure Fiji’s hydrating body mists that'll give your skin a hydrating glow-up in seconds. Ditch the dryness and spritz your skin with a moisturizing mist that'll do two…",
+    "collectionHandles": [
+      "mist",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/white-ginger-lily-body-mist-90ml"
+  },
+  {
+    "handle": "white-gingerlily-lotion-90ml",
+    "name": "White Gingerlily Lotion 90ml",
+    "description": "Our travel size hydrating body lotion will keep you feeling fresh and looking good while traveling. Suitable for all skin types, it provides your skin with complete nourishment and protection. Organic nut oils and essential fatty…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/white-gingerlily-lotion-90ml"
+  },
+  {
+    "handle": "exotic-oil-white-gingerlily-236ml",
+    "name": "Exotic Oil White Gingerlily 240ml",
+    "description": "",
+    "collectionHandles": [
+      "oil",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/exotic-oil-white-gingerlily-236ml"
+  },
+  {
+    "handle": "clear-deep-cleansing-mask-cosmedix",
+    "name": "Clear Deep Cleansing Mask Cosmedix",
+    "description": "Clear is a purifying deep cleansing face mask designed to help refine skin tone and texture by gently drawing out impurities and unclogging pores for a clearer, more radiant complexion. Formulated with kaolin clay, salicylic acid,…",
+    "collectionHandles": [
+      "cosmedix"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/clear-deep-cleansing-mask-cosmedix"
+  },
+  {
+    "handle": "purity-solution-cleansing-oil-100ml",
+    "name": "Purity Solution Cleansing Oil 100ml",
+    "description": "Purity Solution Nourishing Cleansing Oil is a gentle yet effective two-in-one makeup remover and cleanser that melts away dirt, oil, sunscreen, and long-wear makeup—leaving skin clean, soft, and hydrated. Formulated with a…",
+    "collectionHandles": [
+      "aspect-cleanser",
+      "cosmedix",
+      "pure-fiji-cleanser"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/purity-solution-cleansing-oil-100ml"
+  },
+  {
+    "handle": "cosmedix-purity-detox-scrub-90g",
+    "name": "COSMEDIX PURITY DETOX SCRUB 90g",
+    "description": "Reset your skincare routine with Purity Detox Scrub —a customizable exfoliating treatment designed to gently polish away dull, uneven skin for a smoother, brighter-looking complexion. Formulated with a powerful blend of Date Seeds,…",
+    "collectionHandles": [
+      "cosmedix"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/cosmedix-purity-detox-scrub-90g"
+  },
+  {
+    "handle": "thea-matcha-premium-kyoto-tin",
+    "name": "Thea Premium Mie Matcha Canister",
+    "description": "Try Premium First Harvest Matcha from Mie, Japan now in a reusable tin. The highest grade of finely ground First Harvest green tea leaves grown specifically for matcha. This is a delicate and balanced tea, best served as tea to…",
+    "collectionHandles": [
+      "thea-matcha"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/thea-matcha-premium-kyoto-tin"
+  },
+  {
+    "handle": "exotic-oil-mango-90ml",
+    "name": "Exotic Oil 90ml",
+    "description": "Don't miss out on your favourite bath and body oil when you're on the go! An award-winning spa product this multi-tasking all-natural, organic exotic oil blend gives you deeply hydrated, glow-y, and subtly luminous skin. Use as a…",
+    "collectionHandles": [
+      "oil",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/exotic-oil-mango-90ml"
+  },
+  {
+    "handle": "madagascar-centella-ampoule-skin-1004-55ml",
+    "name": "Madagascar Centella Ampoule Skin 1004 55ML",
+    "description": "A soothing ampoule that helps calm and restore imbalance in the skin caused by harsh environments. Centella Asiatica Extract Soothes and replenishes skin hydration level. Centella Asiatica extract from the untouched nature of…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/madagascar-centella-ampoule-skin-1004-55ml"
+  },
+  {
+    "handle": "relief-sun-aqua-fresh-rice-b5-spf50-broad-spectrum-50ml",
+    "name": "Beauty of Joseon Relief Sun Aqua-Fresh: Rice + B5 SPF50+ Broad Spectrum 50ml",
+    "description": "Experience the perfect balance of hydration and protection with Relief Sun Aqua-Fresh, designed for those who seek a light, dewy finish without compromising on sun defence. Fast-Absorbing Formula Just like the original Relief Sun,…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/relief-sun-aqua-fresh-rice-b5-spf50-broad-spectrum-50ml"
+  },
+  {
+    "handle": "hyaluronic-acid-watery-sun-gel-spf50-broad-spectrum",
+    "name": "Hyaluronic Acid Watery Sun Gel SPF50+ Broad Spectrum",
+    "description": "Eight-layer Hyaluronic Acid, Moisture Cooling Sun Gel! Without having white cast, it's absorbed quickly into skin and its texture is so smooth that it's easy to apply like lotion. Why does sunscreen contain Hyaluronic Acid? As skin…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hyaluronic-acid-watery-sun-gel-spf50-broad-spectrum"
+  },
+  {
+    "handle": "madagascar-centella-hyalu-cica-water-fit-sun-serum-spf50-broad-spectrum-skin1004",
+    "name": "Madagascar Centella Hyalu-Cica Water Fit Sun Serum SPF50+ Broad Spectrum by Skin1004",
+    "description": "A non-nano chemical sunscreen that blocks UV rays, while simultaneously hydrating the skin. Leaves skin with a moisturized, dewy finish. Hyalu-Cica Formula Our unique combination of Centella Asiatica Extract and Hyaluronic Acids…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/madagascar-centella-hyalu-cica-water-fit-sun-serum-spf50-broad-spectrum-skin1004"
+  },
+  {
+    "handle": "axis-y-dark-spot-correcting-glow-serum-50-ml",
+    "name": "Axis-Y, Dark Spot Correcting Glow Serum 50 ml",
+    "description": "Brighten + Moisturise A 5% Niacinamide-based serum that corrects dark spots and improves uneven skin tone. With the help of plant-derived Squalane, this serum retains moisture to keep your skin glowing and healthy wherever you go.…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/axis-y-dark-spot-correcting-glow-serum-50-ml"
+  },
+  {
+    "handle": "hyaluronic-acid-aqua-gel-cream-100ml",
+    "name": "Hyaluronic Acid Aqua Gel Cream 100ml",
+    "description": "5 types of Hyaluronic acid with 3 different sizes of molecules hydrate skin fast. Hyaluronic Acid is a component of skin and it's called as \"Moisture tank\" as it draws in moisture 1,000 times of its weight. It helps maintain the…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hyaluronic-acid-aqua-gel-cream-100ml"
+  },
+  {
+    "handle": "madagascar-centella-hyalu-cica-moisture-cream",
+    "name": "Madagascar Centella Hyalu-Cica Moisture Cream",
+    "description": "Deeply Hydrating and Calming Moisturiser Centella Asiatica for Soothing Care Skin1004 Madagascar Centella Hyalu-Cica Moisture Cream is formulated with Centella Asiatica, known for its calming and restorative properties. It helps to…",
+    "collectionHandles": [
+      "korean-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/madagascar-centella-hyalu-cica-moisture-cream"
+  },
+  {
+    "handle": "bondi-sands-hydra-protect-body-spf-50",
+    "name": "Bondi Sands Hydra Protect Body SPF 50+",
+    "description": "Experience a sun-filled day with Bondi Sands Hydra UV Protect SPF 50+ Sunscreen Lotion. Offering broad UVA & UVB protection, this water-resistant formula lasts up to four hours and is enriched with ethically sourced algae for deep…",
+    "collectionHandles": [
+      "bondi-sands-sunscreen"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/bondi-sands-hydra-protect-body-spf-50"
+  },
+  {
+    "handle": "pure-fiji-face-mates",
+    "name": "Pure Fiji Face Mates",
+    "description": "The perfect treat for those who like to indulge in self care Sunday's. 177ml Coconut Cleanser 30ml Toning Mist 10ml Day Creme Cosmetic Bag and Headband",
+    "collectionHandles": [
+      "skincare-gift-sets"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/pure-fiji-face-mates"
+  },
+  {
+    "handle": "xali-lash-serum",
+    "name": "Xali Lash Serum",
+    "description": "Enhance your lashes with Xali for a longer, thicker, and more voluminous look! Made with natural, safe ingredients and free from prostaglandin analogues. Trusted by over 100,000 happy customers worldwide. Xali is 100% vegan and…",
+    "collectionHandles": [
+      "eyelash-serum"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/xali-lash-serum"
+  },
+  {
+    "handle": "vitamin-c-brightening-illuminating-kit",
+    "name": "Vitamin C Brightening & Illuminating Kit",
+    "description": "30ml Oil to Foam Cleanser, 30ml Toning Mist, 10ml Brightening Oil , 10ml Brightening Serum , 20ml Vitamin C Face Masque",
+    "collectionHandles": [
+      "pure-fiji-skincare",
+      "pure-fiji-vitamin-c-skincare-products",
+      "skincare-gift-sets"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/vitamin-c-brightening-illuminating-kit"
+  },
+  {
+    "handle": "brightening-eye-creme",
+    "name": "Kakadu Super Vitamin C Brightening Eye Creme with Bakuchiol + Hyaluronic",
+    "description": "Give your eye area a brightening boost with our Vitamin C Brightening Crème. Age-defying pure Vitamin C, Bakuchiol, and Sea Asparagus stimulate collagen and minimize the appearance of fine lines, puffiness, wrinkles, and dark…",
+    "collectionHandles": [
+      "eye-creme",
+      "pure-fiji-vitamin-c-skincare-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/brightening-eye-creme"
+  },
+  {
+    "handle": "aspect-fruit-enzyme-mask-118ml",
+    "name": "Aspect Fruit Enzyme Mask 118ml",
+    "description": "",
+    "collectionHandles": [
+      "aspect-dr-exfoliator",
+      "aspect-skincare-nz",
+      "face-masks"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/aspect-fruit-enzyme-mask-118ml"
+  },
+  {
+    "handle": "aroma-diffuser-180ml",
+    "name": "Aroma Diffuser 100ml",
+    "description": "Enjoy the relaxing, feel-good fragrances of the South Pacific at home.",
+    "collectionHandles": [
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/aroma-diffuser-180ml"
+  },
+  {
+    "handle": "dermapen-home",
+    "name": "Dermapen HOME",
+    "description": "Rejuvenate your skin effortlessly at home with Dermapen HOME. Experience the power of flawless and precise fractional micro-injuries, boosting your skin's natural collagen production with virtually zero discomfort. Watch as your…",
+    "collectionHandles": [
+      "dp-dermaceuticals-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/dermapen-home"
+  },
+  {
+    "handle": "lip-perfecting-mask-12ml",
+    "name": "Lip Perfecting Mask 12ml",
+    "description": "DETAILS: Instant Plump Perfection with a soft raspberry blush. With just one swipe, Aspect's Lip Perfecting Mask visibly plumps and softens your lips, ensuring hydration is locked in. Infused with ceramides and advanced actives, it…",
+    "collectionHandles": [
+      "aspect-skincare-nz",
+      "face-masks"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/lip-perfecting-mask-12ml"
+  },
+  {
+    "handle": "hand-body-lotion-hand-wash-mango",
+    "name": "Hand & Body Lotion + Hand Wash Coconut",
+    "description": "Pure Fiji Vanity Duo 1 x Coconut Milk Hand Wash 1 x Coconut Milk Hand & Body Lotion Limited Packs available! Great Gift idea!",
+    "collectionHandles": [
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hand-body-lotion-hand-wash-mango"
+  },
+  {
+    "handle": "coconut-wax-candle-guava-10oz",
+    "name": "Coconut Wax Candle Guava 10oz",
+    "description": "Our palm collection evokes memories of beach holidays under swaying palm trees. This pure coconut wax candle is organic, sustainable, eco-friendly and fills any room with a unique infusion of the islands enhancing relaxation. This…",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-wax-candle-guava-10oz"
+  },
+  {
+    "handle": "dragonfruit-body-lotion-236ml",
+    "name": "Dragonfruit Body Lotion 300ml",
+    "description": "Indulge in the luxurious hydration and nourishment of our award-winning Hydrating Body Lotion. Enriched with coconut milk, cold-pressed seed oils, and the exceptional benefits of dragonfruit extract, a potent prebiotic ingredient…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/dragonfruit-body-lotion-236ml"
+  },
+  {
+    "handle": "dragonfruit-exotic-oil-236ml",
+    "name": "Dragonfruit Exotic Oil 240ml",
+    "description": "Transform your skin with a nourishing blend of cold-pressed seed oils, infused with radiance-boosting Dragonfruit Seed Oil. High in omega-3 and omega-6 fatty acids, and rich in Vitamin C, this oil stimulates collagen production,…",
+    "collectionHandles": [
+      "oil",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/dragonfruit-exotic-oil-236ml"
+  },
+  {
+    "handle": "dragonfruit-body-butter-200ml",
+    "name": "Dragonfruit Body Butter 200ml",
+    "description": "Indulge in our luxurious Body Butter, a powerhouse of hydration and nourishment that instantly revives and softens your skin. Enriched with coconut milk, cold pressed seed oils and the exceptional benefits of dragonfruit extract, a…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/dragonfruit-body-butter-200ml"
+  },
+  {
+    "handle": "dragonfruit-sugar-rub-236ml",
+    "name": "Dragonfruit Sugar Rub 300ml",
+    "description": "Unveil the South Pacific's beauty secret with our Coconut Sugar Rub, a remarkable two-in-one treatment. Infused with Dragonfruit Seed Oil, rich in omega-3 and omega-6 fatty acids and abundant in Vitamin C, this luxurious body…",
+    "collectionHandles": [
+      "pure-fiji-products",
+      "scrub"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/dragonfruit-sugar-rub-236ml"
+  },
+  {
+    "handle": "dragonfruit-body-mist-90ml",
+    "name": "Dragonfruit Body Mist 90ml",
+    "description": "Enjoy all-day hydration with our Hydrating Body Mist. This refreshing spritz features amazing pure leaf water, bursting with potent anti-oxidants to deeply hydrate, nourish, and shield your skin, ensuring long-lasting moisture for…",
+    "collectionHandles": [
+      "mist",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/dragonfruit-body-mist-90ml"
+  },
+  {
+    "handle": "dragonfruit-shower-gel-236ml",
+    "name": "Dragonfruit Shower Gel 280ml",
+    "description": "Indulge in the refreshing and rejuvenating experience of our Coconut Milk Shower Gel. Formulated with gentle cleansers derived from coconut and sugar cane, this luxurious gel effortlessly removes impurities, leaving your skin…",
+    "collectionHandles": [
+      "body-wash-scrubs-bath",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/dragonfruit-shower-gel-236ml"
+  },
+  {
+    "handle": "dragonfruit-luxury-soap-100g",
+    "name": "Dragonfruit Luxury Soap 110g",
+    "description": "Our luxurious, creamy soap is wrapped in beautiful handmade paper making it the perfect small gift! Our handmade paper is made by local women along with the help of some of their family who gather the raw materials and assist in…",
+    "collectionHandles": [
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/dragonfruit-luxury-soap-100g"
+  },
+  {
+    "handle": "sugar-glow-spa-box-white-ginger-lily",
+    "name": "Sugar Glow Spa Box",
+    "description": "Transform your beauty routine into a pampering ritual with this adorable spa in a box. Enjoy a couple of hours peace, turn off your cellphone, turn on the shower and let all your troubles wash away starting with an exfoliating…",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/sugar-glow-spa-box-white-ginger-lily"
+  },
+  {
+    "handle": "body-collection-coconut-lime-blossom",
+    "name": "Body Collection w/ Lipbalm",
+    "description": "Give the gift of glowing skin with a sampling of our body care. Perfect as a discovery set or to take on your next trip. Includes: 15ml Body Mist 35ml Coconut Crush 30ml Body Oil 5ml Lip Balm 15ml Body Butter 30ml Lotion 30ml Hand…",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/body-collection-coconut-lime-blossom"
+  },
+  {
+    "handle": "blooming-bath-oil-coconut-lime-blossom",
+    "name": "Blooming Bath Oil 230ml",
+    "description": "Nurture your skin with Pure Fiji’s signature blend of cold pressed Coconut, Dilo, Macadamia, Sikeci and Moringa seed oils, leaving skin luxuriously moisturized and soft. This waterless and 99% natural formula is enriched with…",
+    "collectionHandles": [
+      "body-wash-scrubs-bath",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/blooming-bath-oil-coconut-lime-blossom"
+  },
+  {
+    "handle": "hanging-ornament",
+    "name": "Hanging Ornament",
+    "description": "Our hanging ornaments are great for for friends, family, teachers, co-workers or just about anyone on your Christmas list 🎄 Each ornament contains a rollerball fragrance and a lip balm. Enjoy soft tropical breezes and coconut…",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hanging-ornament"
+  },
+  {
+    "handle": "aspect-luxe-travel-kit",
+    "name": "Aspect Luxe Travel Kit",
+    "description": "Small in size, but big on results. The Aspect Luxe Travel Kit offers everything your skin needs to achieve a luminous glow. Featuring Aspect Hero products that ensure you don't compromise on your skin health whilst on the go.…",
+    "collectionHandles": [
+      "aspect-kits",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/aspect-luxe-travel-kit"
+  },
+  {
+    "handle": "guava-luxury-body-care-cracker",
+    "name": "Pure Fiji Christmas Cracker",
+    "description": "Great for teacher gifts, stocking fillers, friends, family, work mates and of course yourself! Includes: Hydrating Body Lotion (30ml) Lip Balm (5ml) Nourishing Body Butter (15ml) Shower Gel (15ml)",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/guava-luxury-body-care-cracker"
+  },
+  {
+    "handle": "natures-living-super-food-organic-blend-150g-kiki-health",
+    "name": "Nature's Living Super Food Organic Blend 150g Kiki Health",
+    "description": "For stirring into a smoothie, adding a kick to your post-gym juice or as a salad topping, Organic Nature’s Living Superfood is designed to support your digestive system. A vegan concoction that combines 32 cold-pressed alkalising…",
+    "collectionHandles": [
+      "kiki-health-supplements"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/natures-living-super-food-organic-blend-150g-kiki-health"
+  },
+  {
+    "handle": "kiki-health-body-biotics-gummies-60pc",
+    "name": "Kiki Health Body Biotics Gummies 60pc",
+    "description": "NEW from Kiki Health, Body Biotics Gummies are specially formulated with a microbiome blend of 8 bacterial cultures to top up your healthy diet. They contain a combination of SBOs (soil-based organisms) and natural live cultures –…",
+    "collectionHandles": [
+      "kiki-health-supplements"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/kiki-health-body-biotics-gummies-60pc"
+  },
+  {
+    "handle": "kiki-health-krill-oil-licaps-30",
+    "name": "Kiki Health Krill Oil Licaps 30",
+    "description": "The art of looking after your body is a serious one, and one that KIKI Health doesn’t mess around with. Our Krill Oil Capsules are sustainably sourced and harvested in the Antarctic and are isolated from environmental contaminants.…",
+    "collectionHandles": [
+      "kiki-health-supplements"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/kiki-health-krill-oil-licaps-30"
+  },
+  {
+    "handle": "kiki-health-zinc-capsules-30",
+    "name": "Kiki Health Zinc Capsules 30",
+    "description": "EW FORMULATION – This new plant based formulation contains a higher strength concentration of Zinc, along with the inclusion of Vitamin C (replacing Copper), an essential vitamin which contributes collagen formation and helps to…",
+    "collectionHandles": [
+      "kiki-health-supplements"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/kiki-health-zinc-capsules-30"
+  },
+  {
+    "handle": "regenerative-night-cr-me",
+    "name": "Regenerative Night Crème 50ml",
+    "description": "A regenerative, intensely moisturising night creme that will, help retexturize skin and smooth fine lines and wrinkles. This dual peptide formula contains Inchi seed and Royal Epigen P5 a biologically-active peptide that…",
+    "collectionHandles": [
+      "pure-fiji-moisturiser",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/regenerative-night-cr-me"
+  },
+  {
+    "handle": "noni-bath-soak",
+    "name": "Noni Bath Soak",
+    "description": "Loosen tension after a hectic day with a luxurious and indulgent bath soak. Fresh coconut milk with a blend of exotic oils provide a bounty of nutrients to rejuvenate skin leaving it smooth, supple and revitalised.",
+    "collectionHandles": [
+      "body-wash-scrubs-bath"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/noni-bath-soak"
+  },
+  {
+    "handle": "guava-bath-soak-472ml",
+    "name": "Guava Bath Soak 415ml",
+    "description": "Loosen tension after a hectic day with a luxurious and indulgent bath soak. Fresh coconut milk with a blend of exotic oils provide a bounty of nutrients to rejuvenate skin leaving it smooth, supple and revitalised.",
+    "collectionHandles": [
+      "body-wash-scrubs-bath"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/guava-bath-soak-472ml"
+  },
+  {
+    "handle": "moringa-nourishing-exotic-oil",
+    "name": "Moringa Nourishing Exotic Oil",
+    "description": "DETAILS Don't miss out on your favourite bath and body oil when you're on the go! An award-winning spa product this multi-tasking all-natural, organic exotic oil blend gives you deeply hydrated, glow-y, and subtly luminous skin.…",
+    "collectionHandles": [
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/moringa-nourishing-exotic-oil"
+  },
+  {
+    "handle": "hydrating-body-lotion-coconut-350ml",
+    "name": "Hydrating Body Lotion Coconut 300ml",
+    "description": "DETAILS An ultimate all over body lotion, which is packed full of skin-saving ingredients, such as; vitamins A, B, C and E that intensely hydrate and firm skin. It also smells delicious - like a tropical vacation in a bottle -…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hydrating-body-lotion-coconut-350ml"
+  },
+  {
+    "handle": "flash-eyelash-serum",
+    "name": "Flash Eyelash Serum",
+    "description": "A lash conditioning serum like this has never been available before at such an affordable price with such a powerful promise. Physician formulated to be: SAFE : Ophthalmologist tested, safe for sensitive eyes. Directions: Apply…",
+    "collectionHandles": [
+      "eyelash-serum"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/flash-eyelash-serum"
+  },
+  {
+    "handle": "aspect-hydrating-lip-balm-5g",
+    "name": "Aspect Hydrating Lip Balm 5g",
+    "description": "Infuse lips with intense moisture and long-lasting protection from dehydration. DETAILS: The ultimate hydrating and nourishing lip treatment. Keep one in your handbag, glove box and gym bag. You will never want to be without this…",
+    "collectionHandles": [
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/aspect-hydrating-lip-balm-5g"
+  },
+  {
+    "handle": "limited-edition-indulgence-kit",
+    "name": "Limited Edition Indulgence Kit",
+    "description": "A carefully curated selection of our finest Aspect products designed for an indulgent at-home treatment experience. DETAILS: Fall in love with Aspect this festive season. Featuring an indulgent selection of must-have Aspect…",
+    "collectionHandles": [
+      "aspect-kits",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/limited-edition-indulgence-kit"
+  },
+  {
+    "handle": "body-mates-gift-set-lotion-shower-gel",
+    "name": "Body Mates Gift Toiletry Bag (Lotion + Shower Gel)",
+    "description": "Includes our award-winning 8.5oz shower gel and 8oz hydrating body lotion in a palm-inspired pouch. Body Lotion An ultimate all over body lotion, which is packed full of skin-saving ingredients, such as; vitamins A, B, C and E that…",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/body-mates-gift-set-lotion-shower-gel"
+  },
+  {
+    "handle": "nourishing-trio-set",
+    "name": "Nourishing Trio Set",
+    "description": "Give your skin a little TLC with our Nourishing Trio, the perfect gift and sampler without breaking your budget! Includes a 30ml multi-tasking Exotic Oil that you can use on skin, in your hair, for cuticles and more, perfect when…",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/nourishing-trio-set"
+  },
+  {
+    "handle": "body-collection-gift-set",
+    "name": "Body Collection Gift Set",
+    "description": "Give the gift of glowing skin with a sampling of our body care. Perfect as a discovery set or to take on your next trip. Give the gift of glowing skin with a sampling of our body care. Perfect as a discovery set or to take on your…",
+    "collectionHandles": [
+      "gifts"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/body-collection-gift-set"
+  },
+  {
+    "handle": "essentials-gift-pack",
+    "name": "Essentials Gift Pack",
+    "description": "Stay hydrated on the go with our Essentials Gift that satisfies all your skin’s needs. The perfect handbag size trio-hydrators are included in this gift pack featuring s a 5ml lip balm, 15ml body butter and 35ml hand crème. Supple…",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/essentials-gift-pack"
+  },
+  {
+    "handle": "soy-candle-8oz",
+    "name": "Soy Candle 10 oz",
+    "description": "Transport yourself to the tropics with Pure Fiji’s clean, slow burning soy candle. Infused with Pure Fiji's most popular scents, these candles make it easy to deliver an island ambiance to any location. Perfect Gift Idea",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/soy-candle-8oz"
+  },
+  {
+    "handle": "soy-candle-3oz",
+    "name": "Soy Candle 9oz",
+    "description": "Bring the islands home and create a relaxing atmosphere with Pure Fiji's Soy Wax Candles in your favourite tropical infusions. Perfect gift!",
+    "collectionHandles": [
+      "gifts",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/soy-candle-3oz"
+  },
+  {
+    "handle": "mango-island-therapy-bag",
+    "name": "Mango Island Therapy Bag",
+    "description": "The Island Therapy bag is a perfect way to bring some sunshine into your life, whether at home or away. A wonderful assortment of travel sized products containing a 2 oz. size of lotion, oil, creme scrub, shower gel, sugar rub &…",
+    "collectionHandles": [
+      "pure-fiji-products",
+      "scrub"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/mango-island-therapy-bag"
+  },
+  {
+    "handle": "aspect-limited-edition-essentials-kit",
+    "name": "Aspect Limited Edition Essentials Kit",
+    "description": "Not all heroes wear capes. Some wear limited edition silver and blue packaging and rhyme with \"Schmaspect Schmimited Schmedition\". Whether you know your way around a cosmeceutical skin care routine or are a new cab on the rank,…",
+    "collectionHandles": [
+      "aspect-kits",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/aspect-limited-edition-essentials-kit"
+  },
+  {
+    "handle": "clear-skin-complex-50g",
+    "name": "Clear Skin Complex 50g",
+    "description": "Target common concerns associated with problematic skin, including blemishes and excess oil for a clear, more radiant looking complexion DETAILS: Clear Skin Complex is an innovative gel-cream that targets common concerns associated…",
+    "collectionHandles": [
+      "aspect-acne-skin-care",
+      "aspect-dr-exfoliator",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/clear-skin-complex-50g"
+  },
+  {
+    "handle": "retinol-lgs-15g",
+    "name": "Retinal LGS+ 30ml",
+    "description": "How to apply? Introduce gradually based on skin tolerance. After cleansing, dispense 1 pump and press onto skin every third night increasing to every second, then nightly. Should be applied first, before layering other serums.…",
+    "collectionHandles": [
+      "aspect-acne-skin-care",
+      "aspect-serum",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/retinol-lgs-15g"
+  },
+  {
+    "handle": "super-pd-complex-30ml",
+    "name": "Super PD Complex 30ml",
+    "description": "Super-charge your skincare routine with this essential serum that helps to boost luminosity and even out skin tone to restore a more youthful, radiant complexion. DETAILS: This unique serum was introduced to the Aspect Skincare…",
+    "collectionHandles": [
+      "aspect-serum",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/super-pd-complex-30ml"
+  },
+  {
+    "handle": "red-less-21-30ml",
+    "name": "Red-Less 21 30ml",
+    "description": "A multi-purpose oil formulated with essential fatty acids and antioxidants to nurture and protect skin from sensitising environmental effects DETAILS: Red-Less 21 is the ultimate botanical oil for all skin types. Multi-purpose and…",
+    "collectionHandles": [
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/red-less-21-30ml"
+  },
+  {
+    "handle": "kabuki-brush",
+    "name": "Kabuki Brush",
+    "description": "The perfect companion for your Aspect Minerals product, this Kabuki brush features high quality soft, dense vegan bristles for flawless product application.",
+    "collectionHandles": [
+      "aspect-minerals-makeup"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/kabuki-brush"
+  },
+  {
+    "handle": "jungle-brew-30ml",
+    "name": "Jungle Brew 30ml",
+    "description": "Purify problematic skin and target concerns including excess oil and imperfections. Lightweight texture allows for rapid absorption to help minimise shine DETAILS: Aspect Jungle Brew helps to target problem skin concerns with a…",
+    "collectionHandles": [
+      "aspect-serum",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/jungle-brew-30ml"
+  },
+  {
+    "handle": "intense-hydrating-sheet-mask-5pc",
+    "name": "Intense Hydrating Sheet Mask 5pc",
+    "description": "A luxurious sheet mask enriched with Vitamins, Minerals, Botanical Actives and Hyaluronic Acid to deliver intense hydration for dewy, glowing skin. DETAILS: Aspect Intense Hydration Sheet Mask drenches the skin with moisture and…",
+    "collectionHandles": [
+      "aspect-skincare-nz",
+      "face-masks"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/intense-hydrating-sheet-mask-5pc"
+  },
+  {
+    "handle": "hydrating-serum-30ml",
+    "name": "Hydrating Serum 30ml",
+    "description": "A skin quenching serum containing hyaluronic acid to bind moisture and replenish hydration. DETAILS: Aspect Hydrating Serum is a fan favourite, perfect for use under make-up to plump and hydrate creating the perfect canvas. Skin is…",
+    "collectionHandles": [
+      "aspect-serum",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hydrating-serum-30ml"
+  },
+  {
+    "handle": "illuminating-polish-220ml",
+    "name": "Illuminating Polish 220ml",
+    "description": "A triple-action exfoliant that combines Ecoscrub, enzymes and AHA's to gently retexturise, removing lifeless cells. Skin is left feeling instantly smooth and more radiant. DETAILS: Aspect™ Illuminating Polish combines the benefits…",
+    "collectionHandles": [
+      "aspect-dr-exfoliator",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/illuminating-polish-220ml"
+  },
+  {
+    "handle": "hydrating-multi-active-night-creme-75ml",
+    "name": "Hydrating Multi-Active Night Creme 75ml",
+    "description": "You don’t have to use harsh, irritating ingredients to effectively stave off and diminish signs of aging like wrinkles. Hydrating Multi-Active Night Creme intensive hydrating night treatment feeds your skin with the advanced…",
+    "collectionHandles": [
+      "pure-fiji-moisturiser",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hydrating-multi-active-night-creme-75ml"
+  },
+  {
+    "handle": "hydrating-multi-active-day-creme-50ml",
+    "name": "Hydrating Multi-Active Day Creme 50ml",
+    "description": "This ultra-hydrating day crème will dramatically boost hydration by increasing cellular water flow as well as moisture-holding potential. This crème is naturally supercharged with dilo leaf and beach almond leaf hydrosols and…",
+    "collectionHandles": [
+      "pure-fiji-moisturiser",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hydrating-multi-active-day-creme-50ml"
+  },
+  {
+    "handle": "hydrating-mask-118ml",
+    "name": "Hydrating Mask 118ml",
+    "description": "A luxurious, hydrating mask formulated with a blend of vitamins, antioxidants and nourishing shea butter to help combat the visible signs of ageing. DETAILS: This super nourishing mask is formulated with Vitamin A, B, C & E, a…",
+    "collectionHandles": [
+      "aspect-skincare-nz",
+      "face-masks"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hydrating-mask-118ml"
+  },
+  {
+    "handle": "hydrating-face-spf50-75ml",
+    "name": "Hydrating Face SPF50+ 75ml",
+    "description": "Aspect Sun Hydrating Face SPF 50+ provides a blend of antioxidants and broad spectrum UV protective actives to deliver very high sun protection, as well the ultimate nourishment for skins in need of more support against ageing and…",
+    "collectionHandles": [
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hydrating-face-spf50-75ml"
+  },
+  {
+    "handle": "hydrating-body-mist-noni-90ml",
+    "name": "Hydrating Body Mist Noni 90ml",
+    "description": "Your in-flight beauty routine is taken up a notch with Pure Fiji’s hydrating body mists that'll give your skin a hydrating glow-up in seconds. Ditch the dryness and spritz your skin with a moisturizing mist that'll do two things:…",
+    "collectionHandles": [
+      "mist",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hydrating-body-mist-noni-90ml"
+  },
+  {
+    "handle": "liquid-five-tan-warm",
+    "name": "Liquid Five - Tan | Warm",
+    "description": "A liquid mineral foundation with SPF15 protection that evens out skin tone with a light to medium buildable coverage. Formulated with potent antioxidants and hydrators, it works to protect and hydrate the skin while achieving a…",
+    "collectionHandles": [
+      "aspect-minerals-makeup"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/liquid-five-tan-warm"
+  },
+  {
+    "handle": "liquid-four-medium-tan-warm",
+    "name": "Liquid Four - Medium Tan | Warm",
+    "description": "A liquid mineral foundation with SPF15 protection that evens out skin tone with a light to medium buildable coverage. Formulated with potent antioxidants and hydrators, it works to protect and hydrate the skin while achieving a…",
+    "collectionHandles": [
+      "aspect-minerals-makeup"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/liquid-four-medium-tan-warm"
+  },
+  {
+    "handle": "liquid-one-fair-warm",
+    "name": "Liquid One - Fair | Warm",
+    "description": "A liquid mineral foundation with SPF15 protection that evens out skin tone with a light to medium buildable coverage. Formulated with potent antioxidants and hydrators, it works to protect and hydrate the skin while achieving a…",
+    "collectionHandles": [
+      "aspect-minerals-makeup"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/liquid-one-fair-warm"
+  },
+  {
+    "handle": "liquid-three-medium-tan-neutral",
+    "name": "Liquid Three - Medium Tan | Neutral",
+    "description": "A liquid mineral foundation with SPF15 protection that evens out skin tone with a light to medium buildable coverage. Formulated with potent antioxidants and hydrators, it works to protect and hydrate the skin while achieving a…",
+    "collectionHandles": [
+      "aspect-minerals-makeup"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/liquid-three-medium-tan-neutral"
+  },
+  {
+    "handle": "liquid-two-medium-neutral",
+    "name": "Liquid Two - Medium | Neutral",
+    "description": "A liquid mineral foundation with SPF15 protection that evens out skin tone with a light to medium buildable coverage. Formulated with potent antioxidants and hydrators, it works to protect and hydrate the skin while achieving a…",
+    "collectionHandles": [
+      "aspect-minerals-makeup"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/liquid-two-medium-neutral"
+  },
+  {
+    "handle": "luxury-face-oil-30ml",
+    "name": "Luxury Face Oil 30ml",
+    "description": "Pure Fiji brings you the Power of 5 with our unique botanical blend of organic cold-pressed oils, Coconut, Macadamia, Sikeci, Dilo and Moringa oil. This supercharged anti-aging blend of oils is full of antioxidants, essential fatty…",
+    "collectionHandles": [
+      "pure-fiji-face-oils",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/luxury-face-oil-30ml"
+  },
+  {
+    "handle": "papaya-purifying-enzyme-mask-50ml",
+    "name": "Papaya Purifying Enzyme Mask 50ml",
+    "description": "Restore skin's radiance with this highly effective papaya fruit enzyme masque. Enhanced with free garden sprout extract to lighten age spots and brighten skin tone. This multi-tasking masque will purify, resurface and rejuvenate…",
+    "collectionHandles": [
+      "pure-fiji-face-mask",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/papaya-purifying-enzyme-mask-50ml"
+  },
+  {
+    "handle": "physical-sun-protection-spf50-75ml",
+    "name": "Physical Sun Protection SPF50+ 75ml",
+    "description": "Aspect Sun Physical Sun Protection SPF 50+ is a very high protection mineral sunscreen cream that has been specially developed to provide broad spectrum UVA and UVB SPF 50+ from the sun. Formulated with 22.7% Zinc Oxide to protect…",
+    "collectionHandles": [
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/physical-sun-protection-spf50-75ml"
+  },
+  {
+    "handle": "phytostat-9-15g",
+    "name": "Phytostat 9 15g",
+    "description": "Deliver a surge of hydration to reveal smoother more vibrant looking skin with this every day, go-to moisturiser. DETAILS: Our most popular moisturiser and for good reason. Suitable for all skin types, Phytostat 9 will hydrate and…",
+    "collectionHandles": [
+      "aspect-moisturisers-nz",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/phytostat-9-15g"
+  },
+  {
+    "handle": "phytostat-9-50g",
+    "name": "Phytostat 9 50g",
+    "description": "Deliver a surge of hydration to reveal smoother more vibrant looking skin with this every day, go-to moisturiser. DETAILS: Our most popular moisturiser and for good reason. Suitable for all skin types, Phytostat 9 will hydrate and…",
+    "collectionHandles": [
+      "aspect-moisturisers-nz",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/phytostat-9-50g"
+  },
+  {
+    "handle": "pigment-punch-body-188ml",
+    "name": "Pigment Punch Body 220ml",
+    "description": "Target areas of the body that show the signs of ageing, including décolletage and back of hands. This multi-functional body cream combines Tyrostat-11™ and Bellides™ to help minimise the appearance of discolouration, while Lactic…",
+    "collectionHandles": [
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/pigment-punch-body-188ml"
+  },
+  {
+    "handle": "pigment-punch-30ml",
+    "name": "Pigment Punch+ 30ml",
+    "description": "Defy age spots and pigmented areas with this advanced formula that combines multi-functional plant extracts and peptides to reveal a more even skin tone. DETAILS: A powerful treatment to even skin tone, and visibly reduce the…",
+    "collectionHandles": [
+      "aspect-serum",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/pigment-punch-30ml"
+  },
+  {
+    "handle": "pina-colada-lip-balm-10ml",
+    "name": "Pina Colada Lip Balm 10ml",
+    "description": "This nourishing lip balm is made with fresh coconut milk, dilo oil, macadamia oil, castor oil and beeswax to leave lips deeply moisturised, soft and supple with a tropical pina colada flavour.",
+    "collectionHandles": [
+      "pure-fiji-lip-balm",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/pina-colada-lip-balm-10ml"
+  },
+  {
+    "handle": "powder-five-tan-warm",
+    "name": "Powder Five - Tan | Warm",
+    "description": "A loose, triple milled mineral powder foundation with SPF 25 protection that diffuses the appearance of redness and discolouration. Provides sheer to medium buildable coverage. The perfect result with a flawless finish. Formulated…",
+    "collectionHandles": [
+      "aspect-minerals-makeup"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/powder-five-tan-warm"
+  },
+  {
+    "handle": "powder-one-fair-warm",
+    "name": "Powder One - Fair | Warm",
+    "description": "A loose, triple milled mineral powder foundation with SPF 25 protection that diffuses the appearance of redness and discolouration. Provides sheer to medium buildable coverage. The perfect result with a flawless finish. Formulated…",
+    "collectionHandles": [
+      "aspect-minerals-makeup"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/powder-one-fair-warm"
+  },
+  {
+    "handle": "powder-three-medium-neutral",
+    "name": "Powder Three - Medium | Neutral",
+    "description": "A loose, triple milled mineral powder foundation with SPF 25 protection that diffuses the appearance of redness and discolouration. Provides sheer to medium buildable coverage. The perfect result with a flawless finish. Formulated…",
+    "collectionHandles": [
+      "aspect-minerals-makeup"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/powder-three-medium-neutral"
+  },
+  {
+    "handle": "powder-two-fair-neutral",
+    "name": "Powder Two - Fair | Neutral",
+    "description": "A loose, triple milled mineral powder foundation with SPF 25 protection that diffuses the appearance of redness and discolouration. Provides sheer to medium buildable coverage. The perfect result with a flawless finish. Formulated…",
+    "collectionHandles": [
+      "aspect-minerals-makeup"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/powder-two-fair-neutral"
+  },
+  {
+    "handle": "power-four-medium-tan-neutral",
+    "name": "Power Four - Medium Tan | Neutral",
+    "description": "A loose, triple milled mineral powder foundation with SPF 25 protection that diffuses the appearance of redness and discolouration. Provides sheer to medium buildable coverage. The perfect result with a flawless finish. Formulated…",
+    "collectionHandles": [
+      "aspect-minerals-makeup"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/power-four-medium-tan-neutral"
+  },
+  {
+    "handle": "primer",
+    "name": "Primer 28ml",
+    "description": "A satin-smooth primer that locks in moisture and prepares the skin for the application of your preferred Aspect Minerals product. Create the perfect canvas for even and smooth coverage with the Aspect Minerals Primer formulated…",
+    "collectionHandles": [
+      "aspect-minerals-makeup"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/primer"
+  },
+  {
+    "handle": "probiotic-mask",
+    "name": "Probiotic Mask 118ml",
+    "description": "An invigorating mask that delivers an infusion of essential nutrients, probiotics and antioxidants to reveal a radiant glow. DETAILS: A best seller, Probiotic Mask combines nourishing Shea Butter with a soothing blend of botanical…",
+    "collectionHandles": [
+      "aspect-skincare-nz",
+      "face-masks"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/probiotic-mask"
+  },
+  {
+    "handle": "purastat-5-cleanser-100ml",
+    "name": "Purastat 5 Cleanser 100ml",
+    "description": "A gentle exfoliating foaming facial cleanser that thoroughly frees skin of embedded dirt, makeup, excess oil and environmental pollutants without stripping the skin. DETAILS: This best selling cleanser is an essential addition to…",
+    "collectionHandles": [
+      "aspect-cleanser",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/purastat-5-cleanser-100ml"
+  },
+  {
+    "handle": "purastat-5-cleanser-220ml",
+    "name": "Purastat 5 Cleanser 220ml",
+    "description": "A gentle exfoliating foaming facial cleanser that thoroughly frees skin of embedded dirt, makeup, excess oil and environmental pollutants without stripping the skin. DETAILS: This best selling cleanser is an essential addition to…",
+    "collectionHandles": [
+      "aspect-cleanser",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/purastat-5-cleanser-220ml"
+  },
+  {
+    "handle": "purastat-5-cleanser-30ml",
+    "name": "Purastat 5 Cleanser 30ml",
+    "description": "A gentle exfoliating foaming facial cleanser that thoroughly frees skin of embedded dirt, makeup, excess oil and environmental pollutants without stripping the skin. DETAILS: This best selling cleanser is an essential addition to…",
+    "collectionHandles": [
+      "aspect-cleanser",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/purastat-5-cleanser-30ml"
+  },
+  {
+    "handle": "body-butter-coconut-lime-blossom-236ml",
+    "name": "Pure Fiji Body Butter | Coconut Lime Blossom 200ml",
+    "description": "A luscious natural body butter made with organic oils that is completely free of harsh chemicals. This ultra-hydrating body butter enriches the skin with essential fatty acids and powerful antioxidants to soften, smooth and firm…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/body-butter-coconut-lime-blossom-236ml"
+  },
+  {
+    "handle": "body-butter-guava-236ml",
+    "name": "Pure Fiji Body Butter | Guava 200ml",
+    "description": "A luscious natural body butter made with organic oils that is completely free of harsh chemicals. This ultra-hydrating body butter enriches the skin with essential fatty acids and powerful antioxidants to soften, smooth and firm…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/body-butter-guava-236ml"
+  },
+  {
+    "handle": "body-butter-mango-236ml",
+    "name": "Pure Fiji Body Butter | Mango 200ml",
+    "description": "A luscious natural body butter made with organic oils that is completely free of harsh chemicals. This ultra-hydrating body butter enriches the skin with essential fatty acids and powerful antioxidants to soften, smooth and firm…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/body-butter-mango-236ml"
+  },
+  {
+    "handle": "body-butter-noni-236ml",
+    "name": "Pure Fiji Body Butter | Noni 200ml",
+    "description": "A luscious natural body butter made with organic oils that is completely free of harsh chemicals. This ultra-hydrating body butter enriches the skin with essential fatty acids and powerful antioxidants to soften, smooth and firm…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/body-butter-noni-236ml"
+  },
+  {
+    "handle": "retinol-brulee-30ml",
+    "name": "Retinol Brulee 30ml",
+    "description": "A refining night serum containing Retinol, that helps smooth the appearance of fine lines and wrinkles, revealing more youthful-looking skin. DETAILS: Retinol Brulee is a refining night serum that works to refine and invigorate the…",
+    "collectionHandles": [
+      "aspect-acne-skin-care",
+      "aspect-serum",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/retinol-brulee-30ml"
+  },
+  {
+    "handle": "sheer-hydration-50g",
+    "name": "Sheer Hydration 50g",
+    "description": "Aspect Sheer Hydration is a lightweight moisturiser that delivers hydration and antioxidant properties while feeling weightless on the skin. DETAILS: A refreshing moisturiser that provides long-lasting weightless hydration. The…",
+    "collectionHandles": [
+      "aspect-moisturisers-nz",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/sheer-hydration-50g"
+  },
+  {
+    "handle": "soothing-gel-118ml",
+    "name": "Soothing Gel  118ml",
+    "description": "A multi-purpose cooling gel that comforts and hydrates. Can be used on face and body, suitable for even the most sensitive skin. DETAILS: Soothing Gel helps to hydrate and soothe the skin from top to toe. A skincare essential, this…",
+    "collectionHandles": [
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/soothing-gel-118ml"
+  },
+  {
+    "handle": "starter-kit",
+    "name": "Starter Kit",
+    "description": "DETAILS: Featuring advanced day and night skincare essentials, reveal radiant, healthy-looking skin with the Aspect Starter Kit, an antioxidant-enriched collection that hydrates, protects and smoothes. Free skin of dirt and…",
+    "collectionHandles": [
+      "aspect-kits",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/starter-kit"
+  },
+  {
+    "handle": "stop-spot-8ml",
+    "name": "Stop Spot 12ml",
+    "description": "Keep breakouts at bay with this exfoliating spot treatment, dispensing an updated formula that has a gel-like consistency for targeted use The new 12ml Stop Spot has the added benefit of a fully recyclable squeeze tube DETAILS:…",
+    "collectionHandles": [
+      "aspect-acne-skin-care",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/stop-spot-8ml"
+  },
+  {
+    "handle": "super-moisturising-complex-50g",
+    "name": "Super Moisturising Complex 50g",
+    "description": "A luxuriously rich moisturising cream formulated to help plump the appearance of fine lines and wrinkles. DETAILS: Super Moisturising complex, also known as SMC provides extra nourishment and hydration for dry and dehydrated or…",
+    "collectionHandles": [
+      "aspect-moisturisers-nz",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/super-moisturising-complex-50g"
+  },
+  {
+    "handle": "aspect-try-me-kit",
+    "name": "Try Me Kit",
+    "description": "Begin your Aspect Skin Journey with a taste of our hero products in the Aspect Try Me Kit. DETAILS: The Aspect Try Me Kit is designed to be the perfect low-cost option for those wishing to experience the Aspect range prior to…",
+    "collectionHandles": [
+      "aspect-kits",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/aspect-try-me-kit"
+  },
+  {
+    "handle": "vitamin-c-brightening-creme-50ml",
+    "name": "Vitamin C Brightening Creme 50ml",
+    "description": "Pure Fiji Brightening Creme Brighten and smooth skin with this powerful blend of pure Vitamin C and lime caviar combined with skin-smoothing peptides, Dry, dull skin will be smoothed away while extracts of fresh garden sprouts…",
+    "collectionHandles": [
+      "pure-fiji-moisturiser",
+      "pure-fiji-skincare",
+      "pure-fiji-vitamin-c-skincare-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/vitamin-c-brightening-creme-50ml"
+  },
+  {
+    "handle": "vitamin-c-brightening-oil-30ml",
+    "name": "Vitamin C Brightening Oil 30ml",
+    "description": "Brighten and smooth your skin with this super-concentrated Vitamin C oil powered by Kakadu plum, Bakuchiol and Moringa Oil. This lightweight yet intense formula delivers an instant radiance boost leaving skin looking luminous while…",
+    "collectionHandles": [
+      "pure-fiji-face-oils",
+      "pure-fiji-skincare",
+      "pure-fiji-vitamin-c-skincare-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/vitamin-c-brightening-oil-30ml"
+  },
+  {
+    "handle": "vitamin-c-brightening-serum-30ml",
+    "name": "Vitamin C Brightening Serum 30ml",
+    "description": "Infuse your skin with this potent Vitamin C serum, supercharged with Kakadu plum, Bakuchiol and Hyaluronate. This powerful blend will dramatically improve radiance and luminosity while delivering an instant moisture surge and…",
+    "collectionHandles": [
+      "pure-fiji-serum",
+      "pure-fiji-skincare",
+      "pure-fiji-vitamin-c-skincare-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/vitamin-c-brightening-serum-30ml"
+  },
+  {
+    "handle": "vitamin-c-toning-mist-130ml",
+    "name": "Vitamin C Toning Mist 130ml",
+    "description": "Restore and replenish skin with the brightening boost of antioxidant-rich Kakadu plum. Skin-soothing cucumber and passionflower extract combined with witch hazel balance oil production, reduce the appearance of pores and tone and…",
+    "collectionHandles": [
+      "pure-fiji-skincare",
+      "pure-fiji-toner",
+      "pure-fiji-vitamin-c-skincare-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/vitamin-c-toning-mist-130ml"
+  },
+  {
+    "handle": "vitamin-c-masque-50ml",
+    "name": "Vitamin C Masque 50ml",
+    "description": "Get glowing with this powerful Vitamin C treatment masque which is supercharged with pure Vitamin C, Kakadu plum and Lime extracts. These Vitamin C powerhouses are rich in antioxidants strengthening collagen and protecting skin…",
+    "collectionHandles": [
+      "pure-fiji-face-mask",
+      "pure-fiji-skincare",
+      "pure-fiji-vitamin-c-skincare-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/vitamin-c-masque-50ml"
+  },
+  {
+    "handle": "vitamin-c-foaming-oil-cleanser-190ml",
+    "name": "Vitamin C Foaming Oil Cleanser 190ml",
+    "description": "Dissolve all traces of make-up and impurities with this Vitamin C Foaming Oil cleanser powered by Kakadu plum and Papaya extracts. This anti-oxidant rich cleanser will instantly brighten as it cleanses, balances skin tone and…",
+    "collectionHandles": [
+      "pure-fiji-cleanser",
+      "pure-fiji-skincare",
+      "pure-fiji-vitamin-c-skincare-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/vitamin-c-foaming-oil-cleanser-190ml"
+  },
+  {
+    "handle": "hydrating-body-mist-mango-207ml",
+    "name": "Hydrating Body Mist Mango 207ml",
+    "description": "Your in-flight beauty routine is taken up a notch with Pure Fiji’s hydrating body mists that'll give your skin a hydrating glow-up in seconds. Ditch the dryness and spritz your skin with a moisturizing mist that'll do two things:…",
+    "collectionHandles": [
+      "mist",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hydrating-body-mist-mango-207ml"
+  },
+  {
+    "handle": "hydrating-body-mist-guava-90ml",
+    "name": "Hydrating Body Mist Guava 90ml",
+    "description": "Your in-flight beauty routine is taken up a notch with Pure Fiji’s hydrating body mists that'll give your skin a hydrating glow-up in seconds. Ditch the dryness and spritz your skin with a moisturizing mist that'll do two things:…",
+    "collectionHandles": [
+      "mist",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hydrating-body-mist-guava-90ml"
+  },
+  {
+    "handle": "hydrating-body-mist-coconut-lime-blossom-90ml",
+    "name": "Hydrating Body Mist Coconut Lime Blossom 90ml",
+    "description": "Your in-flight beauty routine is taken up a notch with Pure Fiji’s hydrating body mists that'll give your skin a hydrating glow-up in seconds. Ditch the dryness and spritz your skin with a moisturizing mist that'll do two things:…",
+    "collectionHandles": [
+      "mist",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hydrating-body-mist-coconut-lime-blossom-90ml"
+  },
+  {
+    "handle": "hydrating-body-lotion-noni-350ml",
+    "name": "Hydrating Body Lotion Noni 300ml",
+    "description": "KEY INGREDIENTS COCONUT MILK (COCOS NUCIFERA) - Soothes, moisturizes and hydrates skin. Smooths fine lines and wrinkle and prevents skin sagging improving skin elasticity. Antibacterial. BOTANICAL OIL BLEND - Our award-winning…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hydrating-body-lotion-noni-350ml"
+  },
+  {
+    "handle": "hydrating-body-lotion-mango-350ml",
+    "name": "Hydrating Body Lotion Mango 300ml",
+    "description": "KEY INGREDIENTS COCONUT MILK (COCOS NUCIFERA) - Soothes, moisturizes and hydrates skin. Smooths fine lines and wrinkle and prevents skin sagging improving skin elasticity. Antibacterial. BOTANICAL OIL BLEND - Our award-winning…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hydrating-body-lotion-mango-350ml"
+  },
+  {
+    "handle": "hydrating-body-lotion-guava-350ml",
+    "name": "Hydrating Body Lotion Guava 300ml",
+    "description": "An ultimate all over body lotion, it is packed full of skin-saving ingredients, such as; vitamins A, B, C and E which intensely hydrate skin. It also smells delicious - like a tropical vacation in a bottle - thanks to its unique…",
+    "collectionHandles": [
+      "lotion",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hydrating-body-lotion-guava-350ml"
+  },
+  {
+    "handle": "hydra-shield-112g",
+    "name": "Hydra Shield 112g",
+    "description": "A fast absorbing, lightweight moisturiser suitable for all skin types. DETAILS: A refreshing moisturiser that is packed with antioxidants, a perfect option for warmer months. This lightweight moisturiser contains Zinc Oxide to…",
+    "collectionHandles": [
+      "aspect-moisturisers-nz",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/hydra-shield-112g"
+  },
+  {
+    "handle": "glycolic-overnight-renewal-peel-30-ml",
+    "name": "Glycolic Overnight Renewal Peel 30 ml",
+    "description": "Renew and resurface skin overnight with this powerful blend of glycolic and mandelic acid enhanced with niacinamide and extracts of fresh garden sprouts. Fine lines, wrinkles, pigmentation, acne scars and enlarged pores will be…",
+    "collectionHandles": [
+      "aspect-acne-skin-care",
+      "pure-fiji-exfoliating-scrub",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/glycolic-overnight-renewal-peel-30-ml"
+  },
+  {
+    "handle": "gentle-cleanser-30-ml",
+    "name": "Gentle Cleanser 30 ml",
+    "description": "Cleanse and remove makeup with this hydrating and nurturing gentle cleanser, suitable for even the most sensitive skin. DETAILS: A lightly foaming cleanser that gently and effectively removes makeup from even the most delicate…",
+    "collectionHandles": [
+      "aspect-cleanser",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/gentle-cleanser-30-ml"
+  },
+  {
+    "handle": "gentle-clean-100ml",
+    "name": "Gentle Clean 100ml",
+    "description": "Cleanse and remove makeup with this hydrating and nurturing gentle cleanser, suitable for even the most sensitive skin. DETAILS: A lightly foaming cleanser that gently and effectively removes makeup from even the most delicate…",
+    "collectionHandles": [
+      "aspect-cleanser",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/gentle-clean-100ml"
+  },
+  {
+    "handle": "fruit-enzyme-mask-50g",
+    "name": "Fruit Enzyme Mask 50g",
+    "description": "A unique exfoliating gel-mask that harnesses the power of fruit enzymes to help remove lifeless skin cells, revealing a smoother, more radiant looking complexion. DETAILS: Fruit Enzyme Mask is one of Aspect Skincare's best selling…",
+    "collectionHandles": [
+      "aspect-dr-exfoliator",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/fruit-enzyme-mask-50g"
+  },
+  {
+    "handle": "eyelift-3-15g",
+    "name": "Eyelift 3 15g",
+    "description": "Formulated to target and minimise the appearance of dark circles, under eye puffiness and wrinkles. Lightweight and fast absorbing to help illuminate the delicate eye area. DETAILS: A nourishing yet lightweight eye cream packed…",
+    "collectionHandles": [
+      "aspect-eye-cream",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/eyelift-3-15g"
+  },
+  {
+    "handle": "extreme-c-20-30ml",
+    "name": "Extreme C 20 30ml",
+    "description": "A powerful antioxidant serum containing Vitamin C and peptides to help promote skin elasticity and illuminate appearance. DETAILS: Extreme C 20 is a powerful vitamin C serum that contains an abundance of glow getting ingredients…",
+    "collectionHandles": [
+      "aspect-serum",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/extreme-c-20-30ml"
+  },
+  {
+    "handle": "extreme-c-20-15ml",
+    "name": "Extreme C 20 15ml",
+    "description": "A powerful antioxidant serum containing Vitamin C and peptides to help promote skin elasticity and illuminate appearance. DETAILS: Extreme C 20 is a powerful vitamin C serum that contains an abundance of glow getting ingredients…",
+    "collectionHandles": [
+      "aspect-serum",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/extreme-c-20-15ml"
+  },
+  {
+    "handle": "extreme-b-17-30ml",
+    "name": "Extreme B 17 30ml",
+    "description": "A powerhouse vitamin B serum that helps to prevent dehydration, even out skin tone and balance excess oil. Skin appears plump and more youthful. DETAILS: A cult favourite, Extreme B17 was born in 2007 and was one of the first…",
+    "collectionHandles": [
+      "aspect-acne-skin-care",
+      "aspect-serum",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/extreme-b-17-30ml"
+  },
+  {
+    "handle": "exotic-oil-noni-236ml",
+    "name": "Exotic Oil Noni 230ml",
+    "description": "If you've ever dreamed of drenching your body in coconut oil our bath and body oil will be your new best friend. An award-winning spa product this multi-tasking all-natural organic oil gives you deeply hydrated, glowy, and subtly…",
+    "collectionHandles": [
+      "oil",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/exotic-oil-noni-236ml"
+  },
+  {
+    "handle": "exotic-oil-mango-236ml",
+    "name": "Exotic Oil Mango 230ml",
+    "description": "If you've ever dreamed of drenching your body in coconut oil our bath and body oil will be your new best friend. An award-winning spa product this multi-tasking all-natural organic oil gives you deeply hydrated, glowy, and subtly…",
+    "collectionHandles": [
+      "oil",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/exotic-oil-mango-236ml"
+  },
+  {
+    "handle": "exotic-oil-guava-236ml",
+    "name": "Exotic Oil Guava 240ml",
+    "description": "If you've ever dreamed of drenching your body in coconut oil our bath and body oil will be your new best friend. An award-winning spa product this multi-tasking all-natural organic oil gives you deeply hydrated, glowy, and subtly…",
+    "collectionHandles": [
+      "oil",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/exotic-oil-guava-236ml"
+  },
+  {
+    "handle": "exotic-oil-coconut-lime-blossom-236ml",
+    "name": "Exotic Oil Coconut Lime Blossom 240ml",
+    "description": "If you've ever dreamed of drenching your body in coconut oil our bath and body oil will be your new best friend. An award-winning spa product this multi-tasking all-natural organic oil gives you deeply hydrated, glowy, and subtly…",
+    "collectionHandles": [
+      "oil",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/exotic-oil-coconut-lime-blossom-236ml"
+  },
+  {
+    "handle": "exfoliating-cleanser-200ml",
+    "name": "Exfoliating Cleanser 200ml",
+    "description": "An exfoliating foaming cleanser that combines the power of AHA's and BHA's to clarify dull skin by removing excess oil and build-up of dirt and debris. DETAILS: A foaming AHA/BHA cleanser that helps to deeply purify, clarify and…",
+    "collectionHandles": [
+      "aspect-acne-skin-care",
+      "aspect-cleanser",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/exfoliating-cleanser-200ml"
+  },
+  {
+    "handle": "exfoliating-clay-mask-118ml",
+    "name": "Exfoliating Clay Mask 118ml",
+    "description": "Purifying clays target excess oil and impurities, while AHA's and BHA's help to exfoliate, leaving skin looking clean and clear. DETAILS: A creamy clay mask that targets impurities while it exfoliates and smooths skin. Formulated…",
+    "collectionHandles": [
+      "aspect-acne-skin-care",
+      "aspect-dr-exfoliator",
+      "aspect-skincare-nz",
+      "face-masks"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/exfoliating-clay-mask-118ml"
+  },
+  {
+    "handle": "exfol-l-30ml",
+    "name": "Exfol L 30ml",
+    "description": "A lightweight exfoliating serum containing AHA's to help smooth skin and prepare for application of active ingredients. DETAILS: Refresh and refine skin with this fast acting, liquid exfoliator that harnesses the smoothing and…",
+    "collectionHandles": [
+      "aspect-acne-skin-care",
+      "aspect-dr-exfoliator",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/exfol-l-30ml"
+  },
+  {
+    "handle": "exfol-l-15ml",
+    "name": "Exfol L 30ml",
+    "description": "A lightweight exfoliating serum containing AHA's to help smooth skin and prepare for application of active ingredients. DETAILS: Refresh and refine skin with this fast acting, liquid exfoliator that harnesses the smoothing and…",
+    "collectionHandles": [
+      "aspect-acne-skin-care",
+      "aspect-dr-exfoliator",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/exfol-l-15ml"
+  },
+  {
+    "handle": "dilo-rescue-body-spray-240ml",
+    "name": "Dilo Rescue Body Spray 240ml",
+    "description": "A super-soothing natural body spray that combines; dilo, aloe and ngi grass extracts to instantly soothe and hydrate skin for 24 hours. Discover a gentle yet highly effective way to soothe, moisturize and nourish irritated skin…",
+    "collectionHandles": [
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/dilo-rescue-body-spray-240ml"
+  },
+  {
+    "handle": "dilo-rescue-body-gel-240ml",
+    "name": "Dilo Rescue Body Gel 240ml",
+    "description": "Rescue and help repair skin with this nurturing Dilo and aloe vera balm. Upon application, you’ll smell a light scent of relaxing lavender and cooling vanilla mint. It will instantly soothe, nourish and replenish irritated skin…",
+    "collectionHandles": [
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/dilo-rescue-body-gel-240ml"
+  },
+  {
+    "handle": "dilo-and-coconut-hydrating-masque-50ml",
+    "name": "Dilo and Coconut Hydrating Masque 50ml",
+    "description": "Give skin the ultimate hydrating boost with unique plant extracts and powerful peptides. Dilo and Coconut oil combined with Ngi grass provide 24-hour hydration while increasing collagen production, nourishing and repairing skin.…",
+    "collectionHandles": [
+      "pure-fiji-face-mask",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/dilo-and-coconut-hydrating-masque-50ml"
+  },
+  {
+    "handle": "coconut-sugar-scrub-noni-457ml",
+    "name": "Coconut Sugar Scrub Noni 300ml",
+    "description": "Renew and revitalize dull, dry and dehydrated skin with this natural exfoliation and extraordinary moisturizing treatment from the pristine islands of Fiji. Fresh sugar cane crystals containing naturally occurring alpha-hydroxy…",
+    "collectionHandles": [
+      "pure-fiji-products",
+      "scrub"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-sugar-scrub-noni-457ml"
+  },
+  {
+    "handle": "coconut-sugar-scrub-mango-457ml",
+    "name": "Coconut Sugar Scrub Mango 300ml",
+    "description": "Renew and revitalize dull, dry and dehydrated skin with this natural exfoliation and extraordinary moisturizing treatment from the pristine islands of Fiji. Fresh sugar cane crystals containing naturally occurring alpha hydroxyl…",
+    "collectionHandles": [
+      "pure-fiji-products",
+      "scrub"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-sugar-scrub-mango-457ml"
+  },
+  {
+    "handle": "coconut-sugar-scrub-guava-457ml",
+    "name": "Coconut Sugar Scrub Guava 300ml",
+    "description": "Renew and revitalize dull, dry and dehydrated skin with this natural exfoliation and extraordinary moisturizing treatment from the pristine islands of Fiji. Fresh sugar cane crystals containing naturally occurring alpha hydroxyl…",
+    "collectionHandles": [
+      "pure-fiji-products",
+      "scrub"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-sugar-scrub-guava-457ml"
+  },
+  {
+    "handle": "coconut-sugar-scrub-coconut-lime-blossom-457ml",
+    "name": "Coconut Sugar Scrub Coconut Lime Blossom 300ml",
+    "description": "Renew and revitalize dull, dry and dehydrated skin with this natural exfoliation and extraordinary moisturizing treatment from the pristine islands of Fiji. Fresh sugar cane crystals containing naturally occurring alpha hydroxyl…",
+    "collectionHandles": [
+      "pure-fiji-products",
+      "scrub"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-sugar-scrub-coconut-lime-blossom-457ml"
+  },
+  {
+    "handle": "coconut-sugar-lip-polish-coconut-lime-20g",
+    "name": "Coconut Sugar Lip Polish Coconut Lime 20g",
+    "description": "Smooth and refine lips with this 2 in 1 treatment. Coconut sugar rub and cold pressed organic coconut and dilo oils will buff away dry, flaky skin and infuse moisture, leaving lips soft and supple. 99% Natural Origin BENEFITS…",
+    "collectionHandles": [
+      "pure-fiji-lip-balm"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-sugar-lip-polish-coconut-lime-20g"
+  },
+  {
+    "handle": "coconut-milk-shower-gel-noni-265ml",
+    "name": "Coconut Milk Shower Gel Noni 280ml",
+    "description": "This dreamy coconut milk shower gel is packed with moisturizing agents to hydrate the skin without stripping it of its natural oils, while pineapple extracts gently buff away dead skin cells and impurities leaving skin super-soft…",
+    "collectionHandles": [
+      "body-wash-scrubs-bath",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-milk-shower-gel-noni-265ml"
+  },
+  {
+    "handle": "coconut-milk-shower-gel-mango-265ml",
+    "name": "Coconut Milk Shower Gel Mango 280ml",
+    "description": "This dreamy coconut milk shower gel is packed with moisturizing agents to hydrate the skin without stripping it of its natural oils, while pineapple extracts gently buff away dead skin cells and impurities leaving skin super-soft…",
+    "collectionHandles": [
+      "body-wash-scrubs-bath",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-milk-shower-gel-mango-265ml"
+  },
+  {
+    "handle": "coconut-milk-shower-gel-guava-265ml",
+    "name": "Coconut Milk Shower Gel Guava 280ml",
+    "description": "This dreamy coconut milk shower gel is packed with moisturizing agents to hydrate the skin without stripping it of its natural oils, while pineapple extracts gently buff away dead skin cells and impurities leaving skin super-soft…",
+    "collectionHandles": [
+      "body-wash-scrubs-bath",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-milk-shower-gel-guava-265ml"
+  },
+  {
+    "handle": "coconut-milk-shower-gel-coconut-lime-blossom-265ml",
+    "name": "Coconut Milk Shower Gel Coconut Lime Blossom 280ml",
+    "description": "This dreamy coconut milk shower gel is packed with moisturizing agents to hydrate the skin without stripping it of its natural oils, while pineapple extracts gently buff away dead skin cells and impurities leaving skin super-soft…",
+    "collectionHandles": [
+      "body-wash-scrubs-bath",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-milk-shower-gel-coconut-lime-blossom-265ml"
+  },
+  {
+    "handle": "coconut-milk-bath-soak-coconut-lime-blossom-472ml",
+    "name": "Coconut Milk Bath Soak Coconut Lime Blossom 415ml",
+    "description": "Loosen tension after a hectic day with a luxurious and indulgent bath soak. A skin-softening, fresh coconut milk as its base is perfect for hydrating and softening skin. Tropical infusions add a therapeutic aromatic element to…",
+    "collectionHandles": [
+      "body-wash-scrubs-bath",
+      "pure-fiji-products"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-milk-bath-soak-coconut-lime-blossom-472ml"
+  },
+  {
+    "handle": "coconut-lip-sleeping-masque-15ml",
+    "name": "Coconut Lip Sleeping Masque 15ml",
+    "description": "Plump and smooth lips with this collagen boosting lip masque infused with cold pressed dilo and coconut oil and boosted with natural peptides giving you softer, fuller and perfectly defined lips. Plumps lips providing natural…",
+    "collectionHandles": [
+      "pure-fiji-face-mask",
+      "pure-fiji-lip-balm",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-lip-sleeping-masque-15ml"
+  },
+  {
+    "handle": "coconut-exfoliating-scrub-120ml",
+    "name": "Coconut Exfoliating Scrub 120ml",
+    "description": "Instantly refresh and brighten skin with the freshest tropical ingredients. This natural, gentle scrub eases away impurities and unclogs pores with the dual exfoliating power of pumice and candelilla beads combined with the…",
+    "collectionHandles": [
+      "pure-fiji-exfoliating-scrub",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-exfoliating-scrub-120ml"
+  },
+  {
+    "handle": "coconut-crush-scrub-mango-177ml",
+    "name": "Coconut Crush Scrub Mango 177ml",
+    "description": "A decadent coconut crème scrub infused with crushed coconut shells from the South Pacific for a smoother exfoliation. Designed to gently buff away dry skin cells and unclog pores to rejuvenate your skin while vitamin rich coconut…",
+    "collectionHandles": [
+      "pure-fiji-products",
+      "scrub"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-crush-scrub-mango-177ml"
+  },
+  {
+    "handle": "coconut-crush-scrub-coconut-lime-blossom-177ml",
+    "name": "Coconut Crush Scrub Coconut Lime Blossom 177ml",
+    "description": "A decadent coconut crème scrub infused with crushed coconut shells from the South Pacific for a smoother exfoliation. Designed to gently buff away dry skin cells and unclog pores to rejuvenate your skin while vitamin rich coconut…",
+    "collectionHandles": [
+      "pure-fiji-products",
+      "scrub"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-crush-scrub-coconut-lime-blossom-177ml"
+  },
+  {
+    "handle": "coconut-creme-cleanser-177ml",
+    "name": "Coconut Creme Cleanser 177ml",
+    "description": "A luxurious cleanser with creamy coconut and purifying moringa oil to gently remove makeup, excess oil and pore-clogging impurities – without stripping the skin of essential moisture. This unique cleanser is boosted with papaya…",
+    "collectionHandles": [
+      "pure-fiji-cleanser",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-creme-cleanser-177ml"
+  },
+  {
+    "handle": "coconut-cleansing-balm-100ml",
+    "name": "Coconut Cleansing Balm 100ml",
+    "description": "This unique cleansing balm-to-milk melts away all traces of face and eye makeup and impurities without drying your skin! A waterless natural gel concentrate with the cleansing of power Quillaja Saponaria a natural soap extract…",
+    "collectionHandles": [
+      "pure-fiji-cleanser",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-cleansing-balm-100ml"
+  },
+  {
+    "handle": "clear-skin-kit",
+    "name": "Clear Skin Kit",
+    "description": "Address problematic skin with the Aspect Clear Skin Kit to help purify for a clearer looking complexion. DETAILS: Curb pesky breakouts and problem skin concerns with Aspect Clear Skin Kit to reveal your clearest skin yet. Clean…",
+    "collectionHandles": [
+      "aspect-acne-skin-care",
+      "aspect-kits",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/clear-skin-kit"
+  },
+  {
+    "handle": "cleansing-micellar-water-250ml",
+    "name": "Cleansing Micellar Water 220ml",
+    "description": "Multi-functional micellar water removes the build-up of daily debris and makeup with the addition of Rose Water. This oil-free cleansing solution is ideal for removing stubborn eye makeup and is gentle enough for use on false…",
+    "collectionHandles": [
+      "aspect-cleanser",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/cleansing-micellar-water-250ml"
+  },
+  {
+    "handle": "anti-wrinkle-eye-creme-15ml",
+    "name": "Anti-Wrinkle Eye Creme 15ml",
+    "description": "Turn back the hands of time with a botanical blend of cold-pressed nut oils, boosted with dilo and beach almond hydrosol, green coconut kinetin and a powerful anti-wrinkle peptide (Matrixyl). This powerful anti-wrinkle formulation…",
+    "collectionHandles": [
+      "eye-creme",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/anti-wrinkle-eye-creme-15ml"
+  },
+  {
+    "handle": "anti-aging-intense-day-creme-50ml",
+    "name": "Anti-Aging Intense Day Creme 50ml",
+    "description": "Halt the hands of time with this intense anti-aging formula powered by natural peptides that visibly restructures skin by increasing dermal density, smoothing fine lines and wrinkles and promoting skin cell renewal. Hyaluronic acid…",
+    "collectionHandles": [
+      "pure-fiji-moisturiser",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/anti-aging-intense-day-creme-50ml"
+  },
+  {
+    "handle": "anti-aging-booster-dilo-oil-18ml",
+    "name": "Anti-Aging Booster Dilo Oil 18ml",
+    "description": "Celebrate smooth, younger-looking skin with this fast-absorbing, cold-pressed, organic and anti-aging oil. Dilo oil is an amazing multitasking oil with a multitude of anti-aging and skin healing benefits. Rich in essential fatty…",
+    "collectionHandles": [
+      "pure-fiji-face-oils",
+      "pure-fiji-skincare"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/anti-aging-booster-dilo-oil-18ml"
+  },
+  {
+    "handle": "age-management-kit",
+    "name": "Age Management Kit",
+    "description": "",
+    "collectionHandles": [
+      "aspect-kits",
+      "aspect-skincare-nz"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/age-management-kit"
+  },
+  {
+    "handle": "coconut-crush-scrub-guava-6oz",
+    "name": "Coconut Crush Scrub Guava 6oz/117ml",
+    "description": "A decadent coconut cr?me scrub infused with crushed coconut shells from the South Pacific for a smoother exfoliation. Designed to gently buff away dry skin cells and unclog pores to rejuvenate your skin while vitamin-rich coconut…",
+    "collectionHandles": [
+      "pure-fiji-products",
+      "scrub"
+    ],
+    "image": true,
+    "url": "https://store.kireinaspa.co.nz/products/coconut-crush-scrub-guava-6oz"
   }
 ]

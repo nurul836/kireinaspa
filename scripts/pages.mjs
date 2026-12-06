@@ -1,7 +1,10 @@
-import { readFile, writeFile } from 'node:fs/promises'
+import { readFile, writeFile, mkdir } from 'node:fs/promises'
 
 const read = path => readFile(path, 'utf8')
-const [, description] = JSON.parse(await read('src/pages.json'))['']
+const pages = JSON.parse(await read('src/pages.json'))
+const legacy = JSON.parse(await read('scripts/legacy-routes.json'))
+const hostinger = process.env.VITE_HOSTINGER === 'true'
+const indexable = hostinger && process.env.KIREINA_INDEXABLE === 'true'
 const deployment = JSON.parse(await read('deployment.json'))
 const canonical = new URL(process.env.SITE_URL || deployment.url)
 canonical.pathname = canonical.pathname.replace(/\/$/, '') + '/'
@@ -14,20 +17,59 @@ const hours = [
   {dayOfWeek:['Friday'],opens:'09:00',closes:'20:00'},
 ].map(hours => ({'@type':'OpeningHoursSpecification',...hours}))
 const jsonld = {'@context':'https://schema.org','@type':'BeautySalon',name:'Kireina Beauty & Spa',url:canonical.href,telephone:'+64 4 210 0667',email:'info@kireinaspa.co.nz',address:{'@type':'PostalAddress',streetAddress:'37A Victoria Street',addressLocality:'Petone, Lower Hutt',postalCode:'5012',addressCountry:'NZ'},openingHoursSpecification:hours}
-const metadata = [
-  '<link rel="canonical" href="' + escape(canonical.href) + '">',
-  '<meta name="description" content="' + escape(description) + '">',
-  '<meta property="og:title" content="Kireina Beauty &amp; Spa | Petone">',
-  '<meta property="og:description" content="' + escape(description) + '">',
-  '<meta property="og:url" content="' + escape(canonical.href) + '">',
-  '<meta property="og:type" content="website">',
-  '<meta property="og:locale" content="en_NZ">',
-  '<meta property="og:image" content="' + escape(new URL('images/hero.webp',canonical).href) + '">',
-  '<script type="application/ld+json">' + JSON.stringify(jsonld).replace(/</g,'\\u003c') + '</script>',
-].join('\n')
 const html = await read('dist/index.html')
-await writeFile('dist/index.html', html.replace('</head>', () => metadata + '\n</head>'))
-const fallback = base + '#/404'
-await writeFile('dist/404.html', '<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><title>Page not found | Kireina Beauty &amp; Spa</title><script>location.replace(' + JSON.stringify(fallback) + ')</script></head><body><a href="' + escape(fallback) + '">Return to Kireina Beauty &amp; Spa</a></body></html>')
-await writeFile('dist/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>' + escape(canonical.href) + '</loc></url></urlset>')
-await writeFile('dist/robots.txt', 'User-agent: *\nAllow: /\nSitemap: ' + new URL('sitemap.xml',canonical).href + '\n')
+const brand = 'Kireina Beauty & Spa | Petone'
+const canonicalPath = (path) => new URL(path ? path + '/' : '', canonical).href
+function render(path, name, description, image = 'hero') {
+  const url = canonicalPath(path)
+  const title = path ? name + ' | ' + brand : brand
+  const metadata = [
+    '<link rel="canonical" href="' + escape(url) + '">',
+    '<meta name="description" content="' + escape(description) + '">',
+    '<meta property="og:title" content="' + escape(title) + '">',
+    '<meta property="og:description" content="' + escape(description) + '">',
+    '<meta property="og:url" content="' + escape(url) + '">',
+    '<meta property="og:type" content="website">',
+    '<meta property="og:locale" content="en_NZ">',
+    '<meta property="og:image" content="' + escape(new URL('images/' + image + '.webp', canonical).href) + '">',
+    !path ? '<script type="application/ld+json">' + JSON.stringify(jsonld).replace(/</g,'\\u003c') + '</script>' : '',
+  ].join('\n')
+  const page = html.replace(/<title>[^<]*<\/title>/, () => '<title>' + escape(title) + '</title>')
+    .replace('</head>', () => metadata + '\n</head>')
+  return indexable && path !== '404' ? page.replace('noindex, follow','index, follow') : page
+}
+
+const urls = []
+const categories = JSON.parse(await read('src/categories.json'))
+await writeFile('dist/index.html',render('',...pages[''],'hero-wellness'))
+urls.push(canonicalPath(''))
+if (hostinger) {
+  const routes = new Map(Object.entries(pages).filter(([path]) => path))
+  for (const [path,title,image,description] of categories) routes.set(path,[title,description,image])
+  let category
+  const slug = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')
+  for (const line of (await read('src/menu.txt')).trim().split(/\r?\n/)) {
+    if (line.startsWith('[')) {
+      category = categories.find(([id]) => id === line.slice(1,-1))
+      continue
+    }
+    const [name, , , description] = line.split('|')
+    routes.set('treatment/' + category[0] + '-' + slug(name), [name,description || category[3],category[2]])
+  }
+  for (const [path, [name,description,image]] of routes) {
+    if (path === '404') continue
+    await mkdir('dist/' + path,{recursive:true})
+    await writeFile('dist/' + path + '/index.html',render(path,name,description,image))
+    urls.push(canonicalPath(path))
+  }
+  await writeFile('dist/404.html',render('404',...pages['404']))
+  const redirects = Object.entries(legacy).map(([from,to]) => 'RewriteRule ^' + from + '/?$ /' + to + '/ [R=301,L]')
+  await writeFile('dist/.htaccess',['DirectoryIndex index.html','ErrorDocument 404 /404.html','RewriteEngine On',...redirects,''].join('\n'))
+} else {
+  const fallback = base + '#/404'
+  const oldPaths = JSON.stringify(legacy)
+  const script = 'const root=' + JSON.stringify(base) + ';const old=' + oldPaths + ';const path=location.pathname.slice(root.length).replace(/^\\/+|\\/+$/g,"");location.replace(root+"#/"+(Object.hasOwn(old,path)?old[path]:"404"));'
+  await writeFile('dist/404.html','<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><title>Page not found | Kireina Beauty &amp; Spa</title><script>' + script + '</script></head><body><a href="' + escape(fallback) + '">Return to Kireina Beauty &amp; Spa</a></body></html>')
+}
+await writeFile('dist/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + urls.map(url=>'<url><loc>'+escape(url)+'</loc></url>').join('') + '</urlset>')
+await writeFile('dist/robots.txt','User-agent: *\nAllow: /\nSitemap: ' + new URL('sitemap.xml',canonical).href + '\n')

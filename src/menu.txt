@@ -1,7 +1,7 @@
 [facials]
 Refresher Facial|70|30|Pure Fiji plant-based hydration in an express facial.|listed|70|30
 Vitamin C Glow On The Go Facial|80|30|An express vitamin C peel focused on tone and texture, without a mask or massage.|listed|80|30
-Resurfacing Facial (Express)|90|30|A glycolic and mandelic acid facial for the appearance of uneven texture.
+Resurfacing Facial (Express)|90|30|A glycolic and mandelic acid facial for the appearance of uneven texture.|listed|80|30
 Dilo Coconut Hydration Facial|120|60|A Pure Fiji facial with botanical extracts and peptides to replenish dry-feeling skin.|listed|120|60
 Purifying Papaya Enzyme Facial|130|60|Papaya enzymes gently resurface dull-looking skin.
 Vitamin C Brightening Facial|140|60|A longer Pure Fiji facial focused on hydration and uneven-looking tone.|listed|140|60
@@ -11,12 +11,12 @@ Probiotic Facial|80|30|An Aspect facial designed to soothe reactive-feeling skin
 Refine Facial|90|30|An Aspect deep cleansing facial for congested skin.|listed|80|30
 Luxe Facial|130|60|A layered mask ritual for skin that feels dry or depleted.|listed|130|60
 [advanced-skin]
-Lactobotanical Peel|100|30|A lactic-acid-based professional exfoliation option.
-Problem Skin Peel|120|30|A targeted peel for congestion and breakout-prone skin.
-Pigment Peel|120|30|A resurfacing peel for the appearance of uneven pigmentation.
+Lactobotanical Peel|100|30|A lactic-acid-based professional exfoliation option.|listed|95|30
+Problem Skin Peel|120|30|A targeted peel for congestion and breakout-prone skin.|listed|115|30
+Pigment Peel|120|30|A resurfacing peel for the appearance of uneven pigmentation.|listed|115|30
 Triple Action Peel|130|30|An exfoliating peel focused on tone, texture and hydration.|listed|120|30
 Power Peel|140|30|A three-step professional peel with a take-home treatment.|listed|140|30
-Dermaplaning Infusion|150|60|Dermaplaning with a double cleanse, vitamin infusion, customised mask and LED.
+Dermaplaning Infusion|150|60|Dermaplaning with a double cleanse, vitamin infusion, customised mask and LED.|listed|150|60
 Hydrodermabrasion|150|60|Liquid exfoliation and suction followed by a soothing mask and LED.|listed|150|50
 [dermapen]
 Dermapen|295|45|Professional microneedling for concerns such as uneven texture and visible scarring.|listed|295|45
@@ -27,10 +27,10 @@ Swedish Massage (Express)|70|30|A shorter massage using flowing strokes.|listed|
 Deep Tissue Massage (Express)|80|30|Focused pressure for a specific area of tension.|listed|80|30
 Hot Stone Massage (Express)|85|30|A short massage incorporating warmed stones.|listed|85|30
 Pregnancy Massage (Express)|80|30|A shorter massage adapted to pregnancy.|listed|80|30
-Swedish Massage|105|60|A relaxing full-body Swedish massage.|listed
-Deep Tissue Massage|110|60|A full-length massage with focused pressure.|listed|115
+Swedish Massage|105|60|A relaxing full-body Swedish massage.|listed|105|60
+Deep Tissue Massage|110|60|A full-length massage with focused pressure.|listed|115|60
 Hot Stone Massage|120|60|Warm stones complement a relaxing full-length massage.|listed|120|60
-Couples Massage|190|60|A shared massage experience for two.|listed|190|60
+Couples Massage|190|60|A shared massage experience for two. Fresha asks guests to use a group booking and include both people.|listed|190|60
 Pregnancy Massage|115|60|A full-length massage adapted to pregnancy.|listed|115|60
 Swedish Massage (Ultimate)|160|90|An extended Swedish massage.|listed|160|90
 Hot Stone Massage (Ultimate)|175|90|An extended massage incorporating warmed stones.|listed|175|90
@@ -47,10 +47,10 @@ Ultimate Skin Boost|419||Four advanced AHA or BHA peels, each with an Esthemax J
 BioRePeel Package|799||Four peel sessions with a Hydrojelly mask and post-treatment scalp massage.
 Hydro-Boost|699||Six 45-minute hydrodermabrasion sessions with a soothing mask and LED.
 [eyes]
-Brow Tint|25
-Brow Shape|20|15|Shape and tidy your brows. Fresha lists NZ$25 for the temporary location.|listed|25
-Brow Tint & Shape|40
-Brow Lamination|70
+Brow Tint|25|||listed|25|15
+Brow Shape|20|15|Shape and tidy your brows. Fresha lists NZ$25 for the temporary location.|listed|25|15
+Brow Tint & Shape|40|||listed|40|30
+Brow Lamination|70|||listed|70|45
 Eye Trio (Lash, Brow Tint & Shape)|60|||listed|60|45
 Henna Eye Trio|85
 Lash Lift|80|||listed|80|50
@@ -60,14 +60,14 @@ Lash Lift & Tint|100|||listed|100|70
 Brow Shape|25|||listed|25|15
 Chin or Lip|25|||listed|25|15
 Chin & Lip|40|||listed|40|20
-Underarm|30
-Arm|60
-Half Leg|45
-Full Leg|70
-Full Leg & Bikini|85
-Bikini Tidy|25
-Extended Bikini|35
-Brazilian|75
+Underarm|30|||listed|30|20
+Arm|60|||listed|60|25
+Half Leg|45|||listed|45|30
+Full Leg|70|||listed|70|45
+Full Leg & Bikini|85|||listed|85|45
+Bikini Tidy|25|||listed|25|30
+Extended Bikini|35|||listed|35|30
+Brazilian|75|||listed|75|45
 Brazilian Repeat|55||Repeat Brazilian waxing. Fresha specifies a 4–5 week return interval.|listed|55|30
 Chest|50|||listed|50|30
 Back|45|||listed|45|30
@@ -82,19 +82,19 @@ Day Makeup|50
 Post-Treatment Makeup|25
 False Lashes|15
 [add-ons]
-Foot Soak|15
-Foot Soak & Scrub|25
+Foot Soak|15|||listed|20|10
+Foot Soak & Scrub|25|||listed|25|15
 Warm Foot or Hand Treatment|25
 Callus Peel|30
-Back Scrub|25
-Scalp, Hand or Foot Massage|25|15
-Facial Massage with Gua Sha|30
+Back Scrub|25|||listed|20|20
+Scalp, Hand or Foot Massage|25|15||listed|25|15
+Facial Massage with Gua Sha|30|||listed|25|15
 Dermaplaning|30|||listed|25|20
 Esthemax Custom Jelly Mask|35|||listed|30|20
 Esthemax Custom Jelly Mask (Neck)|25|||listed|20|30
-Illuminating Hand Treatment|30
+Illuminating Hand Treatment|30|||listed|25|30
 Neck & Décolleté Glow Treatment|35
-De-Stress Eye & Scalp Treatment|40
+De-Stress Eye & Scalp Treatment|40|||listed|29|15
 Exfoliating Foot Treatment|35
 Dermapen Neck|45
 Dermapen Décolletage|45

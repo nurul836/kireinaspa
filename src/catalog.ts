@@ -19,7 +19,6 @@ export interface Treatment {
   preparation: string
   aftercare: string
   booking: string
-  source: string
 }
 const advanced = ['advanced-skin', 'biorepeel', 'dermapen', 'skin-packages']
 let category = ''
@@ -46,7 +45,6 @@ export const treatments = raw.trim().split(/\r?\n/).flatMap((line): Treatment[] 
     preparation: tanning ? 'Exfoliate the day before. Arrive with clean skin, free of makeup, deodorant and moisturiser.' : sauna ? 'Hydrate before your visit and bring lightweight clothing or swimwear if you prefer.' : intensive ? 'Discuss your current skincare, recent procedures and skin concerns with your therapist before treatment.' : 'Contact the spa before your visit if you need preparation guidance or have particular requirements.',
     aftercare: tanning ? 'Wear loose clothing and follow the rinse timing your therapist provides.' : sauna ? 'Allow time to cool down and drink water after your session.' : category === 'biorepeel' ? 'Ask your therapist about makeup and skincare timing. Some clients experience short-lived tightness, dryness or flaking.' : intensive ? 'Follow your therapist’s written aftercare and ask when to resume your usual skincare routine.' : 'Ask your therapist for any aftercare specific to your visit.',
     booking: site.booking,
-    source: site.canonical + (category === 'infrared-sauna' ? '/about-3-1' : category === 'biorepeel' ? '/about-3-2' : '/services'),
   }]
 })
 export const treatmentPath = (item: Treatment) => '/treatment/' + item.id

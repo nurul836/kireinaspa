@@ -1,12 +1,14 @@
-import { useState, type FormEvent } from 'react'
+import { lazy, Suspense, useState, type FormEvent } from 'react'
 import { Link } from 'react-router-dom'
 import { Star, MapPin, Sparkles, Leaf, ShieldCheck } from 'lucide-react'
 import { categories, treatments } from './catalog'
 import { directions, googleListing, photo, phoneLink, site } from './config'
-import { Shop } from './Shop'
 import { HomeHero } from './HomeHero'
 import { Button, Editorial, Section } from './ui'
 import { Catalogue, TreatmentGrid } from './TreatmentMenu'
+
+const Shop = lazy(() => import('./Shop'))
+const contactEnabled = import.meta.env.VITE_HOSTINGER === 'true'
 
 const founder = 'Taryn Melhuish holds a Diploma in Beauty Therapy and certifications in Makeup Artistry and Skincare. She began working in beauty in 2020. An early interest in makeup developed into a passion for skincare during training. After working at a Wellington day spa, she established Kireina to give clients a calm space for personalised care.'
 const intro = 'At Kireina, we believe that caring for yourself should be a meaningful experience. Our personalised treatments bring together professional skincare, restorative rituals and thoughtful attention to your individual needs.'
@@ -17,7 +19,7 @@ const brands = [
   ['DermapenWorld','Professional microneedling technology and companion skincare.'],
 ]
 const faqs = [
-  ['How do I book an appointment?', <>Choose a treatment, then <Link to="/book">continue to Fresha</Link> to select a time and complete your booking.</>],
+  ['How do I book an appointment?', <>Choose a treatment, then <a href={site.booking}>continue to Fresha</a> to select a time and complete your booking.</>],
   ['Where is the temporary spa located?', <>{site.venue}, {site.address}. <Link to="/contact">Plan your visit</Link>.</>],
   ['Which treatments are currently available?', <>A selected menu runs at Reform Fitness. Check <a href={site.booking}>Fresha</a> for the latest services and appointment times.</>],
   ['What is your cancellation policy?', <>Give at least 24 hours’ notice to cancel or reschedule. A late cancellation may incur a charge of up to 50%. <Link to="/cancellation-policy">Read the policy</Link>.</>],
@@ -44,11 +46,33 @@ export function Reviews() {
 }
 export function Contact() {
   const [draft, setDraft] = useState('')
+  const [feedback, setFeedback] = useState('')
+  const [sending, setSending] = useState(false)
   const [showMap, setShowMap] = useState(false)
-  function prepareEnquiry(event: FormEvent<HTMLFormElement>) {
+  async function prepareEnquiry(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    const fields = new FormData(event.currentTarget)
+    const form = event.currentTarget
+    const fields = new FormData(form)
     if (fields.get('website')) return
+    if (contactEnabled) {
+      setSending(true)
+      setFeedback('')
+      try {
+        const response = await fetch('/api/contact.php', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(Object.fromEntries(fields)),
+        })
+        if (!response.ok || !(await response.json()).ok) throw new Error('Enquiry submission failed')
+        form.reset()
+        setFeedback('Thanks. Your enquiry has been sent.')
+      } catch {
+        setFeedback('Your enquiry could not be sent. Please try again or email the spa directly.')
+      } finally {
+        setSending(false)
+      }
+      return
+    }
     const subject = String(fields.get('subject')).trim()
     const body = [String(fields.get('message')).trim(), '', 'Name: ' + fields.get('name'), 'Email: ' + fields.get('email'), 'Phone: ' + fields.get('phone')].join('\n')
     setDraft('mailto:' + site.email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body))
@@ -56,21 +80,21 @@ export function Contact() {
   return <Section><div className="contact-grid"><div><p className="eyebrow">By appointment in Petone</p><h2>Plan your visit</h2><address>{site.venue}<br/>{site.address}<br/><a href={phoneLink(site.phone)}>{site.phone}</a> · <a href={phoneLink(site.mobile)}>{site.mobile}</a><br/><a href={'mailto:' + site.email}>{site.email}</a></address>
   <dl className="hours">{site.hours.map(([day,time]) => <div key={day}><dt>{day}</dt><dd>{time}</dd></div>)}</dl>
   <p>Hours are listed on Fresha. Select your appointment there to see available times.</p>
-  <div className="actions"><Button to={directions}>Get Directions</Button><Button to="/book" secondary>Book Now</Button></div>
+  <div className="actions"><Button to={directions}>Get Directions</Button><Button to={site.booking} secondary>Book Now</Button></div>
   {showMap ? <iframe title="Google Maps showing the Petone appointment location" src={'https://maps.google.com/maps?q=' + encodeURIComponent(site.address) + '&output=embed'} loading="lazy" referrerPolicy="no-referrer"/> : <button className="button secondary map-toggle" onClick={() => setShowMap(true)}>Load Google Map</button>}
-  </div><form className="enquiry" onSubmit={prepareEnquiry} onChange={() => setDraft('')}><h2>Send an enquiry</h2><p>Prepare a draft, then send it from your email app.</p>
+  </div><form className="enquiry" onSubmit={prepareEnquiry} onChange={() => {setDraft('');setFeedback('')}}><h2>Send an enquiry</h2><p>{contactEnabled ? 'Send a general enquiry to the Kireina team.' : 'Prepare a draft, then send it from your email app.'}</p>
   <label>Name<input name="name" autoComplete="name" maxLength={100} required/></label>
   <label>Email<input name="email" type="email" autoComplete="email" maxLength={254} required/></label>
   <label>Phone <span>(optional)</span><input name="phone" type="tel" autoComplete="tel" maxLength={40}/></label>
   <label>Subject<input name="subject" maxLength={100} pattern=".*\S.*" required/></label>
   <label>Message<textarea name="message" minLength={5} maxLength={1500} rows={4} required/></label>
   <label className="trap" aria-hidden="true">Website<input name="website" tabIndex={-1} autoComplete="off"/></label>
-  <button className="button" type="submit">Prepare Email</button>
-  <div role="status">{draft && <a className="draft-link" href={draft}>Open draft in your email app</a>}</div>
+  <button className="button" type="submit" disabled={sending}>{contactEnabled ? (sending ? 'Sending…' : 'Send Enquiry') : 'Prepare Email'}</button>
+  <div role="status">{feedback}{draft && <a className="draft-link" href={draft}>Open draft in your email app</a>}</div>
   </form></div></Section>
 }
 export function Closing() {
-  return <Section className="closing"><div className="centred"><h2>Your Moment of Calm Awaits.</h2><p>Make time for yourself and discover a beauty and wellness experience tailored to you.</p><Button to="/book">Book Now</Button></div></Section>
+  return <Section className="closing"><div className="centred"><h2>Your Moment of Calm Awaits.</h2><p>Make time for yourself and discover a beauty and wellness experience tailored to you.</p><Button to={site.booking}>Book Now</Button></div></Section>
 }
 export function Home() {
   const homeGroups = [
@@ -80,12 +104,12 @@ export function Home() {
   return <>
     <HomeHero/>
     <div className="trust"><div className="wrap"><Link className="trust-rating" to="/reviews"><Star size={17} fill="currentColor"/> <strong>{site.googleRating}/5</strong> on Google <span>· {site.googleReviewCount} reviews</span></Link><span><ShieldCheck size={18}/> Qualified beauty therapist</span><span><Sparkles size={18}/> Personalised treatments</span><span><Leaf size={18}/> Premium skincare brands</span></div></div>
-    {site.temporary && <section className="relocation"><div className="wrap"><div><p className="eyebrow"><MapPin size={15}/> Temporary Petone location</p><h2>A New Chapter for Kireina</h2><p>While our spa is being restored, we continue to welcome you at our temporary Petone location for selected beauty and wellness treatments.</p></div><div className="actions"><Button to="/contact" secondary>View Our Temporary Location</Button><Button to="/book">Book Now</Button></div></div></section>}
+    {site.temporary && <section className="relocation"><div className="wrap"><div><p className="eyebrow"><MapPin size={15}/> Temporary Petone location</p><h2>A New Chapter for Kireina</h2><p>While our spa is being restored, we continue to welcome you at our temporary Petone location for selected beauty and wellness treatments.</p></div><div className="actions"><Button to="/contact" secondary>View Our Temporary Location</Button><Button to={site.booking}>Book Now</Button></div></div></section>}
     <Editorial label="Our philosophy" title="Beauty, Balance & a Little Time for You." image="facial-care"><p>{intro}</p><Button to="/about" secondary>Discover Our Story</Button></Editorial>
     <Section className="collection"><div className="section-heading"><div><p className="eyebrow">The treatment menu</p><h2>Find your ritual.</h2></div><Button to="/treatments" secondary>View All Treatments</Button></div>
     <div className="service-categories">{homeGroups.map(([id,title]) => <article key={id}><Link to={'/' + id}><img loading="lazy" decoding="async" src={photo(categories.find(group => group.id === id)!.image)} alt=""/><h3>{title}</h3></Link>{id === 'makeup' && <Link className="sub-link" to="/spray-tanning">Explore spray tanning</Link>}</article>)}</div><p className="photo-note">Concept photography</p></Section>
     <Section className="featured-treatments"><p className="eyebrow">Treatment prices</p><h2>Featured Treatments</h2><p>Explore the original spa menu and check Fresha for what’s available at our temporary location.</p><TreatmentGrid items={featured.flatMap(name => treatments.filter(item => item.name === name))}/></Section>
-    <Editorial label="The Kireina experience" title="More Than a Treatment. A Moment of Renewal." image="spa-ritual" reverse><p>Your visit begins with a conversation about what you need. Our therapists bring professional skincare, thoughtful touch and a Japanese-inspired sense of calm to each appointment.</p><Button to="/book" secondary>Book Now</Button></Editorial>
+    <Editorial label="The Kireina experience" title="More Than a Treatment. A Moment of Renewal." image="spa-ritual" reverse><p>Your visit begins with a conversation about what you need. Our therapists bring professional skincare, thoughtful touch and a Japanese-inspired sense of calm to each appointment.</p><Button to={site.booking} secondary>Book Now</Button></Editorial>
     <Founder/>
     <Section className="soft"><h2>Spa Packages</h2><p>Set aside time for a sequence of treatments from the original spa menu.</p><TreatmentGrid items={treatments.filter(item => item.category === 'spa-packages')}/><Button to="/spa-packages" secondary>Explore Spa Packages</Button></Section>
     <Editorial label="Skin, considered" title="Advanced Skin Treatments" image="skincare"><p>Explore Dermapen microneedling, BioRePeel, hydrodermabrasion, dermaplaning and professional facial peels. Your therapist can explain which treatments suit your goals, what recovery may involve and how to care for your skin afterwards.</p><Button to="/advanced-skin" secondary>Explore Advanced Skincare</Button></Editorial>
@@ -102,14 +126,14 @@ export function Information({page}: {page: string}) {
     case 'about': return <><Editorial title="Beauty, Balance & a Little Time for You." image="facial-care"><p>{intro}</p><p>Kireina takes its name from the Japanese expression for beauty and cleanliness. That sense of care shapes how we prepare each visit.</p><Button to="/contact" secondary>Visit Our Temporary Location</Button></Editorial><Founder/><Closing/></>
     case 'team': return <><Founder/><Section><div className="profiles"><article><h2>Chloe Mather</h2><p className="eyebrow">Beauty therapist</p><p>Chloe is a qualified beauty therapist with an interest in brows, lashes and nails. The original team profile notes her diploma studies at Elite School of Beauty and Spa.</p></article><article><h2>Kyra Kaumoana</h2><p className="eyebrow">Massage & beauty therapist</p><p>Kyra holds a Diploma in Beauty Therapy and certifications in Makeup Artistry and Skincare. She particularly enjoys facials and massage.</p></article><article><h2>Sophie Sutherland</h2><p className="eyebrow">Beauty therapist</p><p>The original team page lists Sophie as a qualified beauty therapist specialising in lash lifts, brow services and waxing. Check Fresha for the current appointment roster.</p></article></div></Section><Closing/></>
     case 'gift-vouchers': return <Editorial title="Give the Gift of Time." image="gift-ritual"><p>Give someone an experience they can look forward to. Fresha handles voucher choices, checkout and delivery. Review the voucher conditions at purchase and contact Kireina if you need help with redemption.</p><Button to={site.vouchers}>Purchase a Gift Voucher</Button></Editorial>
-    case 'shop': return <Shop brands={brands}/>
+    case 'shop': return <Suspense fallback={<Section><p role="status">Loading the skincare catalogue…</p></Section>}><Shop brands={brands}/></Suspense>
     case 'reviews': return <Reviews/>
     case 'offers': return <Section><h2>Seasonal offers</h2><p>Check Fresha for currently advertised packages, prices and redemption conditions. Fresha lists Autumn Restore as voucher redemption only. Contact the spa if you need help redeeming an earlier offer.</p><div className="actions"><Button to={site.booking}>Book Now</Button><Button to="/spa-packages" secondary>Explore Spa Packages</Button></div></Section>
-    case 'book': return <><Section><h2>Reserve your appointment</h2><ol className="booking-steps"><li>Browse treatments and select a category.</li><li>Review the original menu price, duration and details.</li><li>Continue to Fresha for current booking options.</li><li>Choose a date, time and therapist in Fresha.</li><li>Enter your details and complete any payment requirements in Fresha.</li><li>Check your Fresha booking confirmation for your appointment details.</li></ol><div className="actions"><Button to={site.booking}>Book Now</Button><Button to="/gift-vouchers" secondary>Gift Vouchers</Button></div><p>Fresha also offers booking options for groups and packages. For group size or venue access questions, <Link to="/contact">contact the team</Link>.</p></Section><Catalogue/></>
+    case 'book': return <><Section><h2>Reserve your appointment</h2><ol className="booking-steps"><li>Browse treatments and select a category.</li><li>Review the original menu price, duration and details.</li><li>Continue to Fresha for current booking options.</li><li>Choose a date, time and therapist in Fresha.</li><li>Enter your details and complete any payment requirements in Fresha.</li><li>Check your Fresha booking confirmation for your appointment details.</li></ol><div className="actions"><Button to={site.booking}>Book Now</Button><Button to={site.vouchers} secondary>Gift Vouchers</Button></div><p>Fresha also offers booking options for groups and packages. For group size or venue access questions, <Link to="/contact">contact the team</Link>.</p></Section><Catalogue/></>
     case 'contact': return <Contact/>
     case 'faq': return <Section><Faq/></Section>
     case 'cancellation-policy': return <Section><div className="prose"><h2>Before you arrive</h2><p>The original policy asks guests to arrive 10–15 minutes early for consultation. Contact us if you’re delayed. Arrivals more than 15 minutes late may need to be rescheduled. Check your Fresha confirmation for temporary venue instructions.</p><h2>Changes and cancellations</h2><p>Please give at least 24 hours’ notice to cancel or reschedule. A late cancellation may incur a fee of up to 50% of the treatment price.</p><h2>Illness and conduct</h2><p>Contact the spa to reschedule if you have symptoms of a contagious illness. Tools and surfaces are sanitised and linens are changed between guests. Respect professional boundaries and draping during massage. Kireina may end or refuse service for inappropriate conduct.</p><Button to="/contact">Contact the Spa</Button></div></Section>
-    case 'privacy': return <Section><div className="prose"><p className="eyebrow">Draft for owner approval</p><h2>Enquiries and external services</h2><p>The enquiry form prepares a draft on your device. Any information you send through your email app is received by Kireina. Fresha handles appointment and voucher information, Shopify handles store purchases, and Google Maps loads when requested. Those services provide their own privacy information.</p><h2>Privacy questions</h2><p>Email <a href={'mailto:' + site.email}>{site.email}</a> to ask about personal information you have provided. Please avoid including sensitive treatment details in a general enquiry.</p></div></Section>
+    case 'privacy': return <Section><div className="prose"><p className="eyebrow">Draft for owner approval</p><h2>Enquiries and external services</h2><p>{contactEnabled ? 'The enquiry form sends your name, contact details and message to Kireina so the team can respond.' : 'The enquiry form prepares a draft on your device. Any information you send through your email app is received by Kireina.'} Fresha handles appointment and voucher information, Shopify handles store purchases, and Google Maps loads when requested. Those services provide their own privacy information.</p><h2>Privacy questions</h2><p>Email <a href={'mailto:' + site.email}>{site.email}</a> to ask about personal information you have provided. Please avoid including sensitive treatment details in a general enquiry.</p></div></Section>
     case 'terms': return <Section><div className="prose"><p className="eyebrow">Draft for owner approval</p><h2>Prices and appointments</h2><p>Displayed prices are in New Zealand dollars. The original catalogue may include services outside the current temporary menu. Confirm current prices and terms with Fresha or the spa.</p><h2>Purchases and changes</h2><p>Review the conditions shown at Fresha or Shopify checkout before placing an order. See the <Link to="/cancellation-policy">appointment policy</Link> for cancellation information and contact Kireina for help with an existing booking or purchase.</p></div></Section>
     default: return <Section><Button to="/">Return Home</Button> <Button to="/treatments" secondary>Explore Treatments</Button></Section>
   }

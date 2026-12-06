@@ -13,14 +13,14 @@ function TreatmentFacts({ item }: { item: Treatment }) {
 
   return <div className="service-facts">
     <dl className="service-metrics">
-      <div><dt>Price</dt><dd className="service-price">{priceLabel(item.price)}</dd></div>
+      <div><dt>{item.freshaPrice !== null && item.freshaPrice !== item.price ? 'Original menu price' : 'Price'}</dt><dd className="service-price">{priceLabel(item.price)}</dd></div>
       <div><dt>Duration</dt><dd><Clock3 size={16} aria-hidden="true"/>{timeLabel(duration)}</dd></div>
     </dl>
     <p className="service-availability">
       <CalendarDays size={16} aria-hidden="true"/>
       <span>{item.availability === 'listed'
         ? <>Listed on Fresha{freshaDetails.length > 0 && ' · ' + freshaDetails.join(' · ')}</>
-        : 'Check current availability on Fresha'}</span>
+        : 'Availability at Reform Fitness unconfirmed · check Fresha'}</span>
     </p>
   </div>
 }
@@ -47,7 +47,6 @@ export function TreatmentDetails({ item }: { item: Treatment }) {
         <h2>What to expect</h2><p>{item.benefits}</p>
         <h3>Preparation</h3><p>{item.preparation}</p>
         <h3>Aftercare</h3><p>{item.aftercare}</p>
-        <p><a href={item.source}>Original menu source</a></p>
       </div>
       <div className="service-card service-reservation">
         <h2>Treatment menu</h2>

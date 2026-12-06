@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { createRoot } from 'react-dom/client'
-import { HashRouter, Link, useLocation } from 'react-router-dom'
+import { BrowserRouter, HashRouter, Link, useLocation } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { Button, Layout, PageIntro, Section } from './ui'
 import { Catalogue, TreatmentDetails } from './TreatmentMenu'
@@ -41,4 +41,5 @@ function App() {
     {item ? <TreatmentDetails item={item}/> : category || page === 'treatments' ? <><Catalogue key={page} category={category?.id}/>{page === 'advanced-skin' && <Section><div className="actions"><Button to="/dermapen">Dermapen</Button><Button to="/biorepeel" secondary>BioRePeel</Button></div></Section>}{page === 'spa-packages' && <Section><Link to="/skin-packages">Explore skin packages</Link></Section>}</> : <Information page={page}/>}</>}
   </motion.div></Layout>
 }
-createRoot(document.getElementById('root')!).render(<HashRouter><App/></HashRouter>)
+const Router = import.meta.env.VITE_HOSTINGER === 'true' ? BrowserRouter : HashRouter
+createRoot(document.getElementById('root')!).render(<Router><App/></Router>)

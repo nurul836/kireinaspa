@@ -53,7 +53,7 @@ export function Header() {
       </nav>
       <div className="header-actions">
         <Link to="/shop" aria-label="Shop"><ShoppingBag size={21}/></Link>
-        {home ? <a href={site.booking} aria-label="Book Now on Fresha"><CalendarDays size={21}/></a> : <Link to="/book" aria-label="Book Now"><CalendarDays size={21}/></Link>}
+        {home ? <a href={site.booking} aria-label="Book Now on Fresha"><CalendarDays size={21}/></a> : <a href={site.booking} aria-label="Book Now"><CalendarDays size={21}/></a>}
       </div>
     </div>
   </header>
@@ -63,9 +63,9 @@ export function Footer() {
     <div><Brand/><p>Japanese-inspired beauty and wellness in Petone, Lower Hutt.</p><a href={site.instagram} aria-label="Kireina on Instagram"><Instagram size={20}/></a></div>
     <div><h2>Explore</h2><Link to="/about">Our story</Link><Link to="/team">Our team</Link><Link to="/reviews">Reviews</Link><Link to="/offers">Offers</Link><Link to="/faq">FAQs</Link></div>
     <div><h2>Treatments</h2><Link to="/treatments">All treatments</Link><Link to="/facials">Facials</Link><Link to="/massage">Massage</Link><Link to="/advanced-skin">Advanced skin</Link><Link to="/gift-vouchers">Gift vouchers</Link></div>
-    <div><h2>Visit us</h2><Link to="/contact">{site.venue}<br/>{site.address}</Link><a href={phoneLink(site.phone)}>{site.phone}</a><a href={'mailto:' + site.email}>{site.email}</a><Button to="/book">Book Now</Button></div>
+    <div><h2>Visit us</h2><Link to="/contact">{site.venue}<br/>{site.address}</Link><a href={phoneLink(site.phone)}>{site.phone}</a><a href={'mailto:' + site.email}>{site.email}</a><Button to={site.booking}>Book Now</Button></div>
     <div className="footline"><span>© Kireina Beauty & Spa</span><Link to="/cancellation-policy">Appointment policy</Link><Link to="/privacy">Privacy</Link><Link to="/terms">Terms</Link></div>
-  </div></footer><Link to="/book" className="mobile-book"><CalendarDays size={18}/> Book Now</Link></>
+  </div></footer><a href={site.booking} className="mobile-book"><CalendarDays size={18}/> Book Now</a></>
 }
 export function Section({children, className = ''}: {children: ReactNode; className?: string}) {
   return <section className={'section ' + className}><motion.div className="wrap" initial={{opacity:.85,y:8}} whileInView={{opacity:1,y:0}} viewport={{once:true,amount:.12}} transition={{duration:.55}}>{children}</motion.div></section>
