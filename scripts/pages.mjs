@@ -35,12 +35,13 @@ function render(path, name, description, image = 'hero') {
   ].join('\n')
   const page = html.replace(/<title>[^<]*<\/title>/, () => '<title>' + escape(title) + '</title>')
     .replace('</head>', () => metadata + '\n</head>')
-  return indexable && path !== '404' ? page.replace('noindex, follow','index, follow') : page
+  const output = path ? page.replace(/<link rel="preload" as="image"[^>]+>\s*/, '') : page
+  return indexable && path !== '404' ? output.replace('noindex, follow','index, follow') : output
 }
 
 const urls = []
 const categories = JSON.parse(await read('src/categories.json'))
-await writeFile('dist/index.html',render('',...pages[''],'hero-wellness'))
+await writeFile('dist/index.html',render('',...pages[''],'authentic/kireina-relaxation-lounge-1920'))
 urls.push(canonicalPath(''))
 if (deployment.router === 'browser') {
   const routes = new Map(Object.entries(pages).filter(([path]) => path))

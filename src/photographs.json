@@ -1,0 +1,71 @@
+{
+  "kireina-treatment-room": {
+    "alt": "Kireina treatment room with Japanese screens and a softly lit treatment bed",
+    "type": "interior",
+    "width": 1920,
+    "height": 1440,
+    "widths": [
+      480,
+      800,
+      1280,
+      1920
+    ]
+  },
+  "kireina-relaxation-lounge": {
+    "alt": "Kireina relaxation seating beside the fireplace and Japanese screens",
+    "type": "interior",
+    "width": 1920,
+    "height": 1440,
+    "widths": [
+      480,
+      800,
+      1280,
+      1920
+    ]
+  },
+  "kireina-matcha-ritual": {
+    "alt": "Two iced matcha drinks beside the Kireina fireplace",
+    "type": "interior",
+    "width": 960,
+    "height": 1280,
+    "widths": [
+      480,
+      800,
+      960
+    ]
+  },
+  "kireina-infrared-sauna": {
+    "alt": "Illuminated Sunlighten infrared sauna at Kireina",
+    "type": "interior",
+    "width": 1920,
+    "height": 2560,
+    "widths": [
+      480,
+      800,
+      1280,
+      1920
+    ]
+  },
+  "kireina-hydrojelly-facial": {
+    "alt": "Client resting with a botanical facial mask at Kireina",
+    "type": "client",
+    "width": 960,
+    "height": 1280,
+    "widths": [
+      480,
+      800,
+      960
+    ]
+  },
+  "kireina-lash-brow-detail": {
+    "alt": "Close-up of a client’s lashes and shaped brows at Kireina",
+    "type": "client",
+    "width": 960,
+    "height": 1280,
+    "widths": [
+      480,
+      800,
+      960
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "hero": {
+    "width": 1800,
+    "height": 1201,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "facial": {
+    "width": 1000,
+    "height": 667,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "massage": {
+    "width": 1300,
+    "height": 867,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "skincare": {
+    "width": 1000,
+    "height": 770,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "makeup": {
+    "width": 1200,
+    "height": 901,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "skin-therapy": {
+    "width": 1150,
+    "height": 767,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "gift-ritual": {
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "facial-care": {
+    "width": 1200,
+    "height": 1797,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "brow-care": {
+    "width": 1100,
+    "height": 1650,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "spa-ritual": {
+    "width": 1200,
+    "height": 1800,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "sauna": {
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      400,
+      800
+    ]
+  }
+}

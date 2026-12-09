@@ -65,6 +65,8 @@ The original logo is the client-supplied AVIF. The professional treatment photog
 
 The homepage carousel also uses licensed Pexels photos for [wellness](https://www.pexels.com/photo/selective-focus-photo-of-smiling-woman-in-white-towel-lying-on-massage-bed-3757949/), [skincare](https://www.pexels.com/photo/close-up-of-brown-beauty-product-bottles-8709603/) and [gift wrapping](https://www.pexels.com/photo/presents-on-a-beige-background-5485173/).
 
+The updated carousel uses the client-provided lounge and treatment-room photographs, the wellness photograph above, and [spa skincare by Alesia Kozik](https://www.pexels.com/photo/pump-bottle-beside-towels-7796980/). The new skincare and treatment-room hero assets are optimized WebP exports at 800px and 1920px; original source dimensions are 4500×3000 and 3494×2620 respectively. Existing gift imagery remains in the gift voucher section.
+
 The shop shows a curated, locally stored product snapshot from the [official Kireina Shopify catalogue](https://store.kireinaspa.co.nz/products.json?limit=250), checked on 3 December 2026. Each card links to its original product page for the latest price, availability and checkout.
 
 ## Owner approval before launch

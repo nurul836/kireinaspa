@@ -6,10 +6,20 @@ const read = path => readFile(path, 'utf8')
 const html = await read('dist/index.html')
 const deployment = deploymentForMode()
 const base = deployment.base
+for (const [name, image] of Object.entries(JSON.parse(await read('src/photographs.json')))) {
+  assert.ok(image.alt && image.widths.every(width => width <= image.width))
+  for (const width of image.widths) {
+    const bytes = await readFile(`dist/images/authentic/${name}-${width}.webp`)
+    assert.equal(bytes.toString('ascii', 8, 12), 'WEBP')
+  }
+}
+for (const [name, image] of Object.entries(JSON.parse(await read('src/concept-photographs.json')))) {
+  for (const width of image.widths) assert.ok((await stat(`dist/images/responsive/${name}-${width}.webp`)).size > 0)
+}
 assert.match(html, /name="robots" content="(?:noindex|index), follow"/)
 assert.match(html, /rel="canonical" href="https?:\/\/[^"#]+"/)
 assert.ok(html.includes('href="' + deployment.canonical + '"'), 'Canonical URL does not match the deployment')
-assert.ok(html.includes('href="' + base + 'images/hero-wellness.webp"'), 'Hero preload has the wrong base')
+assert.ok(html.includes('href="' + base + 'images/authentic/kireina-relaxation-lounge-1920.webp"'), 'Hero preload has the wrong base')
 const assets = [...html.matchAll(/(?:src|href)="([^"]+\.(?:js|css))"/g)].map(match => match[1])
 assert.ok(assets.length >= 2)
 for (const url of assets) {

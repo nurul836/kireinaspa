@@ -10,7 +10,7 @@ import { site } from './config'
 import pages from './pages.json'
 import './style.css'
 
-const overviewImages: Record<string, string> = {about:'hero',team:'hero',book:'massage',contact:'spa-ritual',shop:'skincare',reviews:'facial','gift-vouchers':'gift-ritual',offers:'massage',treatments:'facial'}
+const overviewImages: Record<string, string> = {about:'kireina-treatment-room',team:'kireina-relaxation-lounge',book:'massage',contact:'spa-ritual',shop:'skincare',reviews:'facial','gift-vouchers':'gift-ritual',offers:'massage',treatments:'facial'}
 
 function App() {
   const location = useLocation()

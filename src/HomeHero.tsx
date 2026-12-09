@@ -2,17 +2,20 @@ import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { Pause, Play } from 'lucide-react'
 import { useReducedMotion } from 'framer-motion'
 import { photo, site } from './config'
+import { SpaPhoto } from './Photography'
 import { Button } from './ui'
 
 const slides = [
-  { title: 'BEAUTY & WELLNESS', image: 'hero-wellness', mobileImage: 'hero-wellness-mobile', width: 1920, position: '57% 43%', mobilePosition: '58% 47%', copy: 'Your moment of relaxation and rejuvenation.', links: [{ label: 'BOOK NOW', to: site.booking }] },
-  { title: 'ADVANCED SKINCARE', image: 'hero', mobileImage: 'hero-mobile', width: 1800, position: '58% 39%', mobilePosition: '49% 42%', copy: 'Personalised treatments for beautiful, healthy-looking skin.', links: [{ label: 'EXPLORE TREATMENTS', to: '/advanced-skin' }, { label: 'BOOK NOW', to: site.booking }] },
-  { title: 'PROFESSIONAL SKINCARE', image: 'hero-skincare', mobileImage: 'hero-skincare-mobile', width: 1600, position: '56% 51%', mobilePosition: '63% 49%', copy: 'Discover our carefully selected skincare collection.', links: [{ label: 'SHOP NOW', to: site.shop }] },
-  { title: 'GIFT VOUCHERS', image: 'hero-editorial-gift', mobileImage: 'hero-editorial-gift-mobile', width: 1920, position: '65% 50%', mobilePosition: '78% 44%', copy: 'Give the gift of beauty and relaxation.', links: [{ label: 'PURCHASE VOUCHER', to: site.vouchers }] },
+  { title: 'A little time, just for you.', image: 'hero-wellness', mobileImage: 'hero-wellness-mobile', width: 1920, position: '57% 43%', mobilePosition: '58% 47%', copy: 'Personalised beauty. Thoughtful care. A Japanese-inspired sense of calm.', links: [{ label: 'BOOK NOW', to: site.booking }] },
+  { title: 'ADVANCED SKINCARE', image: 'hero-wellness', mobileImage: 'hero-wellness-mobile', width: 1920, position: '57% 43%', mobilePosition: '58% 47%', copy: 'Personalised treatments for beautiful, healthy-looking skin.', links: [{ label: 'EXPLORE TREATMENTS', to: '/advanced-skin' }, { label: 'BOOK NOW', to: site.booking }] },
+  { title: 'PROFESSIONAL SKINCARE', image: 'hero-spa-skincare', mobileImage: 'hero-spa-skincare-mobile', width: 1920, position: '50% 50%', mobilePosition: '40% 50%', copy: 'Discover our carefully selected skincare collection.', links: [{ label: 'SHOP NOW', to: site.shop }] },
+  { title: 'GIFT VOUCHERS', image: 'hero-spa-room', mobileImage: 'hero-spa-room-mobile', width: 1920, position: '50% 55%', mobilePosition: '57% 50%', copy: 'Give the gift of beauty and relaxation.', links: [{ label: 'PURCHASE VOUCHER', to: site.vouchers }] },
 ]
 
 export function HomeHero() {
   const [index, setIndex] = useState(0)
+  const [seen, setSeen] = useState(() => new Set([0]))
+  useEffect(() => { setSeen(previous => new Set([...previous, index])) }, [index])
   const [paused, setPaused] = useState(false)
   const [hovered, setHovered] = useState(false)
   const [focused, setFocused] = useState(false)
@@ -60,7 +63,7 @@ export function HomeHero() {
     }}
     onTouchCancel={() => { touchStart.current = null; setTouching(false) }}>
     <div className="slider-media" aria-hidden="true">
-      {slides.map((slide, slideIndex) => <img key={slide.title}
+      {slides.map((slide, slideIndex) => !seen.has(slideIndex) && slideIndex !== index ? null : slideIndex === 0 ? <div key={slide.title} className={index === 0 ? 'slider-image active authentic-hero' : 'slider-image authentic-hero'}><SpaPhoto name="kireina-relaxation-lounge" priority sizes="100vw"/></div> : <img key={slide.title}
         className={index === slideIndex ? 'slider-image active' : 'slider-image'}
         src={photo(slide.image)}
         srcSet={photo(slide.mobileImage) + ' 800w, ' + photo(slide.image) + ' ' + slide.width + 'w'}
@@ -68,7 +71,7 @@ export function HomeHero() {
         style={{ '--slide-position': slide.position, '--slide-mobile-position': slide.mobilePosition } as CSSProperties}
         alt="" fetchPriority={slideIndex === 0 ? 'high' : 'low'} decoding="async"/>)}
     </div>
-    <h1 className="sr-only">Kireina Beauty &amp; Spa</h1>
+    <h1 className="sr-only">Kireina Beauty &amp; Spa</h1><p className="hero-archive-note">From the Kireina photo archive · currently welcoming you at Reform Fitness</p>
     <div className="slider-stage">
       {slides.map((slide, slideIndex) => {
         const active = index === slideIndex

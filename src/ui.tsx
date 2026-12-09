@@ -2,8 +2,9 @@ import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { ChevronDown, ChevronRight, Menu, X, MapPin, Instagram, CalendarDays, Gift, ShoppingBag } from 'lucide-react'
 import { motion, MotionConfig } from 'framer-motion'
+import { SpaPhoto, PhotoCaption } from './Photography'
 import { categories } from './catalog'
-import { photo, site, phoneLink } from './config'
+import { site, phoneLink } from './config'
 
 export function Button({to, children, secondary = false, label}: {to: string; children: ReactNode; secondary?: boolean; label?: string}) {
   const className = 'button' + (secondary ? ' secondary' : '')
@@ -61,24 +62,25 @@ export function Header() {
 }
 export function Footer() {
   return <><footer><div className="wrap footer-grid">
-    <div><Brand/><p>Japanese-inspired beauty and wellness in Petone, Lower Hutt.</p><a href={site.instagram} aria-label="Kireina on Instagram"><Instagram size={20}/></a></div>
+    <div><Link to="/" className="brand" aria-label="Kireina Beauty and Spa home"><img src={import.meta.env.BASE_URL + 'images/kireina-footer-logo.svg'} alt="" width={685} height={371}/></Link><p>Japanese-inspired beauty and wellness in Petone, Lower Hutt.</p><a href={site.instagram} aria-label="Kireina on Instagram"><Instagram size={20}/></a></div>
     <div><h2>Explore</h2><Link to="/about">Our story</Link><Link to="/team">Our team</Link><Link to="/reviews">Reviews</Link><Link to="/offers">Offers</Link><Link to="/faq">FAQs</Link></div>
     <div><h2>Treatments</h2><Link to="/treatments">All treatments</Link><Link to="/facials">Facials</Link><Link to="/massage">Massage</Link><Link to="/advanced-skin">Advanced skin</Link><Link to="/gift-vouchers">Gift vouchers</Link></div>
     <div><h2>Visit us</h2><Link to="/contact">{site.venue}<br/>{site.address}</Link><a href={phoneLink(site.phone)}>{site.phone}</a><a href={'mailto:' + site.email}>{site.email}</a><Button to={site.booking}>Book Now</Button></div>
     <div className="footline"><span>© Kireina Beauty & Spa</span><Link to="/cancellation-policy">Appointment policy</Link><Link to="/privacy">Privacy</Link><Link to="/terms">Terms</Link></div>
+    <p className="developer-credit">Designed &amp; Developed by <a href="https://wa.me/8801970277595" target="_blank" rel="noopener noreferrer">Nurul Hoque</a></p>
   </div></footer><a href={site.booking} className="mobile-book"><CalendarDays size={18}/> Book Now</a></>
 }
 export function Section({children, className = ''}: {children: ReactNode; className?: string}) {
-  return <section className={'section ' + className}><motion.div className="wrap" initial={{opacity:.85,y:8}} whileInView={{opacity:1,y:0}} viewport={{once:true,amount:.12}} transition={{duration:.55}}>{children}</motion.div></section>
+  return <section className={'section ' + className}><motion.div className="wrap" initial={{y:8}} whileInView={{y:0}} viewport={{once:true,amount:.12}} transition={{duration:.55}}>{children}</motion.div></section>
 }
 export function Editorial({label, title, image, children, reverse = false}: {label?: string; title: string; image: string; children: ReactNode; reverse?: boolean}) {
   return <Section className="editorial-section"><div className={'editorial ' + (reverse ? 'reverse' : '')}>
-    <figure><img src={photo(image)} loading="lazy" decoding="async" alt=""/><figcaption>Concept photography</figcaption></figure>
+    <figure><SpaPhoto name={image}/><PhotoCaption name={image}/></figure>
     <div>{label && <p className="eyebrow">{label}</p>}<h2>{title}</h2>{children}</div>
   </div></Section>
 }
 export function PageIntro({title, description, image}: {title: string; description: string; image: string}) {
-  return <section className="page-intro"><div className="wrap"><div><Link className="crumb" to="/">Home</Link><h1>{title}</h1><p>{description}</p></div><figure><img src={photo(image)} alt="" fetchPriority="high"/><figcaption>Concept photography</figcaption></figure></div></section>
+  return <section className="page-intro"><div className="wrap"><div><Link className="crumb" to="/">Home</Link><h1>{title}</h1><p>{description}</p></div><figure><SpaPhoto name={image} priority/><PhotoCaption name={image}/></figure></div></section>
 }
 export function Layout({children}: {children: ReactNode}) {
   return <MotionConfig reducedMotion="user"><a href="#main" className="skip" onClick={event => {event.preventDefault();document.getElementById('main')?.focus()}}>Skip to content</a><Header/><main id="main" tabIndex={-1}>{children}</main><Footer/></MotionConfig>
