@@ -1,12 +1,15 @@
 import assert from 'node:assert/strict'
 import { readFile, stat } from 'node:fs/promises'
+import { deploymentForMode } from './deployment.mjs'
 
 const read = path => readFile(path, 'utf8')
 const html = await read('dist/index.html')
-const deployment = JSON.parse(await read('deployment.json'))
-const base = process.env.PAGES_BASE || deployment.base
+const deployment = deploymentForMode()
+const base = deployment.base
 assert.match(html, /name="robots" content="(?:noindex|index), follow"/)
 assert.match(html, /rel="canonical" href="https?:\/\/[^"#]+"/)
+assert.ok(html.includes('href="' + deployment.canonical + '"'), 'Canonical URL does not match the deployment')
+assert.ok(html.includes('href="' + base + 'images/hero-wellness.webp"'), 'Hero preload has the wrong base')
 const assets = [...html.matchAll(/(?:src|href)="([^"]+\.(?:js|css))"/g)].map(match => match[1])
 assert.ok(assets.length >= 2)
 for (const url of assets) {
@@ -36,13 +39,16 @@ for (const image of ['hero-mobile.webp','facial-care.webp','skin-therapy.webp','
   assert.ok((await stat('dist/images/' + image)).size > 1000, image)
 }
 assert.deepEqual(await readFile('dist/images/kireina-logo.avif'), await readFile('public/images/kireina-logo.avif'))
-if (process.env.VITE_HOSTINGER === 'true') {
+if (deployment.router === 'browser') {
   const redirects = JSON.parse(await read('scripts/legacy-routes.json'))
   const rules = await read('dist/.htaccess')
   for (const [from,to] of Object.entries(redirects)) {
     assert.ok(rules.includes('RewriteRule ^' + from + '/?$ /' + to + '/ [R=301,L]'))
     assert.match(await read('dist/' + to + '/index.html'), /rel="canonical"/)
   }
+  assert.ok(rules.includes('RewriteCond %{REQUEST_FILENAME} -f [OR]'))
+  assert.ok(rules.includes('RewriteRule ^(?:assets|images|api)/ - [L]'))
+  assert.ok(rules.includes('RewriteRule ^ index.html [L]'))
 } else {
   assert.match(await read('dist/404.html'), /#\/404/)
   assert.match(html, /name="robots" content="noindex, follow"/)
@@ -51,4 +57,4 @@ assert.match(await read('src/main.tsx'), /BrowserRouter : HashRouter/)
 const sourceFiles = ['config.ts','catalog.ts','content.tsx','HomeHero.tsx','Shop.tsx','ui.tsx','TreatmentMenu.tsx']
 for (const file of sourceFiles) assert.doesNotMatch(await read('src/' + file), /wixstatic\.com|wixsite\.com|item\.source/)
 console.log('Validated ' + handles.size + ' products and ' + collectionHandles.size + ' Shopify collections.')
-console.log('Checked GitHub Pages asset URLs, local imagery, canonical metadata, HashRouter and 404 fallback.')
+console.log('Checked ' + deployment.target + ' asset URLs, local imagery, canonical metadata, routing and 404 fallback.')

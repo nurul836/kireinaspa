@@ -41,5 +41,6 @@ function App() {
     {item ? <TreatmentDetails item={item}/> : category || page === 'treatments' ? <><Catalogue key={page} category={category?.id}/>{page === 'advanced-skin' && <Section><div className="actions"><Button to="/dermapen">Dermapen</Button><Button to="/biorepeel" secondary>BioRePeel</Button></div></Section>}{page === 'spa-packages' && <Section><Link to="/skin-packages">Explore skin packages</Link></Section>}</> : <Information page={page}/>}</>}
   </motion.div></Layout>
 }
-const Router = import.meta.env.VITE_HOSTINGER === 'true' ? BrowserRouter : HashRouter
-createRoot(document.getElementById('root')!).render(<Router><App/></Router>)
+const useBrowserRouter = import.meta.env.VITE_ROUTER_MODE === 'browser'
+const Router = useBrowserRouter ? BrowserRouter : HashRouter
+createRoot(document.getElementById('root')!).render(<Router basename={useBrowserRouter ? import.meta.env.BASE_URL : undefined}><App/></Router>)

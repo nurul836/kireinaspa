@@ -22,7 +22,17 @@ npm run preview
 
 The workflow reads the published URL and base path from GitHub Pages, type-checks and builds the project, checks the built assets, and deploys `dist`. The same workflow supports repository sites, user or organisation sites, and configured custom domains. React Router uses hash URLs such as `/repository-name/#/treatments`, so refreshing a treatment page loads the same app entry point. The sitemap lists the site entry point.
 
-For a local deployment-style build, set `PAGES_BASE=/repository-name/` and `SITE_URL=https://account.github.io/repository-name` in the process environment. Production builds default to the Kireina GitHub Pages URL and its /kireinaspa/ asset prefix. The Vite development server runs at /. Keep publication subject to owner approval. The demo ships with noindex.
+For a local GitHub Pages build, set `DEPLOY_TARGET=github-pages`, `PAGES_BASE=/repository-name/` and `SITE_URL=https://account.github.io/repository-name` in the process environment. The workflow sets these explicitly. The Vite development server runs at /. The demo ships with noindex.
+
+## Hostinger production build
+
+Use **npm run build** and publish **dist**. With no environment variables, the build now uses `/` for assets and React Router's browser basename. It generates real HTML entry files for the known routes and a `.htaccess` SPA fallback for Apache/LiteSpeed. Deploy the contents of `dist`, including `.htaccess`, at the document root. Missing files under assets, images and api are excluded from the SPA fallback so a missing JavaScript file cannot return HTML.
+
+`SITE_URL` optionally overrides the metadata origin; it does not configure a domain or DNS. The default metadata URL is the supplied Hostinger preview URL. `PAGES_BASE` is optional and should be `/` on Hostinger. GitHub Actions explicitly selects `DEPLOY_TARGET=github-pages` and retains hash routing and its repository prefix, including support for GitHub Pages custom domains. The workflow checks both build targets before publishing only the GitHub Pages artifact.
+
+The shared resolver in `scripts/deployment.mjs` keeps Vite, page generation and asset checks consistent. Test it with `node --test tests/deployment.test.mjs`; run `npm run check` after building with the same environment. `npm run preview -- --host 127.0.0.1` tests the actual production `dist` folder.
+
+This deployment-path fix does not set `VITE_HOSTINGER` or enable PHP email delivery. The existing email-draft flow stays active unless the separately configured contact integration is explicitly enabled. The legacy `build:hostinger` script remains available for that separately configured PHP deployment. No domain, DNS, email, Shopify or Fresha settings are changed.
 
 
 ## Content and integrations

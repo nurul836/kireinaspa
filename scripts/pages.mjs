@@ -1,15 +1,14 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
+import { deploymentForMode } from './deployment.mjs'
 
 const read = path => readFile(path, 'utf8')
 const pages = JSON.parse(await read('src/pages.json'))
 const legacy = JSON.parse(await read('scripts/legacy-routes.json'))
 const hostinger = process.env.VITE_HOSTINGER === 'true'
 const indexable = hostinger && process.env.KIREINA_INDEXABLE === 'true'
-const deployment = JSON.parse(await read('deployment.json'))
-const canonical = new URL(process.env.SITE_URL || deployment.url)
-canonical.pathname = canonical.pathname.replace(/\/$/, '') + '/'
-const base = process.env.PAGES_BASE || deployment.base
-if (!/^\/(?:[\w.-]+\/)*$/.test(base)) throw new Error('PAGES_BASE must start and end with /')
+const deployment = deploymentForMode()
+const canonical = new URL(deployment.canonical)
+const base = deployment.base
 const escape = value => value.replace(/[&<>"]/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[char]))
 const hours = [
   {dayOfWeek:['Monday','Tuesday','Saturday','Sunday'],opens:'10:00',closes:'17:00'},
@@ -43,7 +42,7 @@ const urls = []
 const categories = JSON.parse(await read('src/categories.json'))
 await writeFile('dist/index.html',render('',...pages[''],'hero-wellness'))
 urls.push(canonicalPath(''))
-if (hostinger) {
+if (deployment.router === 'browser') {
   const routes = new Map(Object.entries(pages).filter(([path]) => path))
   for (const [path,title,image,description] of categories) routes.set(path,[title,description,image])
   let category
@@ -64,7 +63,14 @@ if (hostinger) {
   }
   await writeFile('dist/404.html',render('404',...pages['404']))
   const redirects = Object.entries(legacy).map(([from,to]) => 'RewriteRule ^' + from + '/?$ /' + to + '/ [R=301,L]')
-  await writeFile('dist/.htaccess',['DirectoryIndex index.html','ErrorDocument 404 /404.html','RewriteEngine On',...redirects,''].join('\n'))
+  await writeFile('dist/.htaccess',['DirectoryIndex index.html','ErrorDocument 404 /404.html','RewriteEngine On',...redirects,
+    'RewriteCond %{REQUEST_FILENAME} -f [OR]',
+    'RewriteCond %{REQUEST_FILENAME} -d',
+    'RewriteRule ^ - [L]',
+    // Never return HTML for a missing script, image or API endpoint.
+    'RewriteRule ^(?:assets|images|api)/ - [L]',
+    'RewriteRule ^ index.html [L]',
+    ''].join('\n'))
 } else {
   const fallback = base + '#/404'
   const oldPaths = JSON.stringify(legacy)

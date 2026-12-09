@@ -1,13 +1,14 @@
-import { defineConfig, loadEnv } from 'vite'
+import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import deployment from './deployment.json'
+import { deploymentForMode } from './scripts/deployment.mjs'
 import tailwind from '@tailwindcss/vite'
 
 export default defineConfig(({ command, mode }) => {
-  const { PAGES_BASE } = loadEnv(mode, '.', '')
-  const base = command === 'serve' ? '/' : PAGES_BASE || deployment.base
-  if (!/^\/(?:[\w.-]+\/)*$/.test(base)) {
-    throw new Error('PAGES_BASE must start and end with /')
+  const { base, router } = deploymentForMode(mode, command)
+  return {
+    base,
+    build: { outDir: 'dist' },
+    define: { 'import.meta.env.VITE_ROUTER_MODE': JSON.stringify(router) },
+    plugins: [react(), tailwind()],
   }
-  return { base, plugins: [react(), tailwind()] }
 })

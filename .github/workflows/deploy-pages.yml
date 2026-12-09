@@ -28,13 +28,23 @@ jobs:
       - uses: actions/configure-pages@v5
         id: pages
       - run: npm ci
+      - run: node --test tests/deployment.test.mjs
+      - name: Build Hostinger root deployment
+        run: npm run build && npm run check
+        env:
+          DEPLOY_TARGET: hostinger
+          PAGES_BASE: /
+          SITE_URL: https://symbolic-silver-shark-84.hostingersite.com/
       - run: npm run build
         env:
+          DEPLOY_TARGET: github-pages
           PAGES_BASE: ${{ format('{0}/', steps.pages.outputs.base_path) }}
           SITE_URL: ${{ steps.pages.outputs.base_url }}
       - run: npm run check
         env:
+          DEPLOY_TARGET: github-pages
           PAGES_BASE: ${{ format('{0}/', steps.pages.outputs.base_path) }}
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
