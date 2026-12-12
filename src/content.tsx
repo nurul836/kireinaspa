@@ -108,12 +108,6 @@ export function Home() {
   return <>
     <HomeHero/>
     <div className="trust"><div className="wrap"><Link className="trust-rating" to="/reviews"><Star size={17} fill="currentColor"/> <strong>{site.googleRating}/5</strong> on Google <span>· {site.googleReviewCount} reviews</span></Link><span><ShieldCheck size={18}/> Qualified beauty therapist</span><span><Sparkles size={18}/> Personalised treatments</span><span><Leaf size={18}/> Premium skincare brands</span></div></div>
-    {site.temporary && <section className="relocation home-chapter"><div className="wrap"><div><p className="eyebrow"><MapPin size={15}/> Temporary Petone location</p><h2>A New Chapter for Kireina</h2><div className="home-chapter-copy">
-      <p>In September 2026, a devastating fire destroyed our beloved Petone spa, forcing us to close our doors and rebuild from the ground up.</p>
-      <p>While we have continued offering selected treatments from our temporary location at Reform Fitness Petone, we have been working tirelessly behind the scenes to create a beautiful new space at 4 Market Grove, Lower Hutt by the Riverbank.</p>
-      <p>We are aiming to open in mid-December 2026, bringing you an elevated beauty and wellness experience with expanded treatments and luxurious new facilities.</p>
-      <p>We are incredibly grateful for your continued support and patience throughout this journey and cannot wait to welcome you into our new home.</p>
-    </div></div><div className="actions"><Button to="/contact" secondary>View Our Temporary Location</Button><Button to={site.booking}>Book Now</Button></div></div></section>}
     <Editorial label="Our philosophy" title="Beauty, Balance & a Little Time for You." image="kireina-treatment-room"><p>{intro}</p><Button to="/about" secondary>Discover Our Story</Button></Editorial>
     <Section className="collection"><div className="section-heading"><div><p className="eyebrow">The treatment menu</p><h2>Find your ritual.</h2></div><Button to="/treatments" secondary>View All Treatments</Button></div>
     <div className="service-categories">{homeGroups.map(([id,title]) => <article key={id}><Link to={'/' + id}><span className="ritual-image-frame"><SpaPhoto name={categories.find(group => group.id === id)!.image} sizes="(max-width: 650px) 50vw, (max-width: 1100px) 45vw, 25vw"/></span><h3>{title}</h3></Link>{id === 'makeup' && <Link className="sub-link" to="/spray-tanning">Explore spray tanning</Link>}</article>)}</div><p className="photo-note">Selected Kireina photographs alongside concept imagery. Check Fresha for the current temporary menu.</p></Section>
@@ -151,6 +145,12 @@ export function Home() {
     <Section className="soft"><div className="centred"><h2>Rebuilding Kireina</h2><p>Following the fire at our spa, we’re welcoming guests at Reform Fitness while we work towards a new home. Thank you to the Petone community for every message, booking and act of support.</p>{site.fundraiser && <Button to={site.fundraiser}>Support Kireina</Button>}</div></Section>
     <Section><h2>Frequently Asked Questions</h2><Faq/></Section>
     <Contact/><Closing/>
+    {site.temporary && <section className="relocation home-chapter"><div className="wrap"><div><p className="eyebrow"><MapPin size={15}/> Temporary Petone location</p><h2>A New Chapter for Kireina</h2><div className="home-chapter-copy">
+      <p>In September 2026, a devastating fire destroyed our beloved Petone spa, forcing us to close our doors and rebuild from the ground up.</p>
+      <p>While we have continued offering selected treatments from our temporary location at Reform Fitness Petone, we have been working tirelessly behind the scenes to create a beautiful new space at 4 Market Grove, Lower Hutt by the Riverbank.</p>
+      <p>We are aiming to open in mid-December 2026, bringing you an elevated beauty and wellness experience with expanded treatments and luxurious new facilities.</p>
+      <p>We are incredibly grateful for your continued support and patience throughout this journey and cannot wait to welcome you into our new home.</p>
+    </div></div><div className="actions"><Button to="/contact" secondary>View Our Temporary Location</Button><Button to={site.booking}>Book Now</Button></div></div></section>}
   </>
 }
 export function Information({page}: {page: string}) {
