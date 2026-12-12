@@ -34,7 +34,11 @@ const faqs = [
 export function Faq() {
   return <div className="faq">{faqs.map(([question, answer], index) => <details key={index}><summary>{question}</summary><p>{answer}</p></details>)}</div>
 }
-export function Founder() {
+export function Founder({ home = false }: { home?: boolean }) {
+  if (home) return <Section className="home-founder"><div className="home-founder-grid">
+    <img src={photo('team/taryn-1600')} srcSet={[400,800,1600].map(width => `${photo(`team/taryn-${width}`)} ${width}w`).join(', ')} sizes="(max-width: 760px) 90vw, 45vw" alt="Taryn Melhuish in her Kireina uniform against a floral background" width={1600} height={2000} loading="lazy" decoding="async"/>
+    <div><p className="eyebrow">Founder & advanced beauty therapist</p><h2>Meet Taryn</h2><p>{founder}</p><Button to="/team" secondary>Meet Our Team</Button></div>
+  </div></Section>
   return <Section><div className="founder">
     {site.founderPortrait && <img src={site.founderPortrait} alt="Taryn Melhuish" loading="lazy"/>}
     <p className="eyebrow">Founder & advanced beauty therapist</p><h2>Meet Taryn</h2><p>{founder}</p><Button to="/team" secondary>Meet Our Team</Button>
@@ -108,7 +112,12 @@ export function Home() {
   return <>
     <HomeHero/>
     <div className="trust"><div className="wrap"><Link className="trust-rating" to="/reviews"><Star size={17} fill="currentColor"/> <strong>{site.googleRating}/5</strong> on Google <span>· {site.googleReviewCount} reviews</span></Link><span><ShieldCheck size={18}/> Qualified beauty therapist</span><span><Sparkles size={18}/> Personalised treatments</span><span><Leaf size={18}/> Premium skincare brands</span></div></div>
-    {site.temporary && <section className="relocation"><div className="wrap"><div><p className="eyebrow"><MapPin size={15}/> Temporary Petone location</p><h2>A New Chapter for Kireina</h2><p>While our spa is being restored, we continue to welcome you at our temporary Petone location for selected beauty and wellness treatments.</p></div><div className="actions"><Button to="/contact" secondary>View Our Temporary Location</Button><Button to={site.booking}>Book Now</Button></div></div></section>}
+    {site.temporary && <section className="relocation home-chapter"><div className="wrap"><div><p className="eyebrow"><MapPin size={15}/> Temporary Petone location</p><h2>A New Chapter for Kireina</h2><div className="home-chapter-copy">
+      <p>In September 2026, a devastating fire destroyed our beloved Petone spa, forcing us to close our doors and rebuild from the ground up.</p>
+      <p>While we have continued offering selected treatments from our temporary location at Reform Fitness Petone, we have been working tirelessly behind the scenes to create a beautiful new space at 4 Market Grove, Lower Hutt by the Riverbank.</p>
+      <p>We are aiming to open in mid-December 2026, bringing you an elevated beauty and wellness experience with expanded treatments and luxurious new facilities.</p>
+      <p>We are incredibly grateful for your continued support and patience throughout this journey and cannot wait to welcome you into our new home.</p>
+    </div></div><div className="actions"><Button to="/contact" secondary>View Our Temporary Location</Button><Button to={site.booking}>Book Now</Button></div></div></section>}
     <Editorial label="Our philosophy" title="Beauty, Balance & a Little Time for You." image="kireina-treatment-room"><p>{intro}</p><Button to="/about" secondary>Discover Our Story</Button></Editorial>
     <Section className="collection"><div className="section-heading"><div><p className="eyebrow">The treatment menu</p><h2>Find your ritual.</h2></div><Button to="/treatments" secondary>View All Treatments</Button></div>
     <div className="service-categories">{homeGroups.map(([id,title]) => <article key={id}><Link to={'/' + id}><span className="ritual-image-frame"><SpaPhoto name={categories.find(group => group.id === id)!.image} sizes="(max-width: 650px) 50vw, (max-width: 1100px) 45vw, 25vw"/></span><h3>{title}</h3></Link>{id === 'makeup' && <Link className="sub-link" to="/spray-tanning">Explore spray tanning</Link>}</article>)}</div><p className="photo-note">Selected Kireina photographs alongside concept imagery. Check Fresha for the current temporary menu.</p></Section>
@@ -137,6 +146,7 @@ export function Home() {
     <Editorial label="The Kireina experience" title="More Than a Treatment. A Moment of Renewal." image="kireina-matcha-ritual" reverse><p>Your visit begins with a conversation about what you need. Our therapists bring professional skincare, thoughtful touch and a Japanese-inspired sense of calm to each appointment.</p><Button to={site.booking} secondary>Book Now</Button></Editorial>
     <Editorial label="Warmth & stillness" title="A quieter kind of ritual." image="sauna"><p>Explore private Sunlighten infrared sauna sessions and combinations from the original Kireina menu. Check with the team for availability at our temporary location.</p><Button to="/infrared-sauna" secondary>Explore Infrared Sauna</Button></Editorial>
     <Section className="photo-journal"><div className="section-heading"><div><p className="eyebrow">The Kireina photo archive</p><h2>Little moments. Lasting calm.</h2></div><p>A glimpse into our spa story. These photographs do not represent a reopening or confirm facilities at our temporary location.</p></div><div className="journal-grid"><figure><SpaPhoto name="kireina-relaxation-lounge"/><figcaption>A place to pause</figcaption></figure><figure><SpaPhoto name="kireina-hydrojelly-facial"/><figcaption>Care, considered</figcaption></figure><figure><SpaPhoto name="kireina-lash-brow-detail"/><figcaption>The finishing details</figcaption></figure></div></Section>
+    <Founder home/>
     <TeamSection/>
     <Section className="soft"><h2>Spa Packages</h2><p>Set aside time for a sequence of treatments from the original spa menu.</p><TreatmentGrid items={treatments.filter(item => item.category === 'spa-packages')}/><Button to="/spa-packages" secondary>Explore Spa Packages</Button></Section>
     <Editorial label="Skin, considered" title="Advanced Skin Treatments" image="advanced-skin-treatment"><p>Explore Dermapen microneedling, BioRePeel, hydrodermabrasion, dermaplaning and professional facial peels. Your therapist can explain which treatments suit your goals, what recovery may involve and how to care for your skin afterwards.</p><Button to="/advanced-skin" secondary>Explore Advanced Skincare</Button></Editorial>
