@@ -34,14 +34,10 @@ const faqs = [
 export function Faq() {
   return <div className="faq">{faqs.map(([question, answer], index) => <details key={index}><summary>{question}</summary><p>{answer}</p></details>)}</div>
 }
-export function Founder({ home = false }: { home?: boolean }) {
-  if (home) return <Section className="home-founder"><div className="home-founder-grid">
+export function Founder() {
+  return <Section className="home-founder"><div className="home-founder-grid">
     <img src={photo('team/taryn-1600')} srcSet={[400,800,1600].map(width => `${photo(`team/taryn-${width}`)} ${width}w`).join(', ')} sizes="(max-width: 760px) 90vw, 45vw" alt="Taryn Melhuish in her Kireina uniform against a floral background" width={1600} height={2000} loading="lazy" decoding="async"/>
     <div><p className="eyebrow">Founder & advanced beauty therapist</p><h2>Meet Taryn</h2><p>{founder}</p><Button to="/team" secondary>Meet Our Team</Button></div>
-  </div></Section>
-  return <Section><div className="founder">
-    {site.founderPortrait && <img src={site.founderPortrait} alt="Taryn Melhuish" loading="lazy"/>}
-    <p className="eyebrow">Founder & advanced beauty therapist</p><h2>Meet Taryn</h2><p>{founder}</p><Button to="/team" secondary>Meet Our Team</Button>
   </div></Section>
 }
 export function Reviews() {
@@ -146,7 +142,7 @@ export function Home() {
     <Editorial label="The Kireina experience" title="More Than a Treatment. A Moment of Renewal." image="kireina-matcha-ritual" reverse><p>Your visit begins with a conversation about what you need. Our therapists bring professional skincare, thoughtful touch and a Japanese-inspired sense of calm to each appointment.</p><Button to={site.booking} secondary>Book Now</Button></Editorial>
     <Editorial label="Warmth & stillness" title="A quieter kind of ritual." image="sauna"><p>Explore private Sunlighten infrared sauna sessions and combinations from the original Kireina menu. Check with the team for availability at our temporary location.</p><Button to="/infrared-sauna" secondary>Explore Infrared Sauna</Button></Editorial>
     <Section className="photo-journal"><div className="section-heading"><div><p className="eyebrow">The Kireina photo archive</p><h2>Little moments. Lasting calm.</h2></div><p>A glimpse into our spa story. These photographs do not represent a reopening or confirm facilities at our temporary location.</p></div><div className="journal-grid"><figure><SpaPhoto name="kireina-relaxation-lounge"/><figcaption>A place to pause</figcaption></figure><figure><SpaPhoto name="kireina-hydrojelly-facial"/><figcaption>Care, considered</figcaption></figure><figure><SpaPhoto name="kireina-lash-brow-detail"/><figcaption>The finishing details</figcaption></figure></div></Section>
-    <Founder home/>
+    <Founder/>
     <TeamSection/>
     <Section className="soft"><h2>Spa Packages</h2><p>Set aside time for a sequence of treatments from the original spa menu.</p><TreatmentGrid items={treatments.filter(item => item.category === 'spa-packages')}/><Button to="/spa-packages" secondary>Explore Spa Packages</Button></Section>
     <Editorial label="Skin, considered" title="Advanced Skin Treatments" image="advanced-skin-treatment"><p>Explore Dermapen microneedling, BioRePeel, hydrodermabrasion, dermaplaning and professional facial peels. Your therapist can explain which treatments suit your goals, what recovery may involve and how to care for your skin afterwards.</p><Button to="/advanced-skin" secondary>Explore Advanced Skincare</Button></Editorial>
