@@ -55,7 +55,7 @@ if (deployment.router === 'browser') {
       continue
     }
     const [name, , , description] = line.split('|')
-    const image = name.startsWith('Dermapen') ? 'dermapen-microneedling' : name.startsWith('Esthemax Custom Jelly Mask') ? 'jelly-mask-treatment' : category[2]
+    const image = category[0] === 'massage' ? (name.startsWith('Hot Stone') ? 'massage-hot-stone' : name.includes('Scalp') ? 'massage-oil' : 'massage-back') : name.startsWith('Dermapen') ? 'dermapen-microneedling' : name.startsWith('Esthemax Custom Jelly Mask') ? 'jelly-mask-treatment' : category[2]
     routes.set('treatment/' + category[0] + '-' + slug(name), [name,description || category[3],image])
   }
   for (const [path, [name,description,image]] of routes) {

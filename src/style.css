@@ -466,3 +466,6 @@ h1,h2,h3,.footer-grid a{overflow-wrap:anywhere}
 .team-grid-editorial .team-bio{font-size:1rem;line-height:1.85}
 @media(max-width:760px){.team-grid-editorial .team-member{grid-template-columns:minmax(0,1fr);gap:1.5rem}.team-grid-editorial .team-member:nth-child(even) .team-portrait{order:0}}
 @media(max-width:650px){.team-grid{grid-template-columns:minmax(0,1fr);gap:2.5rem}.team-role{min-height:0}.team-member figcaption h3{font-size:2rem}}
+.massage-support{max-width:900px;margin:clamp(2rem,5vw,4rem) auto 0}
+.massage-support img{width:100%;height:auto;max-height:560px;object-fit:cover;aspect-ratio:3/2}
+@media(max-width:650px){.massage-support img{aspect-ratio:4/5}}

@@ -15,6 +15,10 @@ export function photograph(name: string) {
 }
 export function SpaPhoto({name, priority = false, sizes = '(max-width: 650px) 100vw, 50vw'}: {name:string; priority?:boolean; sizes?:string}) {
   const treatments: Record<string, {alt:string; width:number; height:number; position:string}> = {
+    'massage-oil': {alt:'Therapist pouring massage oil into a hand above a client’s back',width:1068,height:1600,position:'50% 65%'},
+    'massage-back': {alt:'Close-up of hands massaging a client’s upper back',width:1000,height:1250,position:'50% 55%'},
+    'massage-hot-stone': {alt:'Warm stones arranged along a client’s back during massage',width:1199,height:1486,position:'50% 60%'},
+    'massage-room': {alt:'Decorative spa room with towels, candles and plants; not Kireina premises',width:1024,height:1536,position:'50% 65%'},
     'dermapen-microneedling': {alt:'Dermapen device and Dp Dermaceuticals skincare products against a white background',width:1600,height:1283,position:'50% 50%'},
     'jelly-mask-treatment': {alt:'Therapist applying a jelly mask to a client’s face',width:1068,height:1600,position:'50% 65%'},
     'led-light-therapy': {alt:'Client wearing protective eyewear beneath a red LED light therapy device',width:1200,height:1200,position:'50% 45%'},
@@ -38,6 +42,7 @@ export function SpaPhoto({name, priority = false, sizes = '(max-width: 650px) 10
     fetchPriority={priority ? 'high' : 'auto'} decoding="async" className={'authentic-photo ' + image.name}/>
 }
 export function PhotoCaption({name}: {name:string}) {
+  if (name.startsWith('massage-')) return <figcaption>{name === 'massage-room' ? 'Decorative spa imagery — not Kireina premises' : 'Massage treatment imagery'}</figcaption>
   if (['dermapen-microneedling','jelly-mask-treatment','led-light-therapy'].includes(name)) return <figcaption>{name === 'dermapen-microneedling' ? 'Dermapen and companion skincare' : name === 'jelly-mask-treatment' ? 'Jelly mask application' : 'LED light therapy'}</figcaption>
   if (name === 'advanced-skin-treatment' || name === 'biorepeel-treatment') return <figcaption>BioRePeel treatment</figcaption>
   if (name === 'waxing-treatment') return <figcaption>Pink wax and wooden spatula</figcaption>

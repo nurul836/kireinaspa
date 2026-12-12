@@ -26,10 +26,10 @@ function TreatmentFacts({ item }: { item: Treatment }) {
   </div>
 }
 
-export function TreatmentGrid({ items }: { items: Treatment[] }) {
+export function TreatmentGrid({ items, massageImages = false }: { items: Treatment[]; massageImages?: boolean }) {
   return <ul className="service-grid" role="list">
     {items.map(item => <li key={item.id} className="service-card">
-      {['dermapen-microneedling','jelly-mask-treatment','led-light-therapy'].includes(item.image) && <Link to={treatmentPath(item)}><SpaPhoto name={item.image}/></Link>}
+      {(massageImages || ['dermapen-microneedling','jelly-mask-treatment','led-light-therapy'].includes(item.image)) && <Link to={treatmentPath(item)}><SpaPhoto name={item.image}/></Link>}
       <div className="service-summary">
         <h3><Link to={treatmentPath(item)}>{item.name}</Link></h3>
         <p>{item.description}</p>
@@ -89,6 +89,7 @@ export function Catalogue({ category }: { category?: string }) {
       <label className="check"><input type="checkbox" checked={listed} onChange={event => setListed(event.target.checked)}/> Verified Fresha listings</label>
     </div>
     <p className="result-count" role="status">{results.length} {results.length === 1 ? 'treatment' : 'treatments'}</p>
-    {results.length ? <TreatmentGrid items={results}/> : <p>Try a different search or clear your filters.</p>}
+    {results.length ? <TreatmentGrid items={results} massageImages={category === 'massage'}/> : <p>Try a different search or clear your filters.</p>}
+    {category === 'massage' && <figure className="massage-support"><SpaPhoto name="massage-room"/><figcaption>Decorative spa imagery — not a photograph of Kireina premises.</figcaption></figure>}
   </Section>
 }
