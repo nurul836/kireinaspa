@@ -34,6 +34,14 @@ const faqs = [
 export function Faq() {
   return <div className="faq">{faqs.map(([question, answer], index) => <details key={index}><summary>{question}</summary><p>{answer}</p></details>)}</div>
 }
+export function RelocationAnnouncement() {
+  return site.temporary && <section className="relocation home-chapter"><div className="wrap"><div><p className="eyebrow"><MapPin size={15}/> Temporary Petone location</p><h2>A New Chapter for Kireina</h2><div className="home-chapter-copy">
+      <p>In September 2026, a devastating fire destroyed our beloved Petone spa, forcing us to close our doors and rebuild from the ground up.</p>
+      <p>While we have continued offering selected treatments from our temporary location at Reform Fitness Petone, we have been working tirelessly behind the scenes to create a beautiful new space at 4 Market Grove, Lower Hutt by the Riverbank.</p>
+      <p>We are aiming to open in mid-December 2026, bringing you an elevated beauty and wellness experience with expanded treatments and luxurious new facilities.</p>
+      <p>We are incredibly grateful for your continued support and patience throughout this journey and cannot wait to welcome you into our new home.</p>
+    </div></div><div className="actions"><Button to="/contact" secondary>View Our Temporary Location</Button><Button to={site.booking}>Book Now</Button></div></div></section>
+}
 export function Founder() {
   return <Section className="home-founder"><div className="home-founder-grid">
     <img src={photo('team/taryn-1600')} srcSet={[400,800,1600].map(width => `${photo(`team/taryn-${width}`)} ${width}w`).join(', ')} sizes="(max-width: 760px) 90vw, 45vw" alt="Taryn Melhuish in her Kireina uniform against a floral background" width={1600} height={2000} loading="lazy" decoding="async"/>
@@ -142,20 +150,14 @@ export function Home() {
     <Editorial label="Skin, considered" title="Advanced Skin Treatments" image="advanced-skin-treatment"><p>Explore Dermapen microneedling, BioRePeel, hydrodermabrasion, dermaplaning and professional facial peels. Your therapist can explain which treatments suit your goals, what recovery may involve and how to care for your skin afterwards.</p><Button to="/advanced-skin" secondary>Explore Advanced Skincare</Button></Editorial>
     <Section><div className="centred"><h2>Skincare at Kireina</h2><div className="brand-strip">{brands.map(([name]) => <span key={name}>{name}</span>)}</div><Button to="/shop" secondary>Explore Skincare</Button></div></Section>
     <Reviews/>
-    <Section className="soft"><div className="centred"><h2>Rebuilding Kireina</h2><p>Following the fire at our spa, we’re welcoming guests at Reform Fitness while we work towards a new home. Thank you to the Petone community for every message, booking and act of support.</p>{site.fundraiser && <Button to={site.fundraiser}>Support Kireina</Button>}</div></Section>
     <Section><h2>Frequently Asked Questions</h2><Faq/></Section>
     <Contact/><Closing/>
-    {site.temporary && <section className="relocation home-chapter"><div className="wrap"><div><p className="eyebrow"><MapPin size={15}/> Temporary Petone location</p><h2>A New Chapter for Kireina</h2><div className="home-chapter-copy">
-      <p>In September 2026, a devastating fire destroyed our beloved Petone spa, forcing us to close our doors and rebuild from the ground up.</p>
-      <p>While we have continued offering selected treatments from our temporary location at Reform Fitness Petone, we have been working tirelessly behind the scenes to create a beautiful new space at 4 Market Grove, Lower Hutt by the Riverbank.</p>
-      <p>We are aiming to open in mid-December 2026, bringing you an elevated beauty and wellness experience with expanded treatments and luxurious new facilities.</p>
-      <p>We are incredibly grateful for your continued support and patience throughout this journey and cannot wait to welcome you into our new home.</p>
-    </div></div><div className="actions"><Button to="/contact" secondary>View Our Temporary Location</Button><Button to={site.booking}>Book Now</Button></div></div></section>}
+    <RelocationAnnouncement/>
   </>
 }
 export function Information({page}: {page: string}) {
   switch (page) {
-    case 'about': return <><Editorial title="Beauty, Balance & a Little Time for You." image="facial-care"><p>{intro}</p><p>Kireina takes its name from the Japanese expression for beauty and cleanliness. That sense of care shapes how we prepare each visit.</p><Button to="/contact" secondary>Visit Our Temporary Location</Button></Editorial><Founder/><Closing/></>
+    case 'about': return <><Editorial title="Beauty, Balance & a Little Time for You." image="facial-care"><p>{intro}</p><p>Kireina takes its name from the Japanese expression for beauty and cleanliness. That sense of care shapes how we prepare each visit.</p><Button to="/contact" secondary>Visit Our Temporary Location</Button></Editorial><Founder/><Closing/><RelocationAnnouncement/></>
     case 'team': return <TeamPage/>
     case 'led-light-therapy': return <Section><h2>Treatments with LED</h2><TreatmentGrid items={treatments.filter(item => /\bLED\b/.test(item.description)).map(item => ({...item, image:'led-light-therapy'}))}/><div className="actions"><Button to={site.booking}>Book Now</Button><Button to="/advanced-skin" secondary>Advanced Skin Treatments</Button></div></Section>
     case 'gift-vouchers': return <Editorial title="Give the Gift of Time." image="gift-ritual"><p>Give someone an experience they can look forward to. Fresha handles voucher choices, checkout and delivery. Review the voucher conditions at purchase and contact Kireina if you need help with redemption.</p><Button to={site.vouchers}>Purchase a Gift Voucher</Button></Editorial>

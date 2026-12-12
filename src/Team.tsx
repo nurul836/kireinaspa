@@ -1,13 +1,8 @@
 import { Link } from 'react-router-dom'
 import { site } from './config'
+import members from './team.json'
 import { Button, Section } from './ui'
 
-const members = [
-  { name: 'Taryn', image: 'taryn' },
-  { name: 'Sophie', image: 'kyra' },
-  { name: 'Chloe', image: 'chloe' },
-  { name: 'Kyra', image: 'sophie' },
-]
 
 function TeamPortraits({ editorial = false }: { editorial?: boolean }) {
   return <div className={'team-grid' + (editorial ? ' team-grid-editorial' : '')}>
@@ -15,11 +10,11 @@ function TeamPortraits({ editorial = false }: { editorial?: boolean }) {
       <div className="team-portrait"><img
         src={import.meta.env.BASE_URL + `images/team/${member.image}-800.webp`}
         srcSet={[400,800,1600].map(width => `${import.meta.env.BASE_URL}images/team/${member.image}-${width}.webp ${width}w`).join(', ')}
-        sizes={editorial ? '(max-width: 650px) 44vw, (max-width: 1344px) 43vw, 580px' : '(max-width: 650px) 44vw, (max-width: 1100px) 43vw, 290px'}
+        sizes={editorial ? '(max-width: 760px) 90vw, 45vw' : '(max-width: 650px) 90vw, (max-width: 1100px) 43vw, 290px'}
         alt={`${member.name} at Kireina Beauty & Spa`} width={1600} height={2000}
         loading={editorial && index < 2 ? 'eager' : 'lazy'} decoding="async"/>
       </div>
-      <figcaption><span className="team-member-number" aria-hidden="true">0{index + 1}</span><span>{member.name}</span></figcaption>
+      <figcaption><span className="team-member-number" aria-hidden="true">0{index + 1}</span><h3>{member.name}</h3><p className="team-role">{member.title}</p><p className="team-bio">{member.biography}</p></figcaption>
     </figure>)}
   </div>
 }

@@ -452,3 +452,17 @@ h1,h2,h3,.footer-grid a{overflow-wrap:anywhere}
 .home-chapter-copy p{line-height:1.85;margin:0 0 1.35rem}
 .home-chapter .actions{margin-top:2rem}
 @media(max-width:760px){.home-founder-grid{grid-template-columns:minmax(0,1fr);gap:2rem}.home-founder-grid>img{max-width:480px}}
+/* Complete team profiles share the same photographs and client-provided copy. */
+.team-member figcaption{display:block;font:inherit;border-bottom:1px solid var(--line);padding-bottom:1.5rem}
+.team-member figcaption h3{font-family:var(--serif);font-size:clamp(1.65rem,2.2vw,2.3rem);line-height:1.15;margin:.5rem 0 .65rem}
+.team-role{font-size:.8rem;font-weight:600;letter-spacing:.035em;color:var(--brown);margin:0 0 1rem;min-height:2.8em}
+.team-bio{font-size:.95rem;line-height:1.8;margin:0;max-width:65ch}
+.team-grid-editorial{display:flex;flex-direction:column;gap:clamp(3rem,7vw,6rem)}
+.team-grid-editorial .team-member{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(2rem,6vw,5rem);align-items:center}
+.team-grid-editorial .team-member:nth-child(even) .team-portrait{order:2}
+.team-grid-editorial .team-member figcaption{border:0;margin:0;padding:0}
+.team-grid-editorial .team-member h3{font-size:clamp(2.4rem,4vw,4rem)}
+.team-grid-editorial .team-role{min-height:0}
+.team-grid-editorial .team-bio{font-size:1rem;line-height:1.85}
+@media(max-width:760px){.team-grid-editorial .team-member{grid-template-columns:minmax(0,1fr);gap:1.5rem}.team-grid-editorial .team-member:nth-child(even) .team-portrait{order:0}}
+@media(max-width:650px){.team-grid{grid-template-columns:minmax(0,1fr);gap:2.5rem}.team-role{min-height:0}.team-member figcaption h3{font-size:2rem}}
