@@ -14,6 +14,13 @@ export function Brand({ light = false }: { light?: boolean } = {}) {
   return <Link to="/" className="brand" aria-label="Kireina Beauty and Spa home"><img src={import.meta.env.BASE_URL + (light ? 'images/kireina-logo-white.webp' : 'images/kireina-logo-transparent.webp')} alt="" width={685} height={371}/></Link>
 }
 export function Header() {
+  const treatmentLinks = categories.flatMap(group => [
+    { to: '/' + group.id, title: group.id === 'dermapen' ? 'Dermapen' : group.title },
+    ...(group.id === 'biorepeel' ? [
+      { to: '/treatment/add-ons-esthemax-custom-jelly-mask', title: 'Jelly Mask' },
+      { to: '/led-light-therapy', title: 'LED Therapy' },
+    ] : []),
+  ])
   const home = useLocation().pathname === '/'
   const [scrolled, setScrolled] = useState(() => window.scrollY > 24)
   const [menu, setMenu] = useState(false)
@@ -45,10 +52,10 @@ export function Header() {
       <button ref={menuToggle} type="button" className="menu-toggle" aria-controls="main-nav" aria-expanded={menu} aria-label={menu ? 'Close menu' : 'Open menu'} onClick={() => {setMenu(!menu); if (menu) setTreat(false)}}>{menu ? <X/> : <Menu/>}</button>
       <nav id="main-nav" className={menu ? 'nav open' : 'nav'} aria-label="Main navigation" onClick={event => {if ((event.target as Element).closest('a')) {setMenu(false);setTreat(false)}}}>
         <div className="drawer-brand"><Brand/></div>
-        <NavLink to="/" end>Home</NavLink><NavLink to="/about">About</NavLink>
+        <NavLink to="/" end>Home</NavLink><NavLink to="/about">About</NavLink><NavLink to="/team">Our Team</NavLink>
         <button ref={treatmentToggle} type="button" aria-expanded={treat} aria-controls="treatments-nav" onClick={() => setTreat(!treat)}>Treatments <ChevronDown size={14}/></button>
         <div id="treatments-nav" hidden={!treat} className="mega">
-          <Link to="/treatments">All Treatments</Link>{categories.map(group => <Link key={group.id} to={'/' + group.id}>{group.title}</Link>)}
+          <Link to="/treatments">All Treatments</Link>{treatmentLinks.map(item => <Link key={item.to} to={item.to}>{item.title}</Link>)}
         </div>
         <NavLink to="/spa-packages">Packages</NavLink><NavLink to="/gift-vouchers">Gift Vouchers</NavLink><NavLink to="/shop">Shop</NavLink><NavLink to="/contact">Contact</NavLink>
       </nav>

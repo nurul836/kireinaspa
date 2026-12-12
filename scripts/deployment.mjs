@@ -8,7 +8,7 @@ export function resolveDeployment(env = {}, command = 'build') {
   if (!['hostinger', 'github-pages'].includes(target)) throw new Error('DEPLOY_TARGET must be hostinger or github-pages')
   const base = command === 'serve' ? '/' : env.PAGES_BASE || (target === 'github-pages' ? defaults.base : '/')
   if (!/^\/(?:[\w.-]+\/)*$/.test(base) || base.split('/').some(part => part === '.' || part === '..')) throw new Error('PAGES_BASE must be an absolute path with a trailing slash and no dot segments')
-  const canonical = new URL(env.SITE_URL || (target === 'github-pages' ? defaults.url : 'https://symbolic-silver-shark-84.hostingersite.com/'))
+  const canonical = new URL(env.SITE_URL || (target === 'github-pages' ? defaults.url : 'https://kireinaspa.co.nz/'))
   if (!['https:', 'http:'].includes(canonical.protocol)) throw new Error('SITE_URL must use HTTP or HTTPS')
   canonical.pathname = base
   canonical.search = ''

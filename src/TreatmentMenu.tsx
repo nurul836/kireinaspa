@@ -3,6 +3,7 @@ import { CalendarDays, Clock3, Search } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { categories, treatments, treatmentPath, priceLabel, timeLabel, type Treatment } from './catalog'
 import { Button, Section } from './ui'
+import { SpaPhoto } from './Photography'
 
 function TreatmentFacts({ item }: { item: Treatment }) {
   const duration = item.minutes ?? item.freshaMinutes
@@ -28,6 +29,7 @@ function TreatmentFacts({ item }: { item: Treatment }) {
 export function TreatmentGrid({ items }: { items: Treatment[] }) {
   return <ul className="service-grid" role="list">
     {items.map(item => <li key={item.id} className="service-card">
+      {['dermapen-microneedling','jelly-mask-treatment','led-light-therapy'].includes(item.image) && <Link to={treatmentPath(item)}><SpaPhoto name={item.image}/></Link>}
       <div className="service-summary">
         <h3><Link to={treatmentPath(item)}>{item.name}</Link></h3>
         <p>{item.description}</p>
@@ -41,25 +43,31 @@ export function TreatmentGrid({ items }: { items: Treatment[] }) {
 }
 
 export function TreatmentDetails({ item }: { item: Treatment }) {
-  return <Section>
-    <div className="service-detail">
-      <div className="service-detail-copy">
-        <h2>What to expect</h2><p>{item.benefits}</p>
-        <h3>Preparation</h3><p>{item.preparation}</p>
-        <h3>Aftercare</h3><p>{item.aftercare}</p>
-      </div>
-      <div className="service-card service-reservation">
-        <h2>Treatment menu</h2>
-        <TreatmentFacts item={item}/>
-        <div className="actions">
-          <Button to={item.booking}>Book Now</Button>
-          <Button to={'/' + item.category} secondary>Browse Category</Button>
+  const category = categories.find(group => group.id === item.category)
+  const advanced = ['dermapen', 'biorepeel', 'advanced-skin'].includes(item.category)
+  return <>
+    <Section className="treatment-feature-section">
+      <div className="treatment-feature">
+        <figure className="treatment-feature-image"><SpaPhoto name={item.image} priority/></figure>
+        <div className="treatment-feature-copy">
+          <p className="eyebrow">{advanced ? 'Advanced Skin Treatment' : category?.title}</p>
+          <h1>{item.name}</h1>
+          <p className="treatment-feature-description">{item.description}</p>
+          <TreatmentFacts item={item}/>
+          <div className="actions"><Button to={item.booking}>Book Now</Button></div>
         </div>
       </div>
-    </div>
-  </Section>
+    </Section>
+    <Section className="treatment-guidance">
+      <div className="treatment-guidance-grid">
+        <div><h2>What to expect</h2><p>{item.benefits}</p></div>
+        <div><h2>Preparation</h2><p>{item.preparation}</p></div>
+        <div><h2>Aftercare</h2><p>{item.aftercare}</p></div>
+      </div>
+      <div className="actions"><Button to={'/' + item.category} secondary>Browse Category</Button></div>
+    </Section>
+  </>
 }
-
 export function Catalogue({ category }: { category?: string }) {
   const [query, setQuery] = useState('')
   const [filter, setFilter] = useState('')
@@ -72,6 +80,7 @@ export function Catalogue({ category }: { category?: string }) {
   })
 
   return <Section className="service-catalogue">
+    {!category && <div className="service-categories"><article><Link to="/advanced-skin"><SpaPhoto name="advanced-skin-treatment" sizes="(max-width: 1100px) 45vw, 25vw"/><h3>Advanced Skin Treatments</h3></Link></article></div>}
     <h2>{category ? 'Treatment menu' : 'Find a treatment'}</h2>
     <p>Prices and times are from the original menu unless a Fresha value is shown. Check Fresha for current appointment options at Reform Fitness.</p>
     <div className="filters">

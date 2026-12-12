@@ -45,6 +45,7 @@ await writeFile('dist/index.html',render('',...pages[''],'authentic/kireina-rela
 urls.push(canonicalPath(''))
 if (deployment.router === 'browser') {
   const routes = new Map(Object.entries(pages).filter(([path]) => path))
+  routes.set('led-light-therapy', [...pages['led-light-therapy'], 'led-light-therapy'])
   for (const [path,title,image,description] of categories) routes.set(path,[title,description,image])
   let category
   const slug = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')
@@ -54,7 +55,8 @@ if (deployment.router === 'browser') {
       continue
     }
     const [name, , , description] = line.split('|')
-    routes.set('treatment/' + category[0] + '-' + slug(name), [name,description || category[3],category[2]])
+    const image = name.startsWith('Dermapen') ? 'dermapen-microneedling' : name.startsWith('Esthemax Custom Jelly Mask') ? 'jelly-mask-treatment' : category[2]
+    routes.set('treatment/' + category[0] + '-' + slug(name), [name,description || category[3],image])
   }
   for (const [path, [name,description,image]] of routes) {
     if (path === '404') continue

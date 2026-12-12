@@ -302,7 +302,7 @@ h1,h2,h3,.footer-grid a{overflow-wrap:anywhere}
   gap:.65rem 1.25rem;
 }
 .header .mega a{display:flex;align-items:center;min-height:36px}
-@media(max-width:1270px){
+@media(max-width:1400px){
   .header .nav-shell{min-height:74px;gap:.55rem}
   .header .nav-shell>.brand img{width:126px}
   .header .menu-toggle{grid-area:1/1;justify-self:start;display:grid}
@@ -390,3 +390,54 @@ h1,h2,h3,.footer-grid a{overflow-wrap:anywhere}
 .closing{padding-block:clamp(5rem,10vw,10rem)}
 @media(max-width:760px){.journal-grid{grid-template-columns:1fr 1fr}.journal-grid figure:first-child{grid-column:1/-1;padding-top:0}.hero-archive-note{left:5vw;right:auto;bottom:calc(3.7rem + var(--carousel-dock));text-align:left;max-width:40ch}.slider-stage{padding-bottom:calc(8.5rem + var(--carousel-dock))}.slider-copy h2{font-size:clamp(3rem,10vw,4.8rem)}.authentic-hero img{object-position:60% 50%}.home-slider::after{background:linear-gradient(0deg,#20170ee6 0%,#20170e8c 50%,#20170e40 100%)}.editorial img.authentic-photo{max-height:530px}.page-intro img.authentic-photo{height:340px}}
 @media(prefers-reduced-motion:no-preference){.authentic-hero.active{animation:none}}
+
+/* Team portraits: original photography, consistent 4:5 framing. */
+.team-section{background:var(--ivory)}
+.team-section-heading{justify-content:center;text-align:center}
+.team-section-heading .eyebrow{justify-content:center}
+.team-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(1rem,2.4vw,2rem)}
+.team-member{min-width:0;margin:0}
+.team-portrait{overflow:hidden;background:var(--sand);aspect-ratio:4/5}
+.team-portrait img{width:100%;height:100%;object-fit:contain;transition:transform .5s ease}
+.team-member figcaption{display:flex;align-items:baseline;gap:.8rem;margin-top:1rem;padding-bottom:1rem;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:clamp(1.65rem,2.5vw,2.6rem);line-height:1.15;color:var(--charcoal)}
+.team-member-number{font:500 .65rem/1.5 "DM Sans",sans-serif;letter-spacing:.1em;color:var(--muted)}
+.team-section>.wrap>.actions{margin-top:2.5rem}
+.team-page-intro{padding:clamp(3rem,7vw,7rem) 0 2rem;background:var(--ivory)}
+.team-page-intro .crumb{display:inline-block;margin-bottom:2.5rem}
+.team-page-intro h1{max-width:13ch;font-size:clamp(3rem,6.5vw,6.5rem);line-height:1.02;overflow-wrap:normal}
+.team-page-portraits{padding-top:1rem}
+.team-grid-editorial{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(1rem,5vw,5rem);row-gap:clamp(2rem,5vw,5rem)}
+.team-booking{background:var(--sand)}
+@media(min-width:1101px) and (hover:hover) and (prefers-reduced-motion:no-preference){.team-member:hover .team-portrait img{transform:scale(1.025)}}
+@media(max-width:1100px){.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.team-member figcaption{gap:.5rem;margin-top:.7rem}.team-page-intro .crumb{margin-bottom:1.8rem}.team-page-intro h1{font-size:clamp(2.6rem,10vw,4rem)}.team-grid-editorial{column-gap:1rem}}
+@media(prefers-reduced-motion:reduce){.team-portrait img{transition:none}}
+.service-card> a:has(img) img{height:auto;aspect-ratio:5/4}
+
+/* Shared editorial layout for individual treatments. */
+.treatment-feature-section{background:var(--ivory);padding-block:clamp(2.5rem,5vw,5rem)}
+.treatment-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(2rem,5vw,4.5rem)}
+.treatment-feature-image{min-width:0}
+.treatment-feature-image img{width:100%;height:auto;max-height:600px;aspect-ratio:auto;object-fit:contain!important}
+.treatment-feature-copy{min-width:0}
+.treatment-feature-copy h1{font-size:clamp(2.8rem,4.6vw,5rem);line-height:1.05;margin-bottom:1.25rem;overflow-wrap:anywhere}
+.treatment-feature-copy .eyebrow{font-size:.75rem;margin-bottom:1rem}
+.treatment-feature-description{line-height:1.75;margin-bottom:1.8rem}
+.treatment-feature-copy .service-metrics{display:flex;flex-direction:row;gap:clamp(2rem,5vw,4rem);padding-block:1.25rem;border-block:1px solid var(--line)}
+.treatment-feature-copy .service-metrics>div{flex:1}
+.treatment-feature-copy .service-availability{margin-top:1rem}
+.treatment-feature-copy .actions{margin-top:1.5rem}
+.treatment-feature-copy .button{min-width:200px}
+.treatment-guidance-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem}
+.treatment-guidance-grid h2{font-size:clamp(1.8rem,2.5vw,2.5rem)}
+@media(max-width:760px){.treatment-feature{grid-template-columns:1fr;gap:1.75rem}.treatment-feature-image img{aspect-ratio:auto;max-height:440px}.treatment-feature-copy h1{font-size:clamp(2.6rem,9vw,4rem)}.treatment-feature-copy .actions,.treatment-feature-copy .button{width:100%}.treatment-guidance-grid{grid-template-columns:1fr;gap:1.5rem}}
+
+.home-dermapen{background:var(--ivory);border-top:1px solid var(--line);padding-block:clamp(2rem,4vw,3.5rem);margin-top:1rem}
+.home-dermapen h3{font-size:clamp(2.8rem,4.6vw,5rem);line-height:1.05;margin-bottom:1.25rem}
+@media(max-width:760px){.home-dermapen h3{font-size:clamp(2.6rem,9vw,4rem)}}
+
+.collection .ritual-image-frame{display:block;width:100%;aspect-ratio:5/4;overflow:hidden}
+.collection .ritual-image-frame img{width:100%;height:100%;object-fit:cover}
+.collection .ritual-image-frame img.advanced-skin-treatment{object-fit:cover!important;object-position:50% 25%!important}
+
+.editorial img.advanced-skin-treatment{object-fit:cover!important;object-position:50% 25%!important}

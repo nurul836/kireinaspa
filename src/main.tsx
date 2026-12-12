@@ -10,13 +10,15 @@ import { site } from './config'
 import pages from './pages.json'
 import './style.css'
 
-const overviewImages: Record<string, string> = {about:'kireina-treatment-room',team:'kireina-relaxation-lounge',book:'massage',contact:'spa-ritual',shop:'skincare',reviews:'facial','gift-vouchers':'gift-ritual',offers:'massage',treatments:'facial'}
+const overviewImages: Record<string, string> = {about:'kireina-treatment-room',team:'kireina-relaxation-lounge',book:'massage',contact:'spa-ritual',shop:'skincare',reviews:'facial','gift-vouchers':'gift-ritual',offers:'massage',treatments:'facial','led-light-therapy':'led-light-therapy'}
 
 function App() {
   const location = useLocation()
   const page = location.pathname.replace(/^\/|\/$/g, '')
   const item = page.startsWith('treatment/') ? treatments.find(entry => 'treatment/' + entry.id === page) : undefined
   const category = categories.find(entry => entry.id === page)
+  const categoryTreatments = category ? treatments.filter(entry => entry.category === category.id) : []
+  const detail = item ?? (categoryTreatments.length === 1 ? categoryTreatments[0] : undefined)
   const info = Object.hasOwn(pages, page) ? pages[page as keyof typeof pages] : pages['404']
   const title = item?.name ?? category?.title ?? info[0]
   const description = item?.description ?? category?.description ?? info[1]
@@ -37,8 +39,8 @@ function App() {
   }, [description, item, page, title, location.key])
 
   return <Layout><motion.div key={location.pathname} initial={page ? {opacity:.85} : false} animate={{opacity:1}} transition={{duration:.24}}>
-    {!page ? <Home/> : <><PageIntro title={title} description={description} image={item?.image ?? category?.image ?? overviewImages[page] ?? 'hero'}/>
-    {item ? <TreatmentDetails item={item}/> : category || page === 'treatments' ? <><Catalogue key={page} category={category?.id}/>{page === 'advanced-skin' && <Section><div className="actions"><Button to="/dermapen">Dermapen</Button><Button to="/biorepeel" secondary>BioRePeel</Button></div></Section>}{page === 'spa-packages' && <Section><Link to="/skin-packages">Explore skin packages</Link></Section>}</> : <Information page={page}/>}</>}
+    {!page ? <Home/> : <>{!detail && page !== 'team' && <PageIntro title={title} description={description} image={item?.image ?? category?.image ?? overviewImages[page] ?? 'hero'}/>}
+    {detail ? <TreatmentDetails item={detail}/> : category || page === 'treatments' ? <><Catalogue key={page} category={category?.id}/>{page === 'advanced-skin' && <Section><div className="actions"><Button to="/dermapen">Dermapen</Button><Button to="/biorepeel" secondary>BioRePeel</Button><Button to="/led-light-therapy" secondary>LED Light Therapy</Button></div></Section>}{page === 'spa-packages' && <Section><Link to="/skin-packages">Explore skin packages</Link></Section>}</> : <Information page={page}/>}</>}
   </motion.div></Layout>
 }
 const useBrowserRouter = import.meta.env.VITE_ROUTER_MODE === 'browser'

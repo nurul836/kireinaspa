@@ -14,6 +14,18 @@ export function photograph(name: string) {
   return Object.hasOwn(photographs, key) ? {name:key, ...photographs[key as PhotographName]} : undefined
 }
 export function SpaPhoto({name, priority = false, sizes = '(max-width: 650px) 100vw, 50vw'}: {name:string; priority?:boolean; sizes?:string}) {
+  const treatments: Record<string, {alt:string; width:number; height:number; position:string}> = {
+    'dermapen-microneedling': {alt:'Dermapen device and Dp Dermaceuticals skincare products against a white background',width:1600,height:1283,position:'50% 50%'},
+    'jelly-mask-treatment': {alt:'Therapist applying a jelly mask to a client’s face',width:1068,height:1600,position:'50% 65%'},
+    'led-light-therapy': {alt:'Client wearing protective eyewear beneath a red LED light therapy device',width:1200,height:1200,position:'50% 45%'},
+  }
+  const treatment = treatments[name]
+  if (treatment) return <img src={photo(name)} alt={treatment.alt} width={treatment.width} height={treatment.height} style={{objectPosition:treatment.position}} loading={priority ? 'eager' : 'lazy'} decoding="async"/>
+  if (name === 'advanced-skin-treatment' || name === 'biorepeel-treatment') {
+    const advanced = name === 'advanced-skin-treatment'
+    return <img src={photo(name)} alt={advanced ? 'Gloved hand holding a BioRePeel bottle above a client’s face during treatment' : 'Treatment solution being applied to a client’s forehead with a gloved hand'} width={advanced ? 692 : 1154} height={advanced ? 930 : 1000} className={name} style={{objectFit: advanced ? 'contain' : 'cover', objectPosition: advanced ? '50% 50%' : '50% 58%'}} loading={priority ? 'eager' : 'lazy'} decoding="async"/>
+  }
+  if (name === 'waxing-treatment') return <img src={photo(name)} alt="Pink wax on a wooden spatula above a pot of pink wax" width={1152} height={818} loading={priority ? 'eager' : 'lazy'} decoding="async"/>
   const image = photograph(name)
   if (!image) {
     const concept = concepts[name as keyof typeof concepts]
@@ -26,6 +38,9 @@ export function SpaPhoto({name, priority = false, sizes = '(max-width: 650px) 10
     fetchPriority={priority ? 'high' : 'auto'} decoding="async" className={'authentic-photo ' + image.name}/>
 }
 export function PhotoCaption({name}: {name:string}) {
+  if (['dermapen-microneedling','jelly-mask-treatment','led-light-therapy'].includes(name)) return <figcaption>{name === 'dermapen-microneedling' ? 'Dermapen and companion skincare' : name === 'jelly-mask-treatment' ? 'Jelly mask application' : 'LED light therapy'}</figcaption>
+  if (name === 'advanced-skin-treatment' || name === 'biorepeel-treatment') return <figcaption>BioRePeel treatment</figcaption>
+  if (name === 'waxing-treatment') return <figcaption>Pink wax and wooden spatula</figcaption>
   const image = photograph(name)
   return <figcaption>{image ? (image.type === 'client' ? 'Photographed at Kireina · individual experiences vary' : 'From the Kireina photo archive · not a reopening announcement') : 'Concept photography'}</figcaption>
 }

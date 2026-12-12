@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { resolveDeployment } from '../scripts/deployment.mjs'
 
 test('plain npm run build targets Hostinger root and clean routes', () => {
-  assert.deepEqual(resolveDeployment(), { target:'hostinger', base:'/', canonical:'https://symbolic-silver-shark-84.hostingersite.com/', router:'browser' })
+  assert.deepEqual(resolveDeployment(), { target:'hostinger', base:'/', canonical:'https://kireinaspa.co.nz/', router:'browser' })
 })
 test('GitHub Pages retains its repository prefix and hash routing', () => {
   assert.deepEqual(resolveDeployment({DEPLOY_TARGET:'github-pages'}), { target:'github-pages', base:'/kireinaspa/', canonical:'https://nurul836.github.io/kireinaspa/', router:'hash' })
