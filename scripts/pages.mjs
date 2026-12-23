@@ -15,9 +15,15 @@ const hours = [
   {dayOfWeek:['Wednesday','Thursday'],opens:'10:00',closes:'20:00'},
   {dayOfWeek:['Friday'],opens:'09:00',closes:'20:00'},
 ].map(hours => ({'@type':'OpeningHoursSpecification',...hours}))
-const jsonld = {'@context':'https://schema.org','@type':'BeautySalon',name:'Kireina Beauty & Spa',url:canonical.href,telephone:'+64 4 210 0667',email:'info@kireinaspa.co.nz',address:{'@type':'PostalAddress',streetAddress:'37A Victoria Street',addressLocality:'Petone, Lower Hutt',postalCode:'5012',addressCountry:'NZ'},openingHoursSpecification:hours}
+const place = JSON.parse(await read('src/location.json'))
+const jsonld = {'@context':'https://schema.org','@type':'BeautySalon',name:'Kireina Beauty & Spa',url:canonical.href,telephone:'+64 4 210 0667',email:'info@kireinaspa.co.nz',address:{'@type':'PostalAddress',
+    streetAddress: place.street + ', ' + place.suburb, addressLocality: place.city,
+    postalCode: place.postcode, addressCountry: 'NZ'},
+  geo: {'@type':'GeoCoordinates',latitude:place.latitude,longitude:place.longitude},
+  hasMap: 'https://www.google.com/maps/search/?api=1&query=' + place.latitude + ',' + place.longitude,
+  description: place.entrance, openingHoursSpecification:hours}
 const html = await read('dist/index.html')
-const brand = 'Kireina Beauty & Spa | Petone'
+const brand = 'Kireina Beauty & Spa | ' + place.city
 const canonicalPath = (path) => new URL(path ? path + '/' : '', canonical).href
 function render(path, name, description, image = 'hero') {
   const url = canonicalPath(path)
@@ -31,7 +37,7 @@ function render(path, name, description, image = 'hero') {
     '<meta property="og:type" content="website">',
     '<meta property="og:locale" content="en_NZ">',
     '<meta property="og:image" content="' + escape(new URL('images/' + image + '.webp', canonical).href) + '">',
-    !path ? '<script type="application/ld+json">' + JSON.stringify(jsonld).replace(/</g,'\\u003c') + '</script>' : '',
+    !path || path === 'contact' ? '<script type="application/ld+json">' + JSON.stringify(jsonld).replace(/</g,'\\u003c') + '</script>' : '',
   ].join('\n')
   const page = html.replace(/<title>[^<]*<\/title>/, () => '<title>' + escape(title) + '</title>')
     .replace('</head>', () => metadata + '\n</head>')

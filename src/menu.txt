@@ -48,7 +48,7 @@ BioRePeel Package|799||Four peel sessions with a Hydrojelly mask and post-treatm
 Hydro-Boost|699||Six 45-minute hydrodermabrasion sessions with a soothing mask and LED.
 [eyes]
 Brow Tint|25|||listed|25|15
-Brow Shape|20|15|Shape and tidy your brows. Fresha lists NZ$25 for the temporary location.|listed|25|15
+Brow Shape|20|15|Shape and tidy your brows. Fresha lists NZ$25.|listed|25|15
 Brow Tint & Shape|40|||listed|40|30
 Brow Lamination|70|||listed|70|45
 Eye Trio (Lash, Brow Tint & Shape)|60|||listed|60|45

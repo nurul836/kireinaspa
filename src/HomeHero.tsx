@@ -71,7 +71,7 @@ export function HomeHero() {
         style={{ '--slide-position': slide.position, '--slide-mobile-position': slide.mobilePosition } as CSSProperties}
         alt="" fetchPriority={slideIndex === 0 ? 'high' : 'low'} decoding="async"/>)}
     </div>
-    <h1 className="sr-only">Kireina Beauty &amp; Spa</h1><p className="hero-archive-note">From the Kireina photo archive · currently welcoming you at Reform Fitness</p>
+    <h1 className="sr-only">Kireina Beauty &amp; Spa</h1><p className="hero-archive-note">From the Kireina photo archive</p>
     <div className="slider-stage">
       {slides.map((slide, slideIndex) => {
         const active = index === slideIndex

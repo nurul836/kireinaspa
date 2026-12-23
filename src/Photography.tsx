@@ -47,5 +47,5 @@ export function PhotoCaption({name}: {name:string}) {
   if (name === 'advanced-skin-treatment' || name === 'biorepeel-treatment') return <figcaption>BioRePeel treatment</figcaption>
   if (name === 'waxing-treatment') return <figcaption>Pink wax and wooden spatula</figcaption>
   const image = photograph(name)
-  return <figcaption>{image ? (image.type === 'client' ? 'Photographed at Kireina · individual experiences vary' : 'From the Kireina photo archive · not a reopening announcement') : 'Concept photography'}</figcaption>
+  return <figcaption>{image ? (image.type === 'client' ? 'Photographed at Kireina · individual experiences vary' : 'From the Kireina photo archive') : 'Concept photography'}</figcaption>
 }

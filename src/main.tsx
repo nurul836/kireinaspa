@@ -10,7 +10,7 @@ import { site } from './config'
 import pages from './pages.json'
 import './style.css'
 
-const overviewImages: Record<string, string> = {about:'kireina-treatment-room',team:'kireina-relaxation-lounge',book:'massage',contact:'spa-ritual',shop:'skincare',reviews:'facial','gift-vouchers':'gift-ritual',offers:'massage',treatments:'facial','led-light-therapy':'led-light-therapy'}
+const overviewImages: Record<string, string> = {about:'kireina-treatment-room',team:'kireina-relaxation-lounge',book:'massage',shop:'skincare',reviews:'facial','gift-vouchers':'gift-ritual',offers:'massage',treatments:'facial','led-light-therapy':'led-light-therapy'}
 
 function App() {
   const location = useLocation()
@@ -25,7 +25,7 @@ function App() {
 
   useEffect(() => {
     const itemCategory = item && categories.find(group => group.id === item.category)?.title
-    document.title = (page ? title + (itemCategory ? ' | ' + itemCategory : '') + ' | ' : '') + site.name + ' | Petone'
+    document.title = (page ? title + (itemCategory ? ' | ' + itemCategory : '') + ' | ' : '') + site.name + ' | ' + site.city
     function meta(key: string, value: string, attr = 'name') {
       let tag = document.head.querySelector<HTMLMetaElement>('meta[' + attr + '="' + key + '"]')
       if (!tag) {tag = document.createElement('meta'); tag.setAttribute(attr,key); document.head.append(tag)}
@@ -39,7 +39,7 @@ function App() {
   }, [description, item, page, title, location.key])
 
   return <Layout><motion.div key={location.pathname} initial={page ? {opacity:.85} : false} animate={{opacity:1}} transition={{duration:.24}}>
-    {!page ? <Home/> : <>{!detail && page !== 'team' && <PageIntro title={title} description={description} image={item?.image ?? category?.image ?? overviewImages[page] ?? 'hero'}/>}
+    {!page ? <Home/> : <>{!detail && page !== 'team' && page !== 'contact' && <PageIntro title={title} description={description} image={item?.image ?? category?.image ?? overviewImages[page] ?? 'hero'}/>}
     {detail ? <TreatmentDetails item={detail}/> : category || page === 'treatments' ? <><Catalogue key={page} category={category?.id}/>{page === 'advanced-skin' && <Section><div className="actions"><Button to="/dermapen">Dermapen</Button><Button to="/biorepeel" secondary>BioRePeel</Button><Button to="/led-light-therapy" secondary>LED Light Therapy</Button></div></Section>}{page === 'spa-packages' && <Section><Link to="/skin-packages">Explore skin packages</Link></Section>}</> : <Information page={page}/>}</>}
   </motion.div></Layout>
 }

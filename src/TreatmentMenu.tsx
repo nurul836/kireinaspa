@@ -21,7 +21,7 @@ function TreatmentFacts({ item }: { item: Treatment }) {
       <CalendarDays size={16} aria-hidden="true"/>
       <span>{item.availability === 'listed'
         ? <>Listed on Fresha{freshaDetails.length > 0 && ' · ' + freshaDetails.join(' · ')}</>
-        : 'Availability at Reform Fitness unconfirmed · check Fresha'}</span>
+        : 'Check availability on Fresha'}</span>
     </p>
   </div>
 }
@@ -82,7 +82,7 @@ export function Catalogue({ category }: { category?: string }) {
   return <Section className="service-catalogue">
     {!category && <div className="service-categories"><article><Link to="/advanced-skin"><SpaPhoto name="advanced-skin-treatment" sizes="(max-width: 1100px) 45vw, 25vw"/><h3>Advanced Skin Treatments</h3></Link></article></div>}
     <h2>{category ? 'Treatment menu' : 'Find a treatment'}</h2>
-    <p>Prices and times are from the original menu unless a Fresha value is shown. Check Fresha for current appointment options at Reform Fitness.</p>
+    <p>Prices and times are from the original menu unless a Fresha value is shown. Check Fresha for current appointment options.</p>
     <div className="filters">
       <label><span><Search size={16} aria-hidden="true"/> Search treatments</span><input type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Try Swedish massage"/></label>
       {!category && <label>Category<select value={filter} onChange={event => setFilter(event.target.value)}><option value="">All categories</option>{categories.map(group => <option key={group.id} value={group.id}>{group.title}</option>)}</select></label>}
